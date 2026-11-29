@@ -288,6 +288,8 @@ body{padding-top:calc(var(--logo-h) + 8px)}
 .app-marca{--app-i:76px;display:inline-flex;align-items:center;gap:calc(var(--app-i) * .21);margin:0;text-align:left;text-decoration:none}
 .app-marca>svg,.app-marca>img{width:var(--app-i);height:var(--app-i);flex:none;display:block}
 .app-marca b{display:block;font:700 calc(var(--app-i) * .53)/1 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.01em;color:#141414;white-space:nowrap}
+/* Sebastian, 29-11-2026: «IT» en mayusculas del MISMO ALTO que «ok!» en minusculas. */
+.app-marca b .nm-it{font-size:.7em;letter-spacing:.02em}
 .app-marca small{display:block;margin:calc(var(--app-i) * .07) 0 0;font:600 max(11px,calc(var(--app-i) * .2))/1.1 'Space Grotesk',system-ui,sans-serif;color:#0F5C7A;white-space:nowrap;opacity:1}
 @media print{body{padding-top:0}}
 </style>
@@ -330,7 +332,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
         <a class="alma-compai" href="https://compai.cl/" aria-label="alma compAI"><img src="/media/logo-compai-mono.svg" alt="compA\" width="372" height="131"></a>
         <div class="glass-panel p-8 sm:p-10 rounded-2xl w-full max-w-md relative z-20 border-t-4 border-t-compai-itBlue">
             <div class="text-center mb-7 flex flex-col items-center">
-                <div class="app-marca" style="--app-i:76px" aria-label="IT ok! de compAI"><img src="/soporte/app/icon.svg" alt=""><span><b>IT ok!</b><small>de compA\</small></span></div>
+                <div class="app-marca" style="--app-i:76px" aria-label="IT ok! de compAI"><img src="/soporte/app/icon.svg" alt=""><span><b><span class="nm-it">IT</span> ok!</b><small>de compA\</small></span></div>
                 <h2 class="text-lg font-bold text-compai-text mt-3">Sistema de Soporte</h2>
                 <p class="font-mono text-compai-muted text-[10px] mt-1 uppercase tracking-widest">Autenticación Requerida</p>
             </div>
@@ -380,7 +382,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
             <div class="p-5 border-b border-slate-200/70 flex flex-col gap-2">
                 <div class="flex items-center justify-between">
                     <div class="flex items-center gap-2">
-                        <div class="app-marca" style="--app-i:46px" aria-label="IT ok! de compAI"><img src="/soporte/app/icon.svg" alt=""><span><b>IT ok!</b><small>de compA\</small></span></div>
+                        <div class="app-marca" style="--app-i:46px" aria-label="IT ok! de compAI"><img src="/soporte/app/icon.svg" alt=""><span><b><span class="nm-it">IT</span> ok!</b><small>de compA\</small></span></div>
                     </div>
                     <!-- Botón Centro de Notificaciones -->
                     <button type="button" onclick="openNotificationsModal()" class="relative p-2 rounded-lg bg-slate-100 hover:bg-compai-itBlue/10 text-compai-itBlue transition" title="Notificaciones & Despachos Automáticos">

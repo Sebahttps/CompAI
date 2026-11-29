@@ -124,13 +124,16 @@ body{padding-top:calc(var(--logo-h) + 8px)}
 .app-marca{--app-i:76px;display:inline-flex;align-items:center;gap:calc(var(--app-i) * .21);margin:0;text-align:left;text-decoration:none}
 .app-marca>svg,.app-marca>img{width:var(--app-i);height:var(--app-i);flex:none;display:block}
 .app-marca b{display:block;font:700 calc(var(--app-i) * .53)/1 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.01em;color:#141414;white-space:nowrap}
+/* Sebastian, 29-11-2026: «W» mayuscula del mismo alto que «notes»; «notes» manuscrita y en minuscula. */
+.app-marca b.nm-wn i{font:italic 400 1.06em/1 Consolas,"Courier New",monospace;letter-spacing:0}
+.app-marca b.nm-wn .nm-w{font-size:.74em}
 .app-marca small{display:block;margin:calc(var(--app-i) * .07) 0 0;font:600 max(11px,calc(var(--app-i) * .2))/1.1 'Space Grotesk',system-ui,sans-serif;color:#0F5C7A;white-space:nowrap;opacity:1}
 </style>
 </head>
 <body>
 <a class="compai-logo" href="https://compai.cl/" aria-label="compAI"><img src="/media/logo-compai-dia.svg" alt="compA\" width="372" height="131"></a>
 <header>
-  <h1 class="app-marca" style="--app-i:38px"><img src="marca/wnote-favicon.svg" alt=""><span><b>w-notes</b><small>de compA\</small></span></h1>
+  <h1 class="app-marca" style="--app-i:38px"><img src="marca/wnote-logo.svg" alt=""><span><b class="nm-wn"><span class="nm-w">W</span>-<i>notes</i></b><small>de compA\</small></span></h1>
   <span class="grow"></span>
   <span id="status" class="status"><i></i><span>…</span></span>
   <button class="icon-btn" id="btnSync" aria-label="Sincronizar">↻</button>
@@ -339,7 +342,7 @@ function render() {
   const list = filter === "all" ? visible : visible.filter(n => n.theme_key === filter);
   const feed = $("feed");
   if (!cfg) {
-    feed.innerHTML = `<div class="empty"><img src="marca/wnote-favicon.svg" alt=""><b>Conecta w-notes con tu PC</b><br>
+    feed.innerHTML = `<div class="empty"><img src="marca/wnote-logo.svg" alt=""><b>Conecta w-notes con tu PC</b><br>
       En el PC: w-notes → <b>📱 Vincular celular</b> → escanea el QR con la cámara.<br>
       <button class="chip on" style="margin-top:14px" data-open-settings>Conectar a mano</button></div>`;
     return;
