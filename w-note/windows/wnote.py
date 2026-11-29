@@ -2856,7 +2856,7 @@ class MainWNoteWindow(QMainWindow):
         self.mobile_server, self.cloud_sync, self.popup, self.bus = mobile_server, cloud_sync, popup, bus
         self.location, self.weather = location, weather
         self._fitted = False
-        self.setWindowTitle("w-notes — notas, grabador y actas")
+        self.setWindowTitle("W-notes — notas, grabador y actas")
         self.setWindowIcon(logo_icon())
         self.setWindowFlags(Qt.WindowType.Window | Qt.WindowType.WindowMinMaxButtonsHint
                             | Qt.WindowType.WindowCloseButtonHint | Qt.WindowType.WindowTitleHint
@@ -2936,12 +2936,15 @@ class MainWNoteWindow(QMainWindow):
         h.setSpacing(16)
         wlogo = QLabel()
         wlogo.setPixmap(logo_pixmap(76))
-        wlogo.setToolTip("w-notes")
+        wlogo.setToolTip("W-notes")
         h.addWidget(wlogo)
         col = QVBoxLayout()
         col.setSpacing(0)
         col.addStretch()
-        col.addWidget(_label("w-notes", "marca"))
+        # 29-11-2026, Sebastian: «W» mayuscula del alto de «notes»; «notes» manuscrita (Consolas cursiva)
+        nombre = _label('<span style="font-size:30px">W</span>-<i style="font-family:Consolas;font-weight:400;font-size:42px">notes</i>', "marca")
+        nombre.setTextFormat(Qt.TextFormat.RichText)
+        col.addWidget(nombre)
         col.addWidget(_label("de compA\\", "marcasub"))
         col.addStretch()
         h.addLayout(col, 1)

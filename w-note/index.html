@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>w-notes · compAI</title>
-<meta name="description" content="w-notes de compAI: tus notas de vidrio y tu agenda en el celular, sincronizadas con tu PC.">
+<title>W-notes · compAI</title>
+<meta name="description" content="W-notes de compAI: tus notas de vidrio y tu agenda en el celular, sincronizadas con tu PC.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#F5F0E4">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="w-notes">
+<meta name="apple-mobile-web-app-title" content="W-notes">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="marca/wnote-favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="marca/wnote-favicon-32.png">
@@ -342,8 +342,8 @@ function render() {
   const list = filter === "all" ? visible : visible.filter(n => n.theme_key === filter);
   const feed = $("feed");
   if (!cfg) {
-    feed.innerHTML = `<div class="empty"><img src="marca/wnote-logo.svg" alt=""><b>Conecta w-notes con tu PC</b><br>
-      En el PC: w-notes → <b>📱 Vincular celular</b> → escanea el QR con la cámara.<br>
+    feed.innerHTML = `<div class="empty"><img src="marca/wnote-logo.svg" alt=""><b>Conecta W-notes con tu PC</b><br>
+      En el PC: W-notes → <b>📱 Vincular celular</b> → escanea el QR con la cámara.<br>
       <button class="chip on" style="margin-top:14px" data-open-settings>Conectar a mano</button></div>`;
     return;
   }
