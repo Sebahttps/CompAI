@@ -16,6 +16,22 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const raiz = dirname(fileURLToPath(import.meta.url));
+
+/* ── LOGO: una sola fuente (Sebastián, 25-11-2026) ─────────────────────
+   «¿por qué cuando cambiamos el logo en el sitio, la versión móvil no lo hizo
+   de igual forma?». Porque había copias: marca/svg/ seguía con el compAI de
+   huella, el sitio tenía su propia copia en media/ y soporte, w-note y la
+   portada de la intranet llevaban el SVG pegado. Desde hoy marca/svg/ manda y
+   media/logo-compai-*.svg se REESCRIBE en cada armado desde ahí: editarlo a
+   mano no sirve, se pisa. Los nombres de media/ se conservan porque los cita
+   el HTML ya publicado y el pie de la intranet. */
+const LOGOS = { 'logo-compai-noche.svg': 'compai-logo.svg', 'logo-compai-dia.svg': 'compai-logo-dia.svg', 'logo-compai-mono.svg': 'compai-logo-mono.svg' };
+for (const [dst, src] of Object.entries(LOGOS)) {
+  const o = join(raiz, '../../marca/svg', src);
+  if (!existsSync(o)) { console.error(`construir: falta marca/svg/${src}, la fuente única del logo`); process.exit(1); }
+  const d = join(raiz, 'media', dst), txt = readFileSync(o, 'utf8');
+  if (!existsSync(d) || readFileSync(d, 'utf8') !== txt) { writeFileSync(d, txt, 'utf8'); console.log(`media/${dst} <- marca/svg/${src}`); }
+}
 const lee = f => JSON.parse(readFileSync(join(raiz, f), 'utf8'));
 
 const S = lee('contenido/sitio.json');
@@ -288,7 +304,6 @@ const cabeza = (titulo, descripcion, url, extra = '') => `<meta charset="utf-8">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" as="font" type="font/woff2" href="css/fuentes/spacegrotesk-var-latin.woff2" crossorigin>
@@ -345,7 +360,6 @@ const c404 = `<!doctype html>
 <meta name="theme-color" content="${esc(S.meta.theme_color)}">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="/css/claro.css">

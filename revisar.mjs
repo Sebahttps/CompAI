@@ -99,8 +99,11 @@ for (const t of ['hola@compai.cl', 'B2G', 'TECNOLOGÍA PARA CHILE', 'ejecutada p
 for (const [nombre, t] of [['index.html', html], ['portafolio.html', port]]) {
   const exige = [
     [/<html lang="es-CL"/, 'falta lang="es-CL".'],
-    [/<title>[^<]{20,70}<\/title>/, 'el title falta o no mide entre 20 y 70 caracteres.'],
-    [/<meta name="description" content="[^"]{70,165}"/, 'la description falta o no mide entre 70 y 165 caracteres.'],
+    // 30-11-2026, Sebastián: «quita la regla, entorpece el trabajo». El largo del title y de la
+    // description (20-70 / 70-165) frenó la publicación del radar del 28 al 30-11 por un título
+    // de 6 letras que él mismo dictó. Ahora solo se exige que existan; el texto lo dicta sitio.json.
+    [/<title>[^<]+<\/title>/, 'el title falta.'],
+    [/<meta name="description" content="[^"]+"/, 'la description falta.'],
     [/<meta property="og:image" content="https:\/\/compai\.cl\/media\/og\.jpg"/, 'falta la imagen Open Graph.'],
     [/<link rel="canonical"/, 'falta el canonical.'],
     [/class="salto"/, 'falta el enlace de salto al contenido.'],
@@ -160,6 +163,39 @@ if (existsSync(join(raiz, 'soul/index.html'))) {
   }
   if (gs && !/d\.tipo === 'soul'/.test(gs)) mal('Code.gs no recibe el tipo «soul».');
   if (!html.includes('href="soul/"') || !port.includes('href="soul/"')) mal('el sello SOUL no lleva a soul/ en el home y el catalogo.');
+}
+
+/* ── LOGO: una sola fuente (Sebastián, 25-11-2026) ─────────────────────
+   «¿Cómo asegurarnos que se sirve la misma información bajo la misma línea de
+   diseño en ambas partes?». El 21-11 se puso el compA\ en CompAI a mano y el
+   24-11 una publicación desde aquí lo pisó, porque marca/svg/ seguía con el de
+   huella. Estas reglas hacen que ese error no llegue a publicarse:
+   1) media/logo-compai-*.svg idéntico a marca/svg/ (construir.mjs lo copia);
+   2) ninguna página ni generador pega un logo propio ni cita uno retirado;
+   3) el tamaño del logo sale de UNA regla: clamp(52px,6.4vw,84px). */
+{
+  const marca = join(raiz, '../../marca/svg');
+  for (const [m, o] of [['logo-compai-noche.svg', 'compai-logo.svg'], ['logo-compai-dia.svg', 'compai-logo-dia.svg'], ['logo-compai-mono.svg', 'compai-logo-mono.svg']]) {
+    if (!existsSync(join(marca, o))) { mal(`logo: falta marca/svg/${o}, la fuente única.`); continue; }
+    if (!existsSync(join(raiz, 'media', m)) || leer('media/' + m) !== readFileSync(join(marca, o), 'utf8'))
+      mal(`logo: media/${m} no es copia exacta de marca/svg/${o}. Corre construir.mjs; no se edita a mano.`);
+  }
+  const RETIRADOS = /compai-logotipo-(huella|solido)[a-z-]*\.svg|compai-letras\.svg|compai-ticks-huella[a-z-]*\.svg|compAI — logotipo/;
+  const PEGADO = /<svg[^>]*viewBox="-38 -18 372 131"/;
+  const paginas = ['index.html', 'portafolio.html', '404.html', 'init/index.html', 'soporte/index.html', 'soul/index.html', 'soul/ejemplo/index.html'];
+  const generadores = ['construir.mjs', '../intranet/construir.py', '../intranet/cielos.py', '../_v15-cinemai/estado_cifrar.py',
+                       '../../marca/kit-compai/encabezado.py', '../../marca/kit-compai/generar_init.py', '../../proyectos/compai/_generar.py'];
+  for (const f of [...paginas, ...generadores]) {
+    if (!existsSync(join(raiz, f))) continue;
+    const t = leer(f);
+    const r = t.match(RETIRADOS);
+    if (r) mal(`logo: ${f} usa un logo retirado («${r[0]}»). El vigente es marca/svg/compai-logo*.svg.`);
+    if (paginas.includes(f) && PEGADO.test(t)) mal(`logo: ${f} trae el logo PEGADO como <svg>. Va como <img src="/media/logo-compai-*.svg">.`);
+  }
+  const css = leer('css/claro.css');
+  if (!css.includes('--logo-h:clamp(52px,6.4vw,84px)')) mal('logo: claro.css perdió el alto estándar --logo-h:clamp(52px,6.4vw,84px).');
+  const altos = [...css.matchAll(/\.logo img\{height:([^;}]+)/g)].map(m => m[1]).filter(h => h !== 'var(--logo-h)');
+  if (altos.length) mal(`logo: claro.css fija el alto del logo a mano (${altos.join(', ')}); usa var(--logo-h).`);
 }
 
 /* ── resultado ───────────────────────────────────────────────────────── */
