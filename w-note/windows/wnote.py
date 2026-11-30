@@ -2939,7 +2939,7 @@ class MainWNoteWindow(QMainWindow):
         nombre = _label('<span style="font-size:30px">W</span>-<span style="font-family:Pacifico;font-weight:400;font-size:34px">notes</span>', "marca")
         nombre.setTextFormat(Qt.TextFormat.RichText)
         col.addWidget(nombre)
-        col.addWidget(_label("de compA\\", "marcasub"))
+        col.addWidget(_label("notas rápidas", "marcasub"))  # 30-11: subtitulo de la app
         col.addStretch()
         h.addLayout(col, 1)
         self.lbl_status = _label("", "chip")
