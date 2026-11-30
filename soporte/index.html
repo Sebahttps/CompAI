@@ -56,20 +56,38 @@
             content: '';
             position: fixed;
             top: 0; left: 0; width: 100vw; height: 100vh;
-            background-color: #F8FAFC;
-            background-image: url('data:image/svg+xml;utf8,<svg width="20" height="20" xmlns="http://www.w3.org/2000/svg"><circle cx="2" cy="2" r="1" fill="%23CBD5E1"/></svg>');
+            background-color: #FFFFFF;
+            background-image: linear-gradient(#EDEFF2 1px, transparent 1px), linear-gradient(90deg, #EDEFF2 1px, transparent 1px);
+            background-size: 48px 48px;
             z-index: -2;
-            opacity: 0.65;
         }
 
+        /* Fondo B · Rejilla con pulso (29-11-2026): solo CSS, sin JS */
         #bg-canvas {
             position: fixed;
             top: 0; left: 0;
             width: 100vw; height: 100vh;
+            overflow: hidden;
             pointer-events: none;
             z-index: -1;
-            opacity: 0.85;
         }
+        #bg-canvas::after {
+            content: '';
+            position: absolute; inset: 0;
+            background: radial-gradient(ellipse 520px 420px at 50% 50%, rgba(255,255,255,.96) 0%, rgba(255,255,255,.85) 55%, rgba(255,255,255,0) 100%);
+        }
+        #bg-canvas .ph { position: absolute; left: 0; height: 1px; width: 160px; background: linear-gradient(90deg, rgba(22,43,78,0), #162B4E); animation: bgPh 12s linear infinite; will-change: transform; }
+        #bg-canvas .pv { position: absolute; top: 0; width: 1px; height: 160px; background: linear-gradient(180deg, rgba(22,43,78,0), #162B4E); animation: bgPv 10s linear infinite; will-change: transform; }
+        #bg-canvas .d1 { animation-duration: 9s;  animation-delay: -2s; }
+        #bg-canvas .d2 { animation-duration: 14s; animation-delay: -7s; }
+        #bg-canvas .d3 { animation-duration: 11s; animation-delay: -4s; }
+        #bg-canvas .d4 { animation-duration: 16s; animation-delay: -10s; }
+        #bg-canvas .bl { position: absolute; width: 6px; height: 6px; background: #162B4E; animation: bgBl 3.2s ease-in-out infinite; }
+        #bg-canvas .bl.b { animation-delay: -0.8s; } #bg-canvas .bl.c { animation-delay: -1.6s; } #bg-canvas .bl.e { animation-delay: -2.4s; }
+        @keyframes bgPh { from { transform: translateX(-160px); } to { transform: translateX(100vw); } }
+        @keyframes bgPv { from { transform: translateY(-160px); } to { transform: translateY(100vh); } }
+        @keyframes bgBl { 0%,100% { opacity: .15; transform: scale(.6); } 50% { opacity: .9; transform: scale(1); } }
+        @media (prefers-reduced-motion: reduce) { #bg-canvas .ph, #bg-canvas .pv, #bg-canvas .bl { animation: none; opacity: .25; } }
 
         .glass-panel {
             background: rgba(255, 255, 255, 0.94);
@@ -297,7 +315,11 @@ body{padding-top:calc(var(--logo-h) + 8px)}
 <body class="h-screen flex flex-col relative">
 <a class="compai-logo" href="https://compai.cl/" aria-label="compAI"><img src="/media/logo-compai-dia.svg" alt="compA\" width="372" height="131"></a>
 
-    <canvas id="bg-canvas"></canvas>
+    <div id="bg-canvas" aria-hidden="true">
+        <i class="ph" style="top:96px"></i><i class="ph d1" style="top:240px"></i><i class="ph d2" style="top:528px"></i><i class="ph d3" style="top:672px"></i><i class="ph d4" style="top:864px"></i>
+        <i class="pv d4" style="left:144px"></i><i class="pv d1" style="left:336px"></i><i class="pv d2" style="left:720px"></i><i class="pv d3" style="left:1056px"></i><i class="pv" style="left:1248px"></i><i class="pv d1" style="left:1536px"></i>
+        <i class="bl" style="left:141px;top:237px"></i><i class="bl b" style="left:1053px;top:525px"></i><i class="bl c" style="left:333px;top:669px"></i><i class="bl e" style="left:1245px;top:93px"></i>
+    </div>
 
     <!-- NOTIFICACIÓN FLOTANTE DE REGLAS DE NEGOCIO -->
     <div id="system-toast" class="fixed top-4 right-4 z-[120] hidden max-w-md shadow-2xl rounded-xl border p-4 font-mono text-xs transition-all duration-300">
@@ -3750,51 +3772,6 @@ body{padding-top:calc(var(--logo-h) + 8px)}
             URL.revokeObjectURL(url);
         }
 
-        // ========================================================
-        // EFECTO CANVAS (Red Nodos Azul Marino ALBA)
-        // ========================================================
-        const bgCanvas = document.getElementById('bg-canvas');
-        const bgCtx = bgCanvas.getContext('2d');
-        let bgWidth = bgCanvas.width = window.innerWidth;
-        let bgHeight = bgCanvas.height = window.innerHeight;
-        const netParticles = [];
-
-        class NetNode {
-            constructor() {
-                this.x = Math.random() * bgWidth; this.y = Math.random() * bgHeight;
-                this.vx = (Math.random() - 0.5) * 0.4; this.vy = (Math.random() - 0.5) * 0.4;
-            }
-            update() {
-                this.x += this.vx; this.y += this.vy;
-                if (this.x < 0 || this.x > bgWidth) this.vx *= -1;
-                if (this.y < 0 || this.y > bgHeight) this.vy *= -1;
-            }
-            draw() {
-                bgCtx.beginPath(); bgCtx.arc(this.x, this.y, 1.5, 0, Math.PI * 2);
-                bgCtx.fillStyle = 'rgba(22, 43, 78, 0.4)'; bgCtx.fill();
-            }
-        }
-
-        for (let i = 0; i < 50; i++) netParticles.push(new NetNode());
-
-        function renderNet() {
-            bgCtx.clearRect(0, 0, bgWidth, bgHeight);
-            for (let i = 0; i < netParticles.length; i++) {
-                netParticles[i].update(); netParticles[i].draw();
-                for (let j = i + 1; j < netParticles.length; j++) {
-                    const dx = netParticles[i].x - netParticles[j].x;
-                    const dy = netParticles[i].y - netParticles[j].y;
-                    const dist = Math.sqrt(dx * dx + dy * dy);
-                    if (dist < 150) {
-                        bgCtx.beginPath(); bgCtx.moveTo(netParticles[i].x, netParticles[i].y); bgCtx.lineTo(netParticles[j].x, netParticles[j].y);
-                        bgCtx.strokeStyle = `rgba(22, 43, 78, ${(1 - dist/150) * 0.15})`; bgCtx.stroke();
-                    }
-                }
-            }
-            requestAnimationFrame(renderNet);
-        }
-        renderNet();
-        window.addEventListener('resize', () => { bgWidth = bgCanvas.width = window.innerWidth; bgHeight = bgCanvas.height = window.innerHeight; });
     </script>
 </body>
 </html>
