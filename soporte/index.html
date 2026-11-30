@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex,nofollow">
-    <title>Soporte IT OK! | CompAI</title>
+    <title>Soporte IT ok_ | CompAI</title>
     <link rel="icon" href="/soporte/app/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/soporte/app/apple-touch-icon.png">
     <link rel="manifest" href="/soporte/app/manifest.webmanifest">
@@ -13,7 +13,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
     
     <!-- FontAwesome -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
@@ -97,7 +97,7 @@
             box-shadow: 0 10px 40px -10px rgba(22, 43, 78, 0.1); 
         }
 
-        /* Logomarca IT OK! */
+        /* Logomarca IT ok_ (clases viejas, sin uso) */
         .logo-word-it { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 600; color: #1A1D1B; letter-spacing: -0.0214em; } /* Sebastian 17-11: IT = comp */
         .logo-word-ok { font-family: 'Courier New', Courier, monospace; font-weight: 700; color: #C87941; font-size: 1.209em; letter-spacing: 0.0302em; text-shadow: 0 0 5px rgba(200,121,65,.9), 0 0 12px rgba(200,121,65,.9); } /* OK! = AI; 1.209em iguala su altura de mayusculas con la de IT (Sebastian 17-11) */
 
@@ -308,6 +308,8 @@ body{padding-top:calc(var(--logo-h) + 8px)}
 .app-marca b{display:block;font:700 calc(var(--app-i) * .53)/1 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.01em;color:#141414;white-space:nowrap}
 /* Sebastian, 29-11-2026: «IT» en mayusculas del MISMO ALTO que «ok!» en minusculas. */
 .app-marca b .nm-it{font-size:.7em;letter-spacing:.02em}
+/* 30-11-2026, Sebastian: «ok!» pasa a «ok_» en Pixelify Sans */
+.app-marca b .nm-ok{font-family:'Pixelify Sans',monospace;font-weight:700;letter-spacing:0}
 .app-marca small{display:block;margin:calc(var(--app-i) * .07) 0 0;font:600 max(11px,calc(var(--app-i) * .2))/1.1 'Space Grotesk',system-ui,sans-serif;color:#0F5C7A;white-space:nowrap;opacity:1}
 @media print{body{padding-top:0}}
 </style>
@@ -354,7 +356,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
         <a class="alma-compai" href="https://compai.cl/" aria-label="alma compAI"><img src="/media/logo-compai-mono.svg" alt="compA\" width="372" height="131"></a>
         <div class="glass-panel p-8 sm:p-10 rounded-2xl w-full max-w-md relative z-20 border-t-4 border-t-compai-itBlue">
             <div class="text-center mb-7 flex flex-col items-center">
-                <div class="app-marca" style="--app-i:76px" aria-label="IT ok!, Sistema de Soporte"><img src="/soporte/app/icon.svg" alt=""><span><b><span class="nm-it">IT</span> ok!</b><small style="font-size:12.8px;color:#64748B">Sistema de Soporte</small></span></div>
+                <div class="app-marca" style="--app-i:76px" aria-label="IT ok_, Sistema de Soporte"><img src="/soporte/app/icon.svg" alt=""><span><b><span class="nm-it">IT</span> <span class="nm-ok">ok_</span></b><small style="font-size:12.8px;color:#64748B">Sistema de Soporte</small></span></div>
                 <p class="font-mono text-compai-muted text-[10px] uppercase tracking-widest" style="margin-top:58px">Autenticación Requerida</p>
             </div>
             
@@ -403,7 +405,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
             <div class="p-5 border-b border-slate-200/70 flex flex-col gap-2">
                 <div class="flex items-center justify-between">
                     <div class="flex items-center gap-2">
-                        <div class="app-marca" style="--app-i:46px" aria-label="IT ok! de compAI"><img src="/soporte/app/icon.svg" alt=""><span><b><span class="nm-it">IT</span> ok!</b><small>de compA\</small></span></div>
+                        <div class="app-marca" style="--app-i:46px" aria-label="IT ok_ de compAI"><img src="/soporte/app/icon.svg" alt=""><span><b><span class="nm-it">IT</span> <span class="nm-ok">ok_</span></b><small>de compA\</small></span></div>
                     </div>
                     <!-- Botón Centro de Notificaciones -->
                     <button type="button" onclick="openNotificationsModal()" class="relative p-2 rounded-lg bg-slate-100 hover:bg-compai-itBlue/10 text-compai-itBlue transition" title="Notificaciones & Despachos Automáticos">
@@ -490,7 +492,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
                     <i class="fas fa-star text-compai-amber"></i> Evaluar Correcciones
                 </button>
                 <button onclick="triggerClientFinalPdf()" class="side-menu-btn" id="usr-nav-pdf">
-                    <i class="fas fa-file-pdf text-red-600"></i> Informe Final IT OK!
+                    <i class="fas fa-file-pdf text-red-600"></i> Informe Final IT ok_
                 </button>
 
                 <div class="mt-4 mx-2 p-3 rounded-lg bg-blue-50 border border-blue-200 text-[11px] text-slate-800 leading-snug">
@@ -697,7 +699,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
             <div class="px-6 py-4 border-b border-gray-100 text-sm">
                 <div class="flex mb-1.5"><span class="text-gray-400 w-16">De:</span> <span class="font-medium text-gray-800">ti@compai.cl</span></div>
                 <div class="flex mb-1.5"><span class="text-gray-400 w-16">Para:</span> <span class="font-medium text-compai-itBlue" id="mail-to">usuario@empresa.cl</span></div>
-                <div class="flex"><span class="text-gray-400 w-16">Asunto:</span> <span class="font-bold text-gray-800" id="mail-subject">[EMPRESA] REGISTRO SISTEMA IT OK!</span></div>
+                <div class="flex"><span class="text-gray-400 w-16">Asunto:</span> <span class="font-bold text-gray-800" id="mail-subject">[EMPRESA] REGISTRO SISTEMA IT ok_</span></div>
             </div>
             
             <div class="px-6 py-6 text-gray-700 text-sm leading-relaxed overflow-y-auto max-h-[65vh]">
@@ -891,19 +893,19 @@ body{padding-top:calc(var(--logo-h) + 8px)}
             <div class="p-4 border-t border-slate-200 bg-slate-50 flex justify-between items-center gap-3 shrink-0">
                 <span id="historial-pdf-lock-hint" class="font-mono text-[10px] text-amber-800"></span>
                 <button type="button" id="btn-reprint-pdf" class="bg-compai-itBlue hover:bg-compai-itBlueHover text-white font-mono text-xs font-bold px-4 py-2.5 rounded-lg uppercase tracking-wider shadow">
-                    <i class="fas fa-file-pdf mr-1"></i> Ver Informe Final IT OK! (PDF)
+                    <i class="fas fa-file-pdf mr-1"></i> Ver Informe Final IT ok_ (PDF)
                 </button>
             </div>
         </div>
     </div>
 
-    <!-- MODAL 6: VISOR DE DOCUMENTO PDF — INFORME FINAL IT OK! -->
+    <!-- MODAL 6: VISOR DE DOCUMENTO PDF — INFORME FINAL IT ok_ -->
     <div id="modal-pdf-preview" class="fixed inset-0 bg-slate-900/80 backdrop-blur-sm z-[90] hidden flex items-center justify-center p-4 overflow-y-auto">
         <div id="pdf-modal-wrapper" class="bg-white w-full max-w-4xl rounded-xl shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
             <div class="no-print-bar bg-slate-800 text-white px-6 py-3.5 flex flex-wrap justify-between items-center gap-3 shrink-0">
                 <div class="flex items-center gap-2 font-mono text-xs">
                     <i class="fas fa-file-pdf text-compai-amber text-base"></i>
-                    <span>INFORME FINAL IT OK! — CONSOLIDADO DE INSTANCIAS Y CORRECCIONES</span>
+                    <span>INFORME FINAL IT ok_ — CONSOLIDADO DE INSTANCIAS Y CORRECCIONES</span>
                 </div>
                 <div class="flex items-center gap-2">
                     <button type="button" onclick="downloadPdfHtmlFallback()" class="bg-slate-700 hover:bg-slate-600 text-white font-mono text-xs px-3 py-2 rounded transition">
@@ -1577,7 +1579,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
 
                 pushSystemNotification({
                     destinatario: `${clientEmails} (Cliente)`,
-                    asunto: `[IT OK!] Instancia #${nextInstNum} Corregida · Lista para Evaluación (1–3 ★)`,
+                    asunto: `[IT ok_] Instancia #${nextInstNum} Corregida · Lista para Evaluación (1–3 ★)`,
                     mensaje: `Agente Paiton ha aplicado de forma autónoma las correcciones solicitadas en "${proj.proyecto}". Ingresa al portal para navegar la maqueta actualizada y calificar de 1 a 3 estrellas.`
                 });
 
@@ -2050,7 +2052,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
         function showWelcomeEmailIndex(index) {
             const mail = generatedWelcomeEmails[index];
             if (!mail) return;
-            document.getElementById('mail-subject').innerText = `[${mail.empresa}] REGISTRO SISTEMA IT OK!`;
+            document.getElementById('mail-subject').innerText = `[${mail.empresa}] REGISTRO SISTEMA IT ok_`;
             document.getElementById('mail-to').innerText = mail.userEmail;
             document.getElementById('mail-name').innerText = mail.userId;
             document.getElementById('mail-company').innerText = mail.empresa;
@@ -2089,7 +2091,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
                     const allEval = areAllInstancesEvaluated(clientProj);
                     sidebarPdfBtn.style.opacity = allEval ? '1' : '0.55';
                     sidebarPdfBtn.title = allEval
-                        ? 'Emitir Informe Final IT OK!'
+                        ? 'Emitir Informe Final IT ok_'
                         : 'Bloqueado: No se puede emitir el Informe Final sin haber evaluado todas las instancias';
                 }
             }
@@ -2138,7 +2140,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
                 masterActionsHtml += `<button type="button" onclick="openHistorial(${p.id})" class="px-2.5 py-1.5 rounded border border-slate-200 bg-white text-slate-700 hover:text-compai-itBlue hover:border-compai-itBlue text-xs font-mono transition" title="Ver Bitácora Completa"><i class="fas fa-history mr-1"></i>BITÁCORA</button>`;
 
                 if (allEvaluated) {
-                    masterActionsHtml += `<button type="button" onclick="openProjectPdfPreview(${p.id})" class="px-2.5 py-1.5 rounded border border-red-200 bg-red-50 text-red-700 hover:bg-red-100 text-xs font-mono font-bold transition" title="Todas las instancias evaluadas · Emitir Informe Final IT OK!"><i class="fas fa-file-pdf mr-1"></i>INFORME</button>`;
+                    masterActionsHtml += `<button type="button" onclick="openProjectPdfPreview(${p.id})" class="px-2.5 py-1.5 rounded border border-red-200 bg-red-50 text-red-700 hover:bg-red-100 text-xs font-mono font-bold transition" title="Todas las instancias evaluadas · Emitir Informe Final IT ok_"><i class="fas fa-file-pdf mr-1"></i>INFORME</button>`;
                 } else {
                     masterActionsHtml += `<button type="button" onclick="openProjectPdfPreview(${p.id})" class="px-2.5 py-1.5 rounded border border-slate-200 bg-slate-100 text-slate-400 cursor-not-allowed text-xs font-mono font-bold transition" title="Bloqueado: Evalúa todas las instancias (1–3 ★) antes de emitir el Informe Final"><i class="fas fa-lock mr-1"></i>INFORME</button>`;
                 }
@@ -2291,7 +2293,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
 
                 saveState();
                 renderTrazabilidad();
-                showSystemToast("Proyecto Aprobado (3 ★)", "Todas las instancias han sido evaluadas. Se ha habilitado y emitido el Informe Final IT OK!.", "success");
+                showSystemToast("Proyecto Aprobado (3 ★)", "Todas las instancias han sido evaluadas. Se ha habilitado y emitido el Informe Final IT ok_.", "success");
                 openProjectPdfPreview(p.id);
                 return;
             }
@@ -3416,7 +3418,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
                     saveState();
                     renderTrazabilidad();
                     closeModal('modal-visor');
-                    showSystemToast("Proyecto Aprobado (3 ★)", "Todas las instancias han sido evaluadas. Se emite el Informe Final IT OK!.", "success");
+                    showSystemToast("Proyecto Aprobado (3 ★)", "Todas las instancias han sido evaluadas. Se emite el Informe Final IT ok_.", "success");
                     openProjectPdfPreview(p.id);
                     return;
                 } else {
@@ -3593,7 +3595,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
         }
 
         // ========================================================
-        // BITÁCORA & INFORME FINAL CONSOLIDADO IT OK!
+        // BITÁCORA & INFORME FINAL CONSOLIDADO IT ok_
         // ========================================================
         function openHistorial(projectId) {
             const p = appState.proyectos.find(x => x.id === projectId);
@@ -3643,7 +3645,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
             if (allEvaluated) {
                 hintEl.innerHTML = `<span class="text-emerald-700 font-bold"><i class="fas fa-check-circle mr-1"></i>Todas las instancias evaluadas</span>`;
                 reprintBtn.className = "bg-compai-itBlue hover:bg-compai-itBlueHover text-white font-mono text-xs font-bold px-4 py-2.5 rounded-lg uppercase tracking-wider shadow";
-                reprintBtn.innerHTML = `<i class="fas fa-file-pdf mr-1"></i> Ver Informe Final IT OK! (PDF)`;
+                reprintBtn.innerHTML = `<i class="fas fa-file-pdf mr-1"></i> Ver Informe Final IT ok_ (PDF)`;
             } else {
                 const nums = unevaluatedList.map(i => `#${i.numero}`).join(', ');
                 hintEl.innerHTML = `<i class="fas fa-lock mr-1"></i>Falta evaluar Instancia(s): <strong>${nums}</strong>`;
