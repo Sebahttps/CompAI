@@ -1,21 +1,21 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-11-30T23:42",
- "fecha": "30-11-2026 23:42",
+ "generado": "2026-12-01T11:02",
+ "fecha": "01-12-2026 11:02",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 136,
+ "candidatas": 117,
  "filas": [
   {
    "marca": "NO-GO",
-   "nombre": "OP26-1550 TONER ORIGINAL PARA IMPRESORA LASER 105-A",
+   "nombre": "COMPRA DE TONER ALTERNATIVOGENERAL",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
    "score": 45,
-   "codigo": "4919-15-COT26",
-   "monto": "$250.000",
-   "organismo": "I MUNICIPALIDAD DE BULNES · Región del Ñuble",
-   "fecha": "01-12-2026 09:00",
-   "cierre_iso": "2026-12-01 09:00",
+   "codigo": "3391-368-COT26",
+   "monto": "$490.000",
+   "organismo": "Ejercito de Chile · Región de Antofagasta ",
+   "fecha": "01-12-2026 11:30",
+   "cierre_iso": "2026-12-01 11:30",
    "quedan": "queda menos de 1 h"
   },
   {
@@ -29,33 +29,7 @@
    "organismo": "ILUSTRE MUNICIPALIDAD DE CUREPTO · Región del Maule ",
    "fecha": "01-12-2026 14:30",
    "cierre_iso": "2026-12-01 14:30",
-   "quedan": "quedan 5 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "LICENCIA TRELLO PREMIUM",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1591-187-COT26",
-   "monto": "$750.000",
-   "organismo": "Servicio Nacional de Turismo · Región Metropolitana de Santiago",
-   "fecha": "01-12-2026 15:00",
-   "cierre_iso": "2026-12-01 15:00",
-   "quedan": "quedan 6 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Toner Color",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "898-1329-COT26",
-   "monto": "$490.000",
-   "organismo": "HOSPITAL CLAUDIO VICUNA · Región de Valparaíso ",
-   "fecha": "01-12-2026 15:00",
-   "cierre_iso": "2026-12-01 15:00",
-   "quedan": "quedan 6 h"
+   "quedan": "quedan 3 h"
   },
   {
    "marca": "GO",
@@ -68,7 +42,7 @@
    "organismo": "MUNICIPALIDAD DE OVALLE · Región de Coquimbo ",
    "fecha": "01-12-2026 15:27",
    "cierre_iso": "2026-12-01 15:27",
-   "quedan": "quedan 6 h"
+   "quedan": "quedan 4 h"
   },
   {
    "marca": "GO",
@@ -81,7 +55,7 @@
    "organismo": "Corporación Municipal de Valparaíso para el Desarrollo Social · Región de Valparaíso ",
    "fecha": "01-12-2026 17:00",
    "cierre_iso": "2026-12-01 17:00",
-   "quedan": "quedan 8 h"
+   "quedan": "quedan 5 h"
   },
   {
    "marca": "GO",
@@ -94,7 +68,33 @@
    "organismo": "INSTITUTO DE DESARROLLO AGROPECUARIO · Región Metropolitana de Santiago",
    "fecha": "01-12-2026 17:10",
    "cierre_iso": "2026-12-01 17:10",
-   "quedan": "quedan 8 h"
+   "quedan": "quedan 6 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "LICENCIAS OFFICE",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "3486-531-COT26",
+   "monto": "$1.200.000",
+   "organismo": "I MUNICIPALIDAD DE NUEVA IMPERIAL · Región de la Araucanía ",
+   "fecha": "01-12-2026 18:10",
+   "cierre_iso": "2026-12-01 18:10",
+   "quedan": "quedan 7 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "COMPRA DISCO DUROS - SOLICITA SECPLAC",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "4044-783-COT26",
+   "monto": "$240.000",
+   "organismo": "I MUNICIPALIDAD DE ISLA DE PASCUA · Región de Valparaíso ",
+   "fecha": "02-12-2026 06:00",
+   "cierre_iso": "2026-12-02 06:00",
+   "quedan": "quedan 18 h"
   },
   {
    "marca": "NO-GO",
