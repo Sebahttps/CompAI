@@ -3,21 +3,8 @@
  "generado": "2026-12-02T11:04",
  "fecha": "02-12-2026 11:04",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 266,
+ "candidatas": 264,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE LICENCIAS ADOBE CREATIVE  CLOUD PRO PARA LA SUBSECRETARÍA DE EDUCACIÓN.",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1263172-1-COT26",
-   "monto": "$7.000.000",
-   "organismo": "Subsecretaria de Educación · Region Metropolitana de Santiago",
-   "fecha": "02-12-2026 19:15",
-   "cierre_iso": "2026-12-02 19:15",
-   "quedan": "queda menos de 1 h"
-  },
   {
    "marca": "GO",
    "nombre": "RELOJ CONTROL DE ASISTENCIA",
@@ -29,7 +16,7 @@
    "organismo": "INSTITUTO NACIONAL DE GERIATRIA PRESIDENTE EDO FRE · Region Metropolitana de Santiago",
    "fecha": "02-12-2026 22:01",
    "cierre_iso": "2026-12-02 22:01",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -42,7 +29,7 @@
    "organismo": "UNIVERSIDAD DE LOS LAGOS · Region de Los Lagos",
    "fecha": "03-12-2026 08:45",
    "cierre_iso": "2026-12-03 08:45",
-   "quedan": "quedan 13 h"
+   "quedan": "quedan 12 h"
   },
   {
    "marca": "GO",
@@ -55,7 +42,7 @@
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE MARGA MARGA · Region de Valparaiso",
    "fecha": "03-12-2026 09:00",
    "cierre_iso": "2026-12-03 09:00",
-   "quedan": "quedan 13 h"
+   "quedan": "quedan 12 h"
   },
   {
    "marca": "GO",
@@ -68,7 +55,7 @@
    "organismo": "ARCHIVO NACIONAL · Region Metropolitana de Santiago",
    "fecha": "03-12-2026 09:00",
    "cierre_iso": "2026-12-03 09:00",
-   "quedan": "quedan 13 h"
+   "quedan": "quedan 12 h"
   },
   {
    "marca": "GO",
@@ -81,7 +68,20 @@
    "organismo": "CORP MUNICIPAL DE EDUCACION Y SAL · Region Metropolitana de Santiago",
    "fecha": "03-12-2026 09:00",
    "cierre_iso": "2026-12-03 09:00",
-   "quedan": "quedan 13 h"
+   "quedan": "quedan 12 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Compra 10 cargadores para notebook asus",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1422309-21-COT26",
+   "monto": "$600.000",
+   "organismo": "UNIDAD ADMINISTRADORA DE LOS TRIBUNALES TRIBUTARIO · Region Metropolitana de Santiago",
+   "fecha": "03-12-2026 09:00",
+   "cierre_iso": "2026-12-03 09:00",
+   "quedan": "quedan 12 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +94,7 @@
    "organismo": "Corporacion Municipal de Deportes y Recreación de  · Region de Antofagasta",
    "fecha": "04-12-2026 08:17",
    "cierre_iso": "2026-12-04 08:17",
-   "quedan": "quedan 37 h"
+   "quedan": "quedan 35 h"
   },
   {
    "marca": "NO-GO",
