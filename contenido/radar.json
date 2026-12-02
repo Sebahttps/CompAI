@@ -3,7 +3,7 @@
  "generado": "2026-12-02T11:04",
  "fecha": "02-12-2026 11:04",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 267,
+ "candidatas": 266,
  "filas": [
   {
    "marca": "GO",
@@ -29,7 +29,7 @@
    "organismo": "INSTITUTO NACIONAL DE GERIATRIA PRESIDENTE EDO FRE · Region Metropolitana de Santiago",
    "fecha": "02-12-2026 22:01",
    "cierre_iso": "2026-12-02 22:01",
-   "quedan": "quedan 3 h"
+   "quedan": "quedan 2 h"
   },
   {
    "marca": "GO",
@@ -55,7 +55,7 @@
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE MARGA MARGA · Region de Valparaiso",
    "fecha": "03-12-2026 09:00",
    "cierre_iso": "2026-12-03 09:00",
-   "quedan": "quedan 14 h"
+   "quedan": "quedan 13 h"
   },
   {
    "marca": "GO",
@@ -68,7 +68,7 @@
    "organismo": "ARCHIVO NACIONAL · Region Metropolitana de Santiago",
    "fecha": "03-12-2026 09:00",
    "cierre_iso": "2026-12-03 09:00",
-   "quedan": "quedan 14 h"
+   "quedan": "quedan 13 h"
   },
   {
    "marca": "GO",
@@ -81,7 +81,7 @@
    "organismo": "CORP MUNICIPAL DE EDUCACION Y SAL · Region Metropolitana de Santiago",
    "fecha": "03-12-2026 09:00",
    "cierre_iso": "2026-12-03 09:00",
-   "quedan": "quedan 14 h"
+   "quedan": "quedan 13 h"
   },
   {
    "marca": "NO-GO",
