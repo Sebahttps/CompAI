@@ -3,86 +3,8 @@
  "generado": "2026-12-01T11:02",
  "fecha": "01-12-2026 11:02",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 117,
+ "candidatas": 58,
  "filas": [
-  {
-   "marca": "NO-GO",
-   "nombre": "COMPRA DE TONER ALTERNATIVOGENERAL",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 45,
-   "codigo": "3391-368-COT26",
-   "monto": "$490.000",
-   "organismo": "Ejercito de Chile · Región de Antofagasta ",
-   "fecha": "01-12-2026 11:30",
-   "cierre_iso": "2026-12-01 11:30",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "CAPACITACION DOCENTE INTELIGENCIA ARTIFICIAL , HERRAMIENTAS PARA OPTIMIZAR PRACTICAS PEDAGOGICAS 20HRS.",
-   "linea": "L2",
-   "linea_nombre": "Arquitectura TI y Consultoría Especializada",
-   "score": 100,
-   "codigo": "4315-200-COT26",
-   "monto": "$6.200.000",
-   "organismo": "ILUSTRE MUNICIPALIDAD DE CUREPTO · Región del Maule ",
-   "fecha": "01-12-2026 14:30",
-   "cierre_iso": "2026-12-01 14:30",
-   "quedan": "quedan 3 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "LICENCIAS DE ANTIVIRUS PARA CENTROS APS Y DESAM",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "2710-901-COT26",
-   "monto": "$7.200.000",
-   "organismo": "MUNICIPALIDAD DE OVALLE · Región de Coquimbo ",
-   "fecha": "01-12-2026 15:27",
-   "cierre_iso": "2026-12-01 15:27",
-   "quedan": "quedan 4 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "DAS COMPRA NOTEBOOK",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "799512-1776-COT26",
-   "monto": "$1.600.000",
-   "organismo": "Corporación Municipal de Valparaíso para el Desarrollo Social · Región de Valparaíso ",
-   "fecha": "01-12-2026 17:00",
-   "cierre_iso": "2026-12-01 17:00",
-   "quedan": "quedan 5 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "CONTRATACIÓN SERVICIOS DE SUSCRIPCIÓN PLATAFORMA PARA EL ANÁLISIS PREVENTIVO DE CONFLICTOS DE INTERÉS, O EQUIVALENTE.",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "609-135-COT26",
-   "monto": "$7.140.000",
-   "organismo": "INSTITUTO DE DESARROLLO AGROPECUARIO · Región Metropolitana de Santiago",
-   "fecha": "01-12-2026 17:10",
-   "cierre_iso": "2026-12-01 17:10",
-   "quedan": "quedan 6 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "LICENCIAS OFFICE",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "3486-531-COT26",
-   "monto": "$1.200.000",
-   "organismo": "I MUNICIPALIDAD DE NUEVA IMPERIAL · Región de la Araucanía ",
-   "fecha": "01-12-2026 18:10",
-   "cierre_iso": "2026-12-01 18:10",
-   "quedan": "quedan 7 h"
-  },
   {
    "marca": "GO",
    "nombre": "COMPRA DISCO DUROS - SOLICITA SECPLAC",
@@ -94,7 +16,85 @@
    "organismo": "I MUNICIPALIDAD DE ISLA DE PASCUA · Región de Valparaíso ",
    "fecha": "02-12-2026 06:00",
    "cierre_iso": "2026-12-02 06:00",
-   "quedan": "quedan 18 h"
+   "quedan": "quedan 8 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "SERVICIO DE PLATAFORMA 360 NOCHE DE LA INTEGRACIÓN. (OF. DIDECO EVENTOS).",
+   "linea": "L1",
+   "linea_nombre": "Integración y Automatización",
+   "score": 85,
+   "codigo": "2594-1000-COT26",
+   "monto": "$650.000",
+   "organismo": "I MUNICIPALIDAD DE CONCON · Región de Valparaíso ",
+   "fecha": "02-12-2026 08:10",
+   "cierre_iso": "2026-12-02 08:10",
+   "quedan": "quedan 10 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Software para control de stock inventario TI-JUNAEB",
+   "linea": "L5",
+   "linea_nombre": "Soluciones Web y Desarrollo Customizado",
+   "score": 100,
+   "codigo": "85-78-COT26",
+   "monto": "$7.244.000",
+   "organismo": "JUNTA NACIONAL DE AUXILIO ESCOLAR Y BECA · Región Metropolitana de Santiago",
+   "fecha": "02-12-2026 08:30",
+   "cierre_iso": "2026-12-02 08:30",
+   "quedan": "quedan 11 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "Servicio de monitoreo de incendios forestales con inteligencia artificial para la Región de O'Higgins",
+   "linea": "L1",
+   "linea_nombre": "Integración y Automatización",
+   "score": 45,
+   "codigo": "2568-96-COT26",
+   "monto": "$7.200.000",
+   "organismo": "CORP NACIONAL FORESTAL · Región del Libertador General Bernardo O´Higgins",
+   "fecha": "02-12-2026 09:00",
+   "cierre_iso": "2026-12-02 09:00",
+   "quedan": "quedan 11 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN DE NOTEBOOKS Y MONITORES PARA LA SUBSECRETARÍA DEL DEPORTE",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 85,
+   "codigo": "799595-112-COT26",
+   "monto": "$1.745.000",
+   "organismo": "SUBSECRETARIA DEL DEPORTE · Región Metropolitana de Santiago",
+   "fecha": "02-12-2026 09:30",
+   "cierre_iso": "2026-12-02 09:30",
+   "quedan": "quedan 12 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Suscripción de licencia de software para la edición de videos",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1005498-107-COT26",
+   "monto": "$397.000",
+   "organismo": "COMISION PARA EL MERCADO FINANCIERO · Región Metropolitana de Santiago",
+   "fecha": "02-12-2026 10:00",
+   "cierre_iso": "2026-12-02 10:00",
+   "quedan": "quedan 12 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "CURSO HERRAMIENTAS DE INTELIGENCIA ARTIFICIAL APLICADA AL EMPRENDIMIENTO FEMENINO Y LA EMPLEABILIDAD PARA EL PMJH",
+   "linea": "L1",
+   "linea_nombre": "Integración y Automatización",
+   "score": 100,
+   "codigo": "3512-247-COT26",
+   "monto": "$1.200.000",
+   "organismo": "I MUNICIPALIDAD DE ILLAPEL · Región de Coquimbo ",
+   "fecha": "02-12-2026 12:43",
+   "cierre_iso": "2026-12-02 12:43",
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "SERVICIO DE SALUD HOSPITAL DE PICHIDEGUA · Región del Libertador General Bernardo O´Higgins",
    "fecha": "07-12-2026 14:00",
    "cierre_iso": "2026-12-07 14:00",
-   "quedan": "quedan 6 d"
+   "quedan": "quedan 5 d"
   }
  ]
 }
