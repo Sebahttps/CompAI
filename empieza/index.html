@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Empieza · compAI</title>
+<meta name="description" content="Cuéntanos qué necesitas: institución pública, empresa o particular. Respondemos con una propuesta.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<!-- PROPUESTO 02-12-2026: textos de esta pagina esperan el visto de Sebastian (tarea t141) -->
+<style>
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url(../css/fuentes/spacegrotesk-var-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url(../css/fuentes/spacegrotesk-var-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(../css/fuentes/plexmono-400-latin.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url(../css/fuentes/plexmono-500-latin.woff2) format('woff2')}
+:root{
+  --crema:#F5F0E4;--tinta:#1A1D1B;--petroleo:#0F5C7A;--petroleo2:#0B4660;--ambar:#95521F;
+  --filete:#D9D6CE;--gris:#3A3F3C;--gris2:#676F6B;--panel:#EEECE6;
+  --sans:'Space Grotesk',Helvetica,Arial,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{background:var(--crema)}
+body{margin:0;font-family:var(--sans);font-size:16px;line-height:1.55;color:var(--tinta);-webkit-font-smoothing:antialiased;background:var(--crema)}
+a{color:var(--petroleo)}
+.lineas{position:fixed;inset:0;pointer-events:none;z-index:0}
+.lineas span{position:absolute;top:0;bottom:0;width:1px;background:var(--filete)}
+.lineas span:nth-child(1){left:20%}.lineas span:nth-child(2){left:40%}.lineas span:nth-child(3){left:60%}.lineas span:nth-child(4){left:80%}
+.kick{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--petroleo);margin:0}
+.envoltura{position:relative;z-index:1}
+
+/* cabecera */
+.cab{display:flex;justify-content:space-between;align-items:center;padding:24px 10% 24px 20%;gap:16px}
+.cab img{height:96px;width:auto;display:block;margin:-26px -30px -26px -22px}
+.pill{display:inline-flex;align-items:center;min-height:36px;padding:0 16px;border:1.5px solid var(--petroleo);border-radius:999px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--petroleo);text-decoration:none}
+.pill:hover{background:var(--petroleo);color:#fff}
+
+/* portada */
+.portada{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:72px 0 56px}
+.portada .in{grid-column:2/5;padding:0 10px}
+.portada .kick{margin-bottom:20px}
+.frase{margin:0 0 30px;min-height:212px;display:flex;flex-direction:column;justify-content:flex-end}
+.frase s{display:block;font-size:76px;line-height:.98;font-weight:700;letter-spacing:-.035em;color:var(--tinta);text-decoration:line-through;text-decoration-color:var(--ambar);text-decoration-thickness:7px}
+.frase b{display:block;margin-top:14px;font-size:52px;line-height:1;font-weight:600;letter-spacing:-.03em;color:var(--petroleo)}
+.frase s,.frase b{transition:opacity .35s}
+.frase.fuera s,.frase.fuera b{opacity:0}
+.puntos{display:flex;gap:8px;margin:0 0 26px}
+.puntos button{width:30px;height:4px;padding:0;border:0;border-radius:2px;background:var(--filete);cursor:pointer}
+.puntos button[aria-pressed=true]{background:var(--petroleo)}
+.portada p{margin:0;font-size:19px;line-height:1.5;color:var(--gris);max-width:44ch}
+
+/* banda del formulario, mismo degradado que / 05 Run */
+.banda{background:linear-gradient(180deg,rgba(15,92,122,.32) 0%,rgba(15,92,122,.14) 30%,rgba(245,240,228,0) 50%,rgba(15,92,122,.14) 70%,rgba(15,92,122,.32) 100%);padding:72px 0 96px}
+form{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.paso{grid-column:2/5;padding:0 10px;margin:0 0 56px;border:0;min-width:0}
+.paso[hidden]{display:none}
+.paso>legend,.paso>.tit{display:flex;align-items:baseline;gap:14px;padding:0;margin:0 0 24px;width:100%}
+.num{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--petroleo)}
+.paso h2{margin:0;font-size:36px;line-height:1.05;font-weight:600;letter-spacing:-.02em;text-transform:uppercase}
+
+/* paso 1: tres tarjetas */
+.quien{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.quien input{position:absolute;opacity:0;width:1px;height:1px}
+.quien label{display:flex;flex-direction:column;gap:10px;min-height:168px;padding:22px 22px 20px;background:rgba(245,240,228,.72);border:1.5px solid var(--tinta);border-radius:18px;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.quien label:hover{border-color:var(--petroleo)}
+.quien svg{width:28px;height:28px;color:var(--petroleo);flex:0 0 auto}
+.quien b{font-size:22px;line-height:1.1;font-weight:600;letter-spacing:-.01em}
+.quien span{font-size:14px;line-height:1.4;color:var(--gris)}
+.quien span.k{margin-top:auto;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--petroleo)}
+.quien input:checked+label{background:var(--petroleo);border-color:var(--petroleo);color:#fff}
+.quien input:checked+label svg,.quien input:checked+label span{color:#D8EEF6}
+.quien input:focus-visible+label{outline:2px solid var(--petroleo);outline-offset:3px}
+
+/* preguntas */
+.q{margin:0 0 30px}
+.q>label,.q>.et{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--petroleo);margin:0 0 10px}
+.q .pista{display:block;margin:-4px 0 10px;font-size:13px;color:var(--gris2)}
+.q input[type=text],.q input[type=email],.q input[type=tel],.q textarea{width:100%;min-height:48px;padding:12px 0;border:0;border-bottom:1px solid var(--tinta);background:transparent;font-family:var(--sans);font-size:16px;color:var(--tinta);outline:none;border-radius:0}
+.q input:focus,.q textarea:focus{border-bottom-color:var(--petroleo);box-shadow:0 1px 0 var(--petroleo)}
+.q textarea{min-height:96px;resize:vertical}
+.q ::placeholder{color:var(--gris2)}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops input{position:absolute;opacity:0;width:1px;height:1px}
+.ops label{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid rgba(26,29,27,.35);border-radius:999px;background:rgba(245,240,228,.6);font-size:15px;cursor:pointer}
+.ops label:hover{border-color:var(--petroleo)}
+.ops input:checked+label{background:var(--petroleo);border-color:var(--petroleo);color:#fff}
+.ops input:focus-visible+label{outline:2px solid var(--petroleo);outline-offset:3px}
+.nota{margin:0;padding:14px 0 0;border-top:1px solid var(--filete);font-size:14px;color:var(--gris)}
+.nota b{color:var(--tinta)}
+
+/* enviar */
+.cierre{grid-column:2/5;padding:0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border:1.5px solid var(--petroleo);border-radius:999px;background:var(--petroleo);color:#fff;font-family:var(--mono);font-size:14px;letter-spacing:.06em;cursor:pointer}
+.btn:hover{background:var(--petroleo2)}
+.btn:disabled{opacity:.5;cursor:default}
+.enviar{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.enviar small{font-size:13px;color:var(--gris2)}
+.msg{margin:20px 0 0;padding:12px 0 0;border-top:1px solid var(--petroleo);font-size:15px}
+.msg:empty{display:none}
+.msg.mal{border-top-color:var(--ambar);color:var(--ambar)}
+.trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+/* pie */
+.pie{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:0 10% 0 20%;padding:20px 10px 36px;border-top:1px solid var(--filete);font-family:var(--mono);font-size:12px;color:var(--gris)}
+.pie a{color:var(--tinta);text-decoration:none;border-bottom:1.5px solid var(--ambar)}
+.pie .mp{display:inline-flex;align-items:center;gap:8px}
+.pie svg{width:16px;height:16px;color:var(--petroleo)}
+
+
+/* anillo: el punto de partida que acompana el scroll y se cierra al enviar */
+.anillo{position:fixed;top:50%;left:90%;width:132px;height:132px;margin:-66px 0 0 -66px;z-index:2;pointer-events:none}
+.anillo svg{width:100%;height:100%;overflow:visible}
+.anillo .fondo{fill:var(--crema)}
+.anillo .pista{fill:none;stroke:var(--filete);stroke-width:2}
+.anillo .avance{fill:none;stroke:var(--petroleo);stroke-width:3;stroke-linecap:round;transform:rotate(-90deg);transform-origin:60px 60px}
+.anillo .punto{fill:var(--petroleo)}
+.anillo .origen{fill:none;stroke:var(--petroleo);stroke-width:1.5;opacity:.35;transform-origin:60px 8px;animation:latido 2.4s ease-out infinite}
+.anillo span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:22px;letter-spacing:.06em;color:var(--petroleo)}
+.anillo.listo .avance{stroke:var(--tinta)}
+.anillo.listo span{font-size:30px}
+@keyframes latido{0%{transform:scale(1);opacity:.45}100%{transform:scale(3.2);opacity:0}}
+.barra{display:none}
+@media (prefers-reduced-motion:reduce){.anillo .origen{animation:none;opacity:0}}
+@media (max-width:1100px){.anillo{display:none}.barra{display:block;position:fixed;top:0;left:0;height:3px;width:0;background:var(--petroleo);z-index:5}}
+
+@media (max-width:860px){
+  .cab{padding:18px 20px}
+  .cab img{height:72px;margin:-20px -22px -20px -16px}
+  .portada{display:block;padding:40px 20px 36px}
+  .portada .in{padding:0}
+  .frase{min-height:176px}
+  .frase s{font-size:44px;text-decoration-thickness:5px}
+  .frase b{font-size:32px;margin-top:10px}
+  .portada p{font-size:17px}
+  .banda{padding:44px 0 64px}
+  form{display:block;padding:0 20px}
+  .paso,.cierre{padding:0}
+  .paso h2{font-size:26px}
+  .quien{grid-template-columns:1fr}
+  .quien label{min-height:0}
+  .dos{grid-template-columns:1fr}
+  .pie{margin:0 20px;padding:20px 0 32px}
+}
+</style>
+</head>
+<body>
+<div class="lineas" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+<div class="anillo" id="anillo" aria-hidden="true">
+  <svg viewBox="0 0 120 120"><circle class="fondo" cx="60" cy="60" r="52"/><circle class="pista" cx="60" cy="60" r="52"/><circle class="avance" id="an-arco" cx="60" cy="60" r="52"/><circle class="origen" cx="60" cy="8" r="6"/><circle class="punto" id="an-punto" cx="60" cy="8" r="6"/></svg>
+  <span id="an-num">01</span>
+</div>
+<div class="barra" id="barra" aria-hidden="true"></div>
+<div class="envoltura">
+
+<header class="cab">
+  <a href="/" aria-label="compAI, inicio"><img src="../media/logo-compai-dia.svg" alt="compAI" width="372" height="131"></a>
+  <a class="pill" href="/">compai.cl</a>
+</header>
+
+<section class="portada">
+  <div class="in">
+    <p class="kick">/ Empieza</p>
+    <h1 class="frase" id="frase" aria-live="polite"><s>«Vuelva mañana.»</s><b>Tu trámite, hoy.</b></h1>
+    <div class="puntos" role="group" aria-label="Frases"><button type="button" aria-label="Vuelva mañana" aria-pressed="true"></button><button type="button" aria-label="¿Me lo mandas en Excel?" aria-pressed="false"></button><button type="button" aria-label="Falta una firma" aria-pressed="false"></button></div>
+    <p>Dinos quién eres y qué te tiene atascado. Respondemos con una propuesta, no con un «vuelva mañana».</p>
+  </div>
+</section>
+
+<section class="banda">
+<form id="f" novalidate>
+
+  <fieldset class="paso">
+    <legend><span class="num">01</span><h2>¿Quién eres?</h2></legend>
+    <div class="quien" role="radiogroup">
+      <input type="radio" name="quien" id="q-pub" value="pub">
+      <label for="q-pub">
+        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 11L14 4l11 7"/><path d="M5 11v11M10 11v11M18 11v11M23 11v11M3 24h22"/></svg>
+        <b>Institución pública</b>
+        <span>Que la atención no cierre a las 14:00.</span>
+        <span class="k">Compra Ágil o trato directo</span>
+      </label>
+      <input type="radio" name="quien" id="q-emp" value="emp">
+      <label for="q-emp">
+        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="20" height="15" rx="2"/><path d="M10 9V5h8v4M4 15h20"/></svg>
+        <b>Empresa</b>
+        <span>Que nadie más pida «mándamelo en Excel».</span>
+        <span class="k">Proyecto a medida · factura</span>
+      </label>
+      <input type="radio" name="quien" id="q-par" value="par">
+      <label for="q-par">
+        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="9" r="4.5"/><path d="M5 24c1.2-5 4.6-7.5 9-7.5s7.8 2.5 9 7.5"/></svg>
+        <b>Particular</b>
+        <span>Tu idea funcionando, no en una servilleta.</span>
+        <span class="k">Tu proyecto · boleta</span>
+      </label>
+    </div>
+  </fieldset>
+
+  <!-- 02 · INSTITUCION PUBLICA -->
+  <fieldset class="paso rama" data-rama="pub" hidden>
+    <legend><span class="num">02</span><h2>¿Qué trámite tiene que ser hoy?</h2></legend>
+    <div class="q"><span class="et">¿Cómo lo van a comprar?</span>
+      <div class="ops" data-g="Modalidad">
+        <input type="radio" name="p-mod" id="p-mod1" value="Compra Ágil"><label for="p-mod1">⚡ Compra Ágil</label>
+        <input type="radio" name="p-mod" id="p-mod2" value="Trato directo"><label for="p-mod2">Trato directo</label>
+        <input type="radio" name="p-mod" id="p-mod3" value="Aún no lo sabemos"><label for="p-mod3">Aún no lo sabemos</label>
+      </div></div>
+    <div class="dos">
+      <div class="q"><label for="p-inst">Institución</label><input type="text" id="p-inst" data-org data-k="Institución" placeholder="Municipalidad de…"></div>
+      <div class="q"><label for="p-id">ID Mercado Público (opcional)</label><input type="text" id="p-id" data-k="ID Mercado Público" placeholder="1234-56-COT25"></div>
+    </div>
+    <div class="q"><label for="p-que">¿Qué necesitan resolver?</label><textarea id="p-que" data-k="Qué resolver" placeholder="Ej.: reservar horas en línea, ordenar las solicitudes de la OIRS, dejar de consolidar planillas a mano…"></textarea></div>
+    <div class="q"><span class="et">¿Qué tipo de solución?</span>
+      <div class="ops" data-g="Tipo de solución">
+        <input type="checkbox" id="p-t1" value="Sitio o portal web"><label for="p-t1">Sitio o portal web</label>
+        <input type="checkbox" id="p-t2" value="Automatizar un proceso"><label for="p-t2">Automatizar un proceso</label>
+        <input type="checkbox" id="p-t3" value="Datos e informes"><label for="p-t3">Datos e informes</label>
+        <input type="checkbox" id="p-t4" value="Cero Papel y firma electrónica"><label for="p-t4">Cero Papel y firma</label>
+        <input type="checkbox" id="p-t5" value="No lo sé"><label for="p-t5">No lo sé</label>
+      </div></div>
+    <div class="q"><span class="et">¿Para cuándo?</span>
+      <div class="ops" data-g="Plazo">
+        <input type="radio" name="p-pl" id="p-pl1" value="Este mes"><label for="p-pl1">Este mes</label>
+        <input type="radio" name="p-pl" id="p-pl2" value="1 a 3 meses"><label for="p-pl2">1 a 3 meses</label>
+        <input type="radio" name="p-pl" id="p-pl3" value="Sin fecha"><label for="p-pl3">Sin fecha</label>
+      </div></div>
+    <div class="q"><span class="et">Presupuesto referencial</span>
+      <div class="ops" data-g="Presupuesto">
+        <input type="radio" name="p-pr" id="p-pr1" value="Hasta 30 UTM"><label for="p-pr1">Hasta 30 UTM</label>
+        <input type="radio" name="p-pr" id="p-pr2" value="30 a 100 UTM"><label for="p-pr2">30 a 100 UTM</label>
+        <input type="radio" name="p-pr" id="p-pr3" value="Más de 100 UTM"><label for="p-pr3">Más de 100 UTM</label>
+        <input type="radio" name="p-pr" id="p-pr4" value="No lo sabemos"><label for="p-pr4">No lo sabemos</label>
+      </div></div>
+    <p class="nota"><b>Proveedor habilitado en Mercado Público.</b> Pago contra orden de compra.</p>
+  </fieldset>
+
+  <!-- 02 · EMPRESA -->
+  <fieldset class="paso rama" data-rama="emp" hidden>
+    <legend><span class="num">02</span><h2>¿Qué sigue pasando por Excel?</h2></legend>
+    <div class="dos">
+      <div class="q"><label for="e-emp">Empresa</label><input type="text" id="e-emp" data-org data-k="Empresa"></div>
+      <div class="q"><label for="e-rut">RUT (opcional)</label><input type="text" id="e-rut" data-k="RUT" placeholder="76.123.456-7"></div>
+    </div>
+    <div class="q"><label for="e-que">¿Qué quieres resolver?</label><textarea id="e-que" data-k="Qué resolver" placeholder="Ej.: cotizaciones que hoy salen a mano, un sitio que no vende, datos repartidos en cinco planillas…"></textarea></div>
+    <div class="q"><label for="e-obj">¿Cómo sabrás que funcionó?</label><input type="text" id="e-obj" data-k="Objetivo" placeholder="Ej.: responder en 1 hora y no en 2 días"></div>
+    <div class="q"><span class="et">¿Qué tipo de solución?</span>
+      <div class="ops" data-g="Tipo de solución">
+        <input type="checkbox" id="e-t1" value="Sitio web o tienda"><label for="e-t1">Sitio web o tienda</label>
+        <input type="checkbox" id="e-t2" value="Automatizar un proceso"><label for="e-t2">Automatizar un proceso</label>
+        <input type="checkbox" id="e-t3" value="Sistema o intranet a medida"><label for="e-t3">Sistema a medida</label>
+        <input type="checkbox" id="e-t4" value="Datos e informes"><label for="e-t4">Datos e informes</label>
+        <input type="checkbox" id="e-t5" value="No lo sé"><label for="e-t5">No lo sé</label>
+      </div></div>
+    <div class="q"><span class="et">¿Cómo lo armamos?</span>
+      <div class="ops" data-g="Etapas">
+        <input type="radio" name="e-et" id="e-et1" value="Todo de una vez"><label for="e-et1">Todo de una vez</label>
+        <input type="radio" name="e-et" id="e-et2" value="Por etapas"><label for="e-et2">Por etapas</label>
+        <input type="radio" name="e-et" id="e-et3" value="Propónganme"><label for="e-et3">Propónganme</label>
+      </div></div>
+    <div class="q"><span class="et">¿Para cuándo?</span>
+      <div class="ops" data-g="Plazo">
+        <input type="radio" name="e-pl" id="e-pl1" value="Este mes"><label for="e-pl1">Este mes</label>
+        <input type="radio" name="e-pl" id="e-pl2" value="1 a 3 meses"><label for="e-pl2">1 a 3 meses</label>
+        <input type="radio" name="e-pl" id="e-pl3" value="Sin fecha"><label for="e-pl3">Sin fecha</label>
+      </div></div>
+    <div class="q"><span class="et">Presupuesto</span>
+      <div class="ops" data-g="Presupuesto">
+        <input type="radio" name="e-pr" id="e-pr1" value="Hasta $1 millón"><label for="e-pr1">Hasta $1 M</label>
+        <input type="radio" name="e-pr" id="e-pr2" value="$1 a 3 millones"><label for="e-pr2">$1 a 3 M</label>
+        <input type="radio" name="e-pr" id="e-pr3" value="$3 a 10 millones"><label for="e-pr3">$3 a 10 M</label>
+        <input type="radio" name="e-pr" id="e-pr4" value="Más de $10 millones"><label for="e-pr4">Más de $10 M</label>
+        <input type="radio" name="e-pr" id="e-pr5" value="Propónganme"><label for="e-pr5">Propónganme</label>
+      </div></div>
+    <div class="q"><span class="et">¿Cómo prefieres pagar?</span>
+      <div class="ops" data-g="Método de pago">
+        <input type="radio" name="e-pa" id="e-pa1" value="Transferencia"><label for="e-pa1">Transferencia</label>
+        <input type="radio" name="e-pa" id="e-pa2" value="Por hitos"><label for="e-pa2">Por hitos</label>
+        <input type="radio" name="e-pa" id="e-pa3" value="Tarjeta"><label for="e-pa3">Tarjeta</label>
+        <input type="radio" name="e-pa" id="e-pa4" value="A convenir"><label for="e-pa4">A convenir</label>
+      </div></div>
+    <p class="nota">Emitimos <b>factura</b>.</p>
+  </fieldset>
+
+  <!-- 02 · PARTICULAR -->
+  <fieldset class="paso rama" data-rama="par" hidden>
+    <legend><span class="num">02</span><h2>¿Qué quieres que funcione?</h2></legend>
+    <div class="q"><label for="r-que">¿Qué quieres hacer?</label><textarea id="r-que" data-k="Qué resolver" placeholder="Ej.: una web para mi consulta, reservas en línea, ordenar mis clientes…"></textarea></div>
+    <div class="q"><span class="et">¿Qué tipo de solución?</span>
+      <div class="ops" data-g="Tipo de solución">
+        <input type="checkbox" id="r-t1" value="Sitio web"><label for="r-t1">Sitio web</label>
+        <input type="checkbox" id="r-t2" value="Automatizar algo"><label for="r-t2">Automatizar algo</label>
+        <input type="checkbox" id="r-t3" value="App o sistema"><label for="r-t3">App o sistema</label>
+        <input type="checkbox" id="r-t4" value="No lo sé"><label for="r-t4">No lo sé</label>
+      </div></div>
+    <div class="q"><span class="et">¿Para cuándo?</span>
+      <div class="ops" data-g="Plazo">
+        <input type="radio" name="r-pl" id="r-pl1" value="Este mes"><label for="r-pl1">Este mes</label>
+        <input type="radio" name="r-pl" id="r-pl2" value="1 a 3 meses"><label for="r-pl2">1 a 3 meses</label>
+        <input type="radio" name="r-pl" id="r-pl3" value="Sin fecha"><label for="r-pl3">Sin fecha</label>
+      </div></div>
+    <div class="q"><span class="et">Presupuesto</span>
+      <div class="ops" data-g="Presupuesto">
+        <input type="radio" name="r-pr" id="r-pr1" value="Hasta $300 mil"><label for="r-pr1">Hasta $300 mil</label>
+        <input type="radio" name="r-pr" id="r-pr2" value="$300 mil a $1 millón"><label for="r-pr2">$300 mil a $1 M</label>
+        <input type="radio" name="r-pr" id="r-pr3" value="Más de $1 millón"><label for="r-pr3">Más de $1 M</label>
+        <input type="radio" name="r-pr" id="r-pr4" value="No lo sé"><label for="r-pr4">No lo sé</label>
+      </div></div>
+    <div class="q"><span class="et">¿Cómo prefieres pagar?</span>
+      <div class="ops" data-g="Método de pago">
+        <input type="radio" name="r-pa" id="r-pa1" value="Transferencia"><label for="r-pa1">Transferencia</label>
+        <input type="radio" name="r-pa" id="r-pa2" value="Tarjeta"><label for="r-pa2">Tarjeta</label>
+        <input type="radio" name="r-pa" id="r-pa3" value="En cuotas"><label for="r-pa3">En cuotas</label>
+      </div></div>
+    <p class="nota">Emitimos <b>boleta</b>.</p>
+  </fieldset>
+
+  <!-- 03 · CONTACTO -->
+  <fieldset class="paso" id="contacto" hidden>
+    <legend><span class="num">03</span><h2>¿Dónde te respondemos?</h2></legend>
+    <div class="dos">
+      <div class="q"><label for="c-nom">Nombre</label><input type="text" id="c-nom" name="nombre" autocomplete="name"></div>
+      <div class="q" id="q-cargo"><label for="c-car">Cargo</label><input type="text" id="c-car" data-k="Cargo" autocomplete="organization-title"></div>
+      <div class="q"><label for="c-cor">Correo</label><input type="email" id="c-cor" name="correo" autocomplete="email"></div>
+      <div class="q"><label for="c-tel">Teléfono / WhatsApp</label><input type="tel" id="c-tel" name="telefono" autocomplete="tel" placeholder="+56 9"></div>
+    </div>
+    <div class="trampa" aria-hidden="true"><label for="sitioweb">Sitio web</label><input type="text" id="sitioweb" name="sitioweb" tabindex="-1" autocomplete="off"></div>
+  </fieldset>
+
+  <div class="cierre" id="cierre" hidden>
+    <div class="enviar">
+      <button class="btn" type="submit" id="enviar">Enviar →</button>
+      <small>Llega directo a hola@compai.cl.</small>
+    </div>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  </div>
+
+</form>
+</section>
+
+<footer class="pie">
+  <span class="mp"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M5 8.3l2 2 4-4.3"/></svg>Proveedor habilitado en Mercado Público</span>
+  <a href="mailto:hola@compai.cl">hola@compai.cl</a>
+</footer>
+
+</div>
+<script>
+(function () {
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbz9EDOC1XJu9ERRKHS7JyEM1Jz9op-jNRsfTLZWUgXxZoDw3t5q158VaJJap3RUfwJH/exec';
+  var RAMAS = { pub: { folio: 'EMPIEZA-PUB', nombre: 'Institución pública' },
+                emp: { folio: 'EMPIEZA-EMP', nombre: 'Empresa' },
+                par: { folio: 'EMPIEZA-PAR', nombre: 'Particular' } };
+  var f = document.getElementById('f'), msg = document.getElementById('msg'), btn = document.getElementById('enviar');
+  var contacto = document.getElementById('contacto'), cierre = document.getElementById('cierre'), qCargo = document.getElementById('q-cargo');
+  var rama = null;
+  // portada: las tres frases de LinkedIn. ?frase=a|b|c deja fija la del post
+  var FRASES = [['«Vuelva mañana.»', 'Tu trámite, hoy.'], ['«¿Me lo mandas en Excel?»', 'Ya está en el sistema.'], ['«Falta una firma.»', 'Ya no.']];
+  var fr = document.getElementById('frase'), pts = document.querySelectorAll('.puntos button'), ifr = 0, reloj = null;
+  function poner(i) { fr.firstChild.textContent = FRASES[i][0]; fr.lastChild.textContent = FRASES[i][1]; fr.classList.remove('fuera'); }
+  function mostrar(i, ya) {
+    ifr = i;
+    if (ya) poner(i); else { fr.classList.add('fuera'); setTimeout(function () { poner(i); }, 350); }
+    [].forEach.call(pts, function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+  }
+  [].forEach.call(pts, function (b, j) { b.addEventListener('click', function () { clearInterval(reloj); mostrar(j); }); });
+  var fija = { a: 0, b: 1, c: 2 }[new URLSearchParams(location.search).get('frase')];
+  if (fija !== undefined) mostrar(fija, true);
+  else if (!matchMedia('(prefers-reduced-motion: reduce)').matches) reloj = setInterval(function () { mostrar((ifr + 1) % 3); }, 4200);
+
+  function elegir(v) {
+    if (!RAMAS[v]) return;
+    rama = v;
+    [].forEach.call(document.querySelectorAll('.rama'), function (s) { s.hidden = s.getAttribute('data-rama') !== v; });
+    contacto.hidden = false; cierre.hidden = false;
+    qCargo.hidden = (v === 'par');
+  }
+  [].forEach.call(document.querySelectorAll('input[name=quien]'), function (r) {
+    r.addEventListener('change', function () {
+      elegir(r.value);
+      var s = document.querySelector('.rama[data-rama="' + r.value + '"]');
+      if (s && window.innerWidth <= 860) s.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+  // compai.cl/empieza?quien=pub|emp|par llega con la opción marcada
+  var pre = new URLSearchParams(location.search).get('quien');
+  if (RAMAS[pre]) { document.querySelector('input[name=quien][value="' + pre + '"]').checked = true; elegir(pre); }
+
+
+  // anillo: nace como un punto (el comienzo), se dibuja con el scroll y se cierra al enviar
+  var arco = document.getElementById('an-arco'), punto = document.getElementById('an-punto'), anNum = document.getElementById('an-num'),
+      anillo = document.getElementById('anillo'), barra = document.getElementById('barra'), LARGO = 2 * Math.PI * 52;
+  arco.style.strokeDasharray = LARGO;
+  function avance() {
+    var enviado = f.getAttribute('data-enviado') === '1';
+    var alto = document.documentElement.scrollHeight - innerHeight;
+    var p = enviado ? 1 : Math.max(0, Math.min(1, alto > 0 ? scrollY / alto : 0));
+    if (!enviado && !rama) p = Math.min(p, 0.33);
+    arco.style.strokeDashoffset = LARGO * (1 - p);
+    var ang = (p * 360 - 90) * Math.PI / 180;
+    punto.setAttribute('cx', (60 + 52 * Math.cos(ang)).toFixed(2)); punto.setAttribute('cy', (60 + 52 * Math.sin(ang)).toFixed(2));
+    barra.style.width = (p * 100) + '%';
+    var num = '01';
+    [].forEach.call(document.querySelectorAll('.paso:not([hidden])'), function (sec) {
+      if (sec.getBoundingClientRect().top < innerHeight * 0.55) num = sec.querySelector('.num').textContent;
+    });
+    anNum.textContent = enviado ? '✓' : num;
+    anillo.classList.toggle('listo', enviado);
+  }
+  addEventListener('scroll', avance, { passive: true }); addEventListener('resize', avance);
+  f.addEventListener('change', avance);
+  new MutationObserver(avance).observe(f, { attributes: true, attributeFilter: ['data-enviado'] });
+  avance();
+
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (f.getAttribute('data-enviado') === '1') return;
+    if (!rama) { msg.className = 'msg mal'; msg.textContent = 'Elige primero quién eres.'; return; }
+    var nombre = f.nombre.value.trim(), correo = f.correo.value.trim(), tel = f.telefono.value.trim();
+    if (!nombre || (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(correo) && tel.replace(/\D/g, '').length < 8)) {
+      msg.className = 'msg mal'; msg.textContent = 'Falta tu nombre y un correo o teléfono.'; return;
+    }
+    var activa = document.querySelector('.rama[data-rama="' + rama + '"]');
+    var resumen = [{ k: 'Quién', v: RAMAS[rama].nombre }, { k: 'Nombre', v: nombre }, { k: 'Correo', v: correo }, { k: 'Teléfono', v: tel }];
+    var nodos = [].slice.call(activa.querySelectorAll('[data-g], [data-k]'));
+    if (!qCargo.hidden) nodos.push(document.getElementById('c-car'));
+    nodos.forEach(function (n) {
+      if (n.hasAttribute('data-g')) {
+        var m = [].map.call(n.querySelectorAll('input:checked'), function (c) { return c.value; });
+        resumen.push({ k: n.getAttribute('data-g'), v: m.join(', ') });
+      } else resumen.push({ k: n.getAttribute('data-k'), v: n.value.trim() });
+    });
+    var org = activa.querySelector('[data-org]');
+    var proyecto = (RAMAS[rama].nombre + (org && org.value.trim() ? ' · ' + org.value.trim() : '')).slice(0, 100);
+    var datos = { tipo: 'init', folio: RAMAS[rama].folio, proyecto: proyecto, nombre: nombre, correo: correo, telefono: tel, sitioweb: f.sitioweb.value, resumen: resumen };
+    btn.disabled = true; msg.className = 'msg'; msg.textContent = 'Enviando…';
+    fetch(ENDPOINT, { method: 'POST', body: JSON.stringify(datos), headers: { 'Content-Type': 'text/plain;charset=utf-8' } })
+      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.error);
+        msg.className = 'msg'; msg.textContent = 'Listo. Tus respuestas llegaron a hola@compai.cl. Te escribimos pronto.';
+        [].forEach.call(f.querySelectorAll('input, textarea, button'), function (el) { el.disabled = true; });
+        f.setAttribute('data-enviado', '1');
+      })
+      .catch(function () {
+        btn.disabled = false; msg.className = 'msg mal'; msg.textContent = 'No se pudo enviar. Escríbenos a hola@compai.cl.';
+      });
+  });
+})();
+</script>
+</body>
+</html>

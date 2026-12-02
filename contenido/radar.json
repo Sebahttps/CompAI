@@ -3,73 +3,8 @@
  "generado": "2026-12-02T11:04",
  "fecha": "02-12-2026 11:04",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 299,
+ "candidatas": 267,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "CONTRATACIÓN DE SERVICIO DE SISTEMA DE GESTIÓN DE ASISTENCIA EN LA NUBE (SAAS) PARA HASTA 150 USUARIOS, Y SUMINISTRO E INSTALACIÓN DE RELOJ CONTROL BIOMÉTRICO",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1456835-40-COT26",
-   "monto": "$4.600.000",
-   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DEL LITORAL · Region de Valparaiso",
-   "fecha": "02-12-2026 17:00",
-   "cierre_iso": "2026-12-02 17:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Renovación del mantenimiento del software Navicat Premium - 1 Year Software Maintenance por 12 (doce) meses (6 usuarios",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "721703-169-COT26",
-   "monto": "$3.171.350",
-   "organismo": "AGENCIA DE CALIDAD DE LA EDUCACION · Region Metropolitana de Santiago",
-   "fecha": "02-12-2026 17:20",
-   "cierre_iso": "2026-12-02 17:20",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "SC 6658 LICENCIA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "2704-2427-COT26",
-   "monto": "$481.000",
-   "organismo": "UNIVERSIDAD DEL BIO BIO · Region del Biobio",
-   "fecha": "02-12-2026 17:40",
-   "cierre_iso": "2026-12-02 17:40",
-   "quedan": "quedan 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Compra de notebook e impresora",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "2783-385-COT26",
-   "monto": "$3",
-   "organismo": "I MUNICIPALIDAD DE LA LIGUA · Region de Valparaiso",
-   "fecha": "02-12-2026 17:45",
-   "cierre_iso": "2026-12-02 17:45",
-   "quedan": "quedan 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Suscripción de medio periodístico digital",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1324-19-COT26",
-   "monto": "$130.000",
-   "organismo": "CORPORACION DE FOMENTO DE LA PRODUCCION · Region Metropolitana de Santiago",
-   "fecha": "02-12-2026 17:48",
-   "cierre_iso": "2026-12-02 17:48",
-   "quedan": "quedan 1 h"
-  },
   {
    "marca": "GO",
    "nombre": "ADQUISICIÓN DE LICENCIAS ADOBE CREATIVE  CLOUD PRO PARA LA SUBSECRETARÍA DE EDUCACIÓN.",
@@ -81,7 +16,72 @@
    "organismo": "Subsecretaria de Educación · Region Metropolitana de Santiago",
    "fecha": "02-12-2026 19:15",
    "cierre_iso": "2026-12-02 19:15",
-   "quedan": "quedan 2 h"
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "RELOJ CONTROL DE ASISTENCIA",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2199-283-COT26",
+   "monto": "$140.000",
+   "organismo": "INSTITUTO NACIONAL DE GERIATRIA PRESIDENTE EDO FRE · Region Metropolitana de Santiago",
+   "fecha": "02-12-2026 22:01",
+   "cierre_iso": "2026-12-02 22:01",
+   "quedan": "quedan 3 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "LICENCIA IA",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1071775-97-COT26",
+   "monto": "$329.000",
+   "organismo": "UNIVERSIDAD DE LOS LAGOS · Region de Los Lagos",
+   "fecha": "03-12-2026 08:45",
+   "cierre_iso": "2026-12-03 08:45",
+   "quedan": "quedan 13 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "RENOVACION LICENCIAS FRESHDESK",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1305543-128-COT26",
+   "monto": "$2.500.000",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE MARGA MARGA · Region de Valparaiso",
+   "fecha": "03-12-2026 09:00",
+   "cierre_iso": "2026-12-03 09:00",
+   "quedan": "quedan 14 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN DE UNIDADES DE DISTRIBUCIÓN DE ENERGÍA (PDU) Y SISTEMAS DE ALIMENTACIÓN ININTERRUMPIDA (UPS) PARA EL ARCHIVO NACIONAL",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1191449-41-COT26",
+   "monto": "$7.280.200",
+   "organismo": "ARCHIVO NACIONAL · Region Metropolitana de Santiago",
+   "fecha": "03-12-2026 09:00",
+   "cierre_iso": "2026-12-03 09:00",
+   "quedan": "quedan 14 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN DE COMPUTADOR DE ESCRITORIO PARA TELESALUD",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1213002-444-COT26",
+   "monto": "$580.000",
+   "organismo": "CORP MUNICIPAL DE EDUCACION Y SAL · Region Metropolitana de Santiago",
+   "fecha": "03-12-2026 09:00",
+   "cierre_iso": "2026-12-03 09:00",
+   "quedan": "quedan 14 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +94,7 @@
    "organismo": "Corporacion Municipal de Deportes y Recreación de  · Region de Antofagasta",
    "fecha": "04-12-2026 08:17",
    "cierre_iso": "2026-12-04 08:17",
-   "quedan": "quedan 39 h"
+   "quedan": "quedan 37 h"
   },
   {
    "marca": "NO-GO",
