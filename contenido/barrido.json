@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-01",
+ "fecha": "2026-12-02",
  "fuente": "API de Mercado Público · licitaciones activas, todas las modalidades",
- "barridas": 4519,
+ "barridas": 4603,
  "filas": [
   {
    "marca": "GO",
@@ -79,7 +79,7 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
-   "id": "REQUERIMIENTO DE SERVICIOS INFORMÁTICOS",
+   "id": "PLATAFORMA DE PREPARACIÓN PARA EL EXAMEN TOEIC LISTENING …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   }
