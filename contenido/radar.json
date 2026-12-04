@@ -1,9 +1,9 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-02T20:20",
- "fecha": "02-12-2026 20:20",
+ "generado": "2026-12-03T22:37",
+ "fecha": "03-12-2026 22:37",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 200,
+ "candidatas": 730,
  "filas": [
   {
    "marca": "GO",
@@ -13,9 +13,22 @@
    "score": 100,
    "codigo": "2021-317-COT26",
    "monto": "$7.244.000",
-   "organismo": "ESTADO MAYOR CONJUNTO · Region Metropolitana de Santiago",
+   "organismo": "ESTADO MAYOR CONJUNTO · Región Metropolitana de Santiago",
    "fecha": "04-12-2026 05:22",
    "cierre_iso": "2026-12-04 05:22",
+   "quedan": "quedan 5 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Mantención carrocería camión recolector”",
+   "linea": "L5",
+   "linea_nombre": "Soluciones Web y Desarrollo Customizado",
+   "score": 100,
+   "codigo": "1343645-124-COT26",
+   "monto": "$7.200.000",
+   "organismo": "I MUNICIPALIDAD DE O HIGGINS · Región Aysén del General Carlos Ibáñez del Campo",
+   "fecha": "04-12-2026 05:57",
+   "cierre_iso": "2026-12-04 05:57",
    "quedan": "quedan 6 h"
   },
   {
@@ -29,7 +42,7 @@
    "organismo": "I MUNICIPALIDAD DE ISLA DE PASCUA · Región de Valparaíso",
    "fecha": "04-12-2026 06:00",
    "cierre_iso": "2026-12-04 06:00",
-   "quedan": "quedan 7 h"
+   "quedan": "quedan 6 h"
   },
   {
    "marca": "GO",
@@ -42,20 +55,33 @@
    "organismo": "I MUNICIPALIDAD DE ISLA DE PASCUA · Región de Valparaíso",
    "fecha": "04-12-2026 06:00",
    "cierre_iso": "2026-12-04 06:00",
-   "quedan": "quedan 7 h"
+   "quedan": "quedan 6 h"
   },
   {
    "marca": "GO",
-   "nombre": "LICENCIA MICROSOFT OFFICE PROFECIONAL PLUS 2024",
+   "nombre": "ADQUISICION DE CÁMARA FOTOGRÁFICA Y ACCESORIOS - DETALLES DE LOS PRODUCTOS Y ENVÍO EN ADJUNTO MEMO N°342",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
    "score": 100,
-   "codigo": "2374-148-COT26",
-   "monto": "$3.300.000",
-   "organismo": "Cementerio General · Región Metropolitana de Santiago",
-   "fecha": "04-12-2026 08:00",
-   "cierre_iso": "2026-12-04 08:00",
-   "quedan": "quedan 9 h"
+   "codigo": "4044-810-COT26",
+   "monto": "$1.200.000",
+   "organismo": "I MUNICIPALIDAD DE ISLA DE PASCUA · Región de Valparaíso",
+   "fecha": "04-12-2026 06:00",
+   "cierre_iso": "2026-12-04 06:00",
+   "quedan": "quedan 6 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "SERVICIO ELABORACIÓN DE ANTEPROYECTO DE INSTALACIONES ELÉCTRICAS  - DETALLES DEL SERVICIO EN ADJUNTO MEMO N°382.",
+   "linea": "L3",
+   "linea_nombre": "Cloud, Data & Operations",
+   "score": 100,
+   "codigo": "4044-809-COT26",
+   "monto": "$7.000.000",
+   "organismo": "I MUNICIPALIDAD DE ISLA DE PASCUA · Región de Valparaíso",
+   "fecha": "04-12-2026 06:00",
+   "cierre_iso": "2026-12-04 06:00",
+   "quedan": "quedan 6 h"
   },
   {
    "marca": "NO-GO",
@@ -68,46 +94,20 @@
    "organismo": "Corporacion Municipal de Deportes y Recreación de  · Región de Antofagasta",
    "fecha": "04-12-2026 08:17",
    "cierre_iso": "2026-12-04 08:17",
-   "quedan": "quedan 9 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "LICENCIA SOFTWARE PDF NITRO, PARA TRANSPARENCIA MUNICIPAL, LOTA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "3017-933-COT26",
-   "monto": "$300.000",
-   "organismo": "I MUNICIPALIDAD DE LOTA · Región del Biobío",
-   "fecha": "04-12-2026 09:00",
-   "cierre_iso": "2026-12-04 09:00",
-   "quedan": "quedan 10 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Adquisición de licencias y suscripciones de software",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1483330-21-COT26",
-   "monto": "$5.843.444",
-   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO · Región Metropolitana de Santiago",
-   "fecha": "04-12-2026 09:00",
-   "cierre_iso": "2026-12-04 09:00",
-   "quedan": "quedan 10 h"
+   "quedan": "quedan 8 h"
   },
   {
    "marca": "NO-GO",
-   "nombre": "NOTEBOOK, COMPUTADORES Y IMPRESORA 3D",
+   "nombre": "REPUESTO PARA MONITOR DESFIBRILADOR MINDRAY",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
-   "score": 30,
-   "codigo": "624-131-COT26",
-   "monto": "$4.685.930",
-   "organismo": "GOBIERNO REGIONAL IV REGION COQUIMBO · Región de Coquimbo",
-   "fecha": "04-12-2026 10:00",
-   "cierre_iso": "2026-12-04 10:00",
-   "quedan": "quedan 11 h"
+   "score": 25,
+   "codigo": "407-239-COT26",
+   "monto": "$404.362",
+   "organismo": "HOSPITAL GUILLERMO GRANT BENAVENTE DE CO · Región del Biobío",
+   "fecha": "04-12-2026 13:46",
+   "cierre_iso": "2026-12-04 13:46",
+   "quedan": "quedan 14 h"
   }
  ]
 }
