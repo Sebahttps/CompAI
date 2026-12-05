@@ -1,16 +1,8 @@
 {
- "fecha": "2026-12-04",
+ "fecha": "2026-12-05",
  "fuente": "API de Mercado Público · licitaciones activas, todas las modalidades",
- "barridas": 4709,
+ "barridas": 4829,
  "filas": [
-  {
-   "marca": "GO",
-   "rubro": "SERVICIOS INFORMÁTICOS",
-   "tipo": "servicio",
-   "id": "REALIZARÁ UNA COPIA DE MANDANTE, Y REQUIERE REALIZAR UNA …",
-   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
-   "cierre": "propuesta lista"
-  },
   {
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
@@ -31,7 +23,7 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
-   "id": "SERVICIO DE SOFTWARE Y EQUIPOS EN COMODATO PARA LABORATORIO …",
+   "id": "SOFTWARE SAAS PARA LA GESTIÓN DE SEGURIDAD MUNICIPAL E …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   },
@@ -39,7 +31,7 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
-   "id": "SOFTWARE SAAS PARA LA GESTIÓN DE SEGURIDAD MUNICIPAL E …",
+   "id": "CONTRATACIÓN DEL SERVICIO DE CLOUD COMPUTING Y ASOCIADOS …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   },
@@ -80,6 +72,14 @@
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
    "id": "SE REQUIERE ADQUIRIR SISTEMA DE SOFTWARE PARA RESPALDAR Y …",
+   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
+   "cierre": "propuesta lista"
+  },
+  {
+   "marca": "GO",
+   "rubro": "SERVICIOS INFORMÁTICOS",
+   "tipo": "servicio",
+   "id": "SERVICIO DE SISTEMA DE INFORMACIÓN CONTABLE INTEGRADO PARA …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   }
