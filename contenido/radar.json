@@ -1,21 +1,21 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-04T12:06",
- "fecha": "04-12-2026 12:06",
+ "generado": "2026-12-05T09:32",
+ "fecha": "05-12-2026 09:32",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 392,
+ "candidatas": 908,
  "filas": [
   {
    "marca": "GO",
-   "nombre": "Compra de notebook e impresora",
+   "nombre": "SOFTWARE PARA SOPORTE E INFORMATICA",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
    "score": 100,
-   "codigo": "2783-390-COT26",
-   "monto": "$1.272.786",
-   "organismo": "I MUNICIPALIDAD DE LA LIGUA · Región de Valparaíso",
-   "fecha": "05-12-2026 09:00",
-   "cierre_iso": "2026-12-05 09:00",
+   "codigo": "3594-1182-COT26",
+   "monto": "$344.325",
+   "organismo": "I MUNICIPALIDAD DE PORTEZUELO · Región del Ñuble",
+   "fecha": "05-12-2026 09:41",
+   "cierre_iso": "2026-12-05 09:41",
    "quedan": "queda menos de 1 h"
   },
   {
@@ -29,7 +29,7 @@
    "organismo": "LO BARNECHEA SERVICIOS · Región Metropolitana de Santiago",
    "fecha": "05-12-2026 10:57",
    "cierre_iso": "2026-12-05 10:57",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -42,7 +42,20 @@
    "organismo": "EJERCITO DE CHILE HOSPITAL MILITAR DE SANTIAGO · Región Metropolitana de Santiago",
    "fecha": "05-12-2026 11:00",
    "cierre_iso": "2026-12-05 11:00",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICION DE MATERIALES PARA TALLER SALUTOGENICO PARA PROGRAMA HOSPITAL AMIGO HOSPITAL SAN JOSE DE CASABLANCA",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "899-235-COT26",
+   "monto": "$170.000",
+   "organismo": "Hospital San Jose - Casablanca · Región de Valparaíso",
+   "fecha": "05-12-2026 11:03",
+   "cierre_iso": "2026-12-05 11:03",
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -55,46 +68,33 @@
    "organismo": "EJERCITO DE CHILE HOSPITAL MILITAR DE SANTIAGO · Región Metropolitana de Santiago",
    "fecha": "05-12-2026 11:15",
    "cierre_iso": "2026-12-05 11:15",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
-   "nombre": "SOL924-SEGURIDAD-COMPUTADOR PROG. LAZOS.",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
+   "nombre": "Mantención, Reparación y Hermoseamiento de la Plaza Villa 2000 y Villa Milenium, Comuna de Pozo Almonte",
+   "linea": "L5",
+   "linea_nombre": "Soluciones Web y Desarrollo Customizado",
    "score": 100,
-   "codigo": "2432-1029-COT26",
-   "monto": "$2.246.160",
-   "organismo": "I MUNICIPALIDAD ESTACION CENTRAL · Región Metropolitana de Santiago",
-   "fecha": "05-12-2026 11:36",
-   "cierre_iso": "2026-12-05 11:36",
-   "quedan": "quedan 2 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA VALLE DIGUILLÍN REQUIERE LA COMPRA DE LICENCIAS DE EGRESO ENSEÑANZA BASICA Y CERTIFICADOS DE EGRESO DE  KINDER",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1375761-397-COT26",
-   "monto": "$1.500.000",
-   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA VALLE DIGUILLÍN · Región del Ñuble",
-   "fecha": "05-12-2026 12:00",
-   "cierre_iso": "2026-12-05 12:00",
-   "quedan": "quedan 3 h"
+   "codigo": "2591-2693-COT26",
+   "monto": "$3.100.000",
+   "organismo": "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE · Región de Tarapacá",
+   "fecha": "05-12-2026 11:29",
+   "cierre_iso": "2026-12-05 11:29",
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "NO-GO",
-   "nombre": "ADQUISICIÓN DE IMPRESORAS MULTIFUNCIONALES Y TABLET PARA ESCUELA CARDONAL DE PANILONCO.",
+   "nombre": "IMPRESORA MULTIFUNCIONAL , DEPTO SALUD TUCAPEL",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
    "score": 30,
-   "codigo": "3928-480-COT26",
-   "monto": "$2.000.000",
-   "organismo": "Educación Municipal · Región del Libertador General Bernardo O´Higgins",
-   "fecha": "06-12-2026 15:42",
-   "cierre_iso": "2026-12-06 15:42",
-   "quedan": "quedan 30 h"
+   "codigo": "3309-458-COT26",
+   "monto": "$650.000",
+   "organismo": "Departamento Comunal de Salud · Región del Biobío",
+   "fecha": "05-12-2026 18:00",
+   "cierre_iso": "2026-12-05 18:00",
+   "quedan": "quedan 8 h"
   },
   {
    "marca": "NO-GO",
