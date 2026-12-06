@@ -1,9 +1,9 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-06T00:26",
- "fecha": "06-12-2026 00:26",
+ "generado": "2026-12-06T19:01",
+ "fecha": "06-12-2026 19:01",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 738,
+ "candidatas": 743,
  "filas": [
   {
    "marca": "GO",
@@ -16,7 +16,7 @@
    "organismo": "Juzgado de Garantia de La Calera · Región de Valparaíso",
    "fecha": "06-12-2026 20:00",
    "cierre_iso": "2026-12-06 20:00",
-   "quedan": "quedan 1 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -29,7 +29,7 @@
    "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA · Región Metropolitana de Santiago",
    "fecha": "06-12-2026 20:05",
    "cierre_iso": "2026-12-06 20:05",
-   "quedan": "quedan 1 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -42,7 +42,7 @@
    "organismo": "I MUNICIPALIDAD DE MALLOA · Región del Libertador General Bernardo O´Higgins",
    "fecha": "06-12-2026 22:00",
    "cierre_iso": "2026-12-06 22:00",
-   "quedan": "quedan 3 h"
+   "quedan": "quedan 2 h"
   },
   {
    "marca": "GO",
@@ -55,7 +55,7 @@
    "organismo": "I MUNICIPALIDAD DE ISLA DE PASCUA · Región de Valparaíso",
    "fecha": "07-12-2026 06:00",
    "cierre_iso": "2026-12-07 06:00",
-   "quedan": "quedan 11 h"
+   "quedan": "quedan 10 h"
   },
   {
    "marca": "GO",
@@ -68,7 +68,7 @@
    "organismo": "I MUNICIPALIDAD DE COPIAPO · Región de Atacama",
    "fecha": "07-12-2026 08:00",
    "cierre_iso": "2026-12-07 08:00",
-   "quedan": "quedan 13 h"
+   "quedan": "quedan 12 h"
   },
   {
    "marca": "GO",
@@ -81,7 +81,7 @@
    "organismo": "I MUNICIPALIDAD DE COPIAPO · Región de Atacama",
    "fecha": "07-12-2026 08:00",
    "cierre_iso": "2026-12-07 08:00",
-   "quedan": "quedan 13 h"
+   "quedan": "quedan 12 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +94,7 @@
    "organismo": "I MUNICIPALIDAD DE PLACILLA · Región del Libertador General Bernardo O´Higgins",
    "fecha": "07-12-2026 10:00",
    "cierre_iso": "2026-12-07 10:00",
-   "quedan": "quedan 15 h"
+   "quedan": "quedan 14 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "HOSPITAL GUILLERMO GRANT BENAVENTE DE CO · Región del Biobío",
    "fecha": "07-12-2026 15:00",
    "cierre_iso": "2026-12-07 15:00",
-   "quedan": "quedan 20 h"
+   "quedan": "quedan 19 h"
   }
  ]
 }
