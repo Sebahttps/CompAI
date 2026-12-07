@@ -3,85 +3,46 @@
  "generado": "2026-12-06T19:01",
  "fecha": "06-12-2026 19:01",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 743,
+ "candidatas": 593,
  "filas": [
   {
    "marca": "GO",
-   "nombre": "Compra de parlantes y otros",
+   "nombre": "DAG N°10000/90 ADQ. DE TONER",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
    "score": 100,
-   "codigo": "682935-28-COT26",
-   "monto": "$600.000",
-   "organismo": "Juzgado de Garantia de La Calera · Región de Valparaíso",
-   "fecha": "06-12-2026 20:00",
-   "cierre_iso": "2026-12-06 20:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE LANCETAS DESECHABLES PARA CONTROL DE GLICEMIA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1057491-2206-COT26",
-   "monto": "$500.000",
-   "organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL LUIS CALVO MACKENNA · Región Metropolitana de Santiago",
-   "fecha": "06-12-2026 20:05",
-   "cierre_iso": "2026-12-06 20:05",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICION DE CAMILLAS CLINICAS PROGRAMA MAIS CESFAM PELEQUEN",
-   "linea": "L3",
-   "linea_nombre": "Cloud, Data & Operations",
-   "score": 100,
-   "codigo": "3636-287-COT26",
-   "monto": "$259.980",
-   "organismo": "I MUNICIPALIDAD DE MALLOA · Región del Libertador General Bernardo O´Higgins",
-   "fecha": "06-12-2026 22:00",
-   "cierre_iso": "2026-12-06 22:00",
-   "quedan": "quedan 2 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICION SILLAS PLASTICAS E IMPLEMENTOS MANTENCION Y DESMALEZADO - SOLICITA PRODUCCIONES",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "4044-828-COT26",
-   "monto": "$7.100.000",
-   "organismo": "I MUNICIPALIDAD DE ISLA DE PASCUA · Región de Valparaíso",
-   "fecha": "07-12-2026 06:00",
-   "cierre_iso": "2026-12-07 06:00",
-   "quedan": "quedan 10 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "RENOVACIÓN DE LICENCIA DE SOFTWARE CYPE - SECPLA - OS 155804 - G.A.C",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "2380-2666-COT26",
-   "monto": "$1.200.000",
-   "organismo": "I MUNICIPALIDAD DE COPIAPO · Región de Atacama",
-   "fecha": "07-12-2026 08:00",
-   "cierre_iso": "2026-12-07 08:00",
-   "quedan": "quedan 12 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE LICENCIA ANUAL DE SOFTWARE DE DISEÑO Y CÁLCULO LUMÍNICO - SECPLA - OS 155805 - G.A.C",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "2380-2665-COT26",
+   "codigo": "2021-329-COT26",
    "monto": "$400.000",
-   "organismo": "I MUNICIPALIDAD DE COPIAPO · Región de Atacama",
-   "fecha": "07-12-2026 08:00",
-   "cierre_iso": "2026-12-07 08:00",
-   "quedan": "quedan 12 h"
+   "organismo": "ESTADO MAYOR CONJUNTO · Región Metropolitana de Santiago",
+   "fecha": "07-12-2026 10:00",
+   "cierre_iso": "2026-12-07 10:00",
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN DE TÓNER PARA IMPRESORAS, DESTINADAS A LA DIRECCIÓN DE LOGÍSTICA Y DEPARTAMENTO DE ADQUISICIONES Y ABASTECIMIENTO L.2",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "3179-349-COT26",
+   "monto": "$7.280.200",
+   "organismo": "DIRECCION DE LOGISTICA DE CARABINEROS · Región Metropolitana de Santiago",
+   "fecha": "07-12-2026 10:00",
+   "cierre_iso": "2026-12-07 10:00",
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Adquisición de materiales varios, DIDECO - Transformando barrios.",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2427-1489-COT26",
+   "monto": "$380.000",
+   "organismo": "I MUNICIPALIDAD DE VALPARAISO · Región de Valparaíso",
+   "fecha": "07-12-2026 10:00",
+   "cierre_iso": "2026-12-07 10:00",
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +55,46 @@
    "organismo": "I MUNICIPALIDAD DE PLACILLA · Región del Libertador General Bernardo O´Higgins",
    "fecha": "07-12-2026 10:00",
    "cierre_iso": "2026-12-07 10:00",
-   "quedan": "quedan 14 h"
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICION CERRADURA DIGITAL DE SEGURIDAD SOBREPUESTA",
+   "linea": "L5",
+   "linea_nombre": "Soluciones Web y Desarrollo Customizado",
+   "score": 100,
+   "codigo": "4229-163-COT26",
+   "monto": "$400.000",
+   "organismo": "Carabineros de Chile - VIII Zona Bio Bio · Región del Biobío",
+   "fecha": "07-12-2026 11:00",
+   "cierre_iso": "2026-12-07 11:00",
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "La Fiscalía Supraterritorial del Ministerio Público requiere adquirir 10 parlantes de computador con puerto USB , y 20 kit de mouse con teclado alámbricos.",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1506814-39-COT26",
+   "monto": "$300.000",
+   "organismo": "MIISTERIO PÚBLICO · Región Metropolitana de Santiago",
+   "fecha": "07-12-2026 11:00",
+   "cierre_iso": "2026-12-07 11:00",
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "PRODUCTOS  ERGONOMICO.",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "591-61-COT26",
+   "monto": "$93.415",
+   "organismo": "FONDO NACIONAL DE SALUD · Región Metropolitana de Santiago",
+   "fecha": "07-12-2026 11:00",
+   "cierre_iso": "2026-12-07 11:00",
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "HOSPITAL GUILLERMO GRANT BENAVENTE DE CO · Región del Biobío",
    "fecha": "07-12-2026 15:00",
    "cierre_iso": "2026-12-07 15:00",
-   "quedan": "quedan 19 h"
+   "quedan": "quedan 5 h"
   }
  ]
 }

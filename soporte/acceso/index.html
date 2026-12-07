@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Acceso por proyecto · IT ok_ | CompAI</title>
+<link rel="icon" href="/soporte/app/favicon-32.png" type="image/png" sizes="32x32">
+<!--
+  IT ok_ · Acceso por proyecto.  Esta página NO guarda ni contiene claves, correos ni maquetas:
+  habla con el portero de Google (Apps Script) que sí las guarda. Sin CDN.
+  TEXTOS NUEVOS = PROPUESTOS, esperan el visto de Sebastián (lista en el reporte del 06-12-2026).
+-->
+<style>
+@font-face{font-family:'Space Grotesk';font-weight:300 700;font-display:swap;src:url(/css/fuentes/spacegrotesk-var-latin.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:500;font-display:swap;src:url(/css/fuentes/plexmono-500-latin.woff2) format('woff2')}
+:root{--ti:#16294D;--pet:#0F5C7A;--tinta:#0F172A;--mute:#64748B;--linea:#E2E8F0;--ok:#1d6b45;--mal:#9b2c1f}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Space Grotesk',system-ui,sans-serif;color:var(--tinta);min-height:100vh;background:#fff linear-gradient(#EDEFF2 1px,transparent 1px) 0 0/48px 48px;position:relative;padding:28px 16px 90px}
+.wrap{max-width:980px;margin:0 auto}
+.marca{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.marca img{width:46px;height:46px}.marca b{font-size:22px;color:var(--ti)}
+.marca b i{font-family:'IBM Plex Mono',monospace;font-style:normal;font-weight:500}
+h1{font-size:26px;color:var(--ti);margin:14px 0 4px}
+.sub{color:var(--mute);font-size:14px;margin-bottom:18px}
+.caja{background:rgba(255,255,255,.92);border:1px solid var(--linea);border-top:4px solid var(--ti);border-radius:14px;padding:22px;box-shadow:0 8px 30px rgba(15,23,42,.06)}
+.tabs{display:flex;gap:8px;margin-bottom:16px}
+.tabs button{font:inherit;padding:8px 16px;border-radius:999px;border:1px solid var(--linea);background:#fff;cursor:pointer;color:var(--ti)}
+.tabs button[aria-selected=true]{background:var(--ti);color:#fff;border-color:var(--ti)}
+label{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:12px 0 4px}
+input[type=text],input[type=email],input[type=password]{width:100%;padding:11px 12px;border:1px solid #CBD5E1;border-radius:9px;font:inherit;background:#fff}
+.btn{font:inherit;font-weight:600;background:var(--ti);color:#fff;border:0;border-radius:9px;padding:10px 16px;cursor:pointer;margin-top:14px}
+.btn.sec{background:#fff;color:var(--ti);border:1px solid var(--ti)}
+.btn.chico{padding:5px 10px;font-size:13px;margin:0}
+.btn:disabled{opacity:.5;cursor:wait}
+.msg{margin-top:12px;font-size:14px;padding:9px 12px;border-radius:8px;display:none}
+.msg.mal{display:block;background:#FDECEA;color:var(--mal);border:1px solid #f3c5bf}
+.msg.ok{display:block;background:#E5F4EC;color:var(--ok);border:1px solid #b9dfca}
+.oculto{display:none!important}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+th,td{padding:9px 8px;border-bottom:1px solid var(--linea);text-align:left;vertical-align:middle}
+th{font-family:'IBM Plex Mono',monospace;font-size:11px;text-transform:uppercase;color:var(--mute)}
+.tabla{overflow-x:auto}
+.pill{font-size:12px;padding:2px 9px;border-radius:99px;background:#E2E8F0}
+.pill.ok{background:#D9F0E3;color:var(--ok)}.pill.mal{background:#FADBD6;color:var(--mal)}
+.proy{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--linea)}
+.chk{display:inline-flex;gap:6px;align-items:center;margin-right:12px;font-size:14px}
+h2{font-size:17px;color:var(--ti);margin:22px 0 4px}
+iframe#maq{width:100%;height:78vh;border:1px solid var(--linea);border-radius:10px;margin-top:12px;background:#fff}
+.alma{position:fixed;right:20px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:113px;height:20px}
+.alma img{position:absolute;top:-12px;left:0;width:113px;height:auto;display:block}
+.fila{display:flex;gap:10px;flex-wrap:wrap}.fila>div{flex:1;min-width:200px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="marca"><img src="/soporte/app/icon.svg" alt=""><b>IT <i>ok_</i></b></div>
+  <h1>Acceso por proyecto</h1>
+  <p class="sub">Cada proyecto tiene su espacio. Si tienes acceso, verás solo el tuyo.</p>
+
+  <div class="caja">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tUsu" aria-selected="true">Entrar</button>
+      <button role="tab" id="tAdm" aria-selected="false">Administrar</button>
+    </div>
+
+    <!-- ENTRAR (usuario) -->
+    <div id="vUsu">
+      <form id="fUsu" autocomplete="on">
+        <label for="uCorreo">Correo</label><input id="uCorreo" type="email" autocomplete="username" required>
+        <label for="uClave">Clave</label><input id="uClave" type="password" autocomplete="current-password" required>
+        <button class="btn" type="submit">Entrar</button>
+      </form>
+      <div id="proyectos" class="oculto"></div>
+      <iframe id="maq" class="oculto" title="Maqueta del proyecto" sandbox="allow-scripts"></iframe>
+    </div>
+
+    <!-- ADMINISTRAR (Sebastián) -->
+    <div id="vAdm" class="oculto">
+      <form id="fAdm">
+        <label for="aClave">Clave de administración</label><input id="aClave" type="password" autocomplete="off" required>
+        <button class="btn" type="submit">Abrir panel</button>
+      </form>
+      <div id="panel" class="oculto">
+        <h2>Proyectos</h2><div id="lProy"></div>
+        <h2>Usuarios</h2><div class="tabla"><table><thead><tr><th>Correo</th><th>Nombre</th><th>Proyectos</th><th>Estado</th><th></th></tr></thead><tbody id="lUsu"></tbody></table></div>
+        <h2>Agregar o actualizar un usuario</h2>
+        <div class="fila"><div><label for="nCorreo">Correo</label><input id="nCorreo" type="email" autocomplete="off"></div><div><label for="nNombre">Nombre</label><input id="nNombre" type="text" autocomplete="off"></div></div>
+        <label>Proyectos que puede ver</label><div id="nProy"></div>
+        <label for="nClave">Clave nueva (mínimo 8; vacío = no cambiar)</label><input id="nClave" type="password" autocomplete="new-password">
+        <button class="btn" id="bGuardar" type="button">Guardar usuario</button>
+        <h2>Nuevo proyecto</h2>
+        <div class="fila"><div><label for="pId">Código</label><input id="pId" type="text" placeholder="0002-PAR-FOR26" autocomplete="off"></div><div><label for="pNombre">Nombre</label><input id="pNombre" type="text" autocomplete="off"></div></div>
+        <label for="pArch">Maqueta (archivo .html, opcional)</label><input id="pArch" type="file" accept=".html,text/html">
+        <button class="btn sec" id="bProy" type="button">Guardar proyecto</button>
+      </div>
+    </div>
+    <div id="msg" class="msg" role="status"></div>
+  </div>
+</div>
+<a class="alma" href="https://compai.cl/" aria-label="alma compAI"><img src="/media/logo-compai-mono.svg" alt="compA\" width="372" height="131"></a>
+
+<script>
+/* La URL del portero la escribe el desplegador (desplegar_acceso.py). No es un secreto: sin clave no abre nada. */
+var ACCESO_URL = "";
+
+var $ = function (id) { return document.getElementById(id); };
+var ficha = "";        // sesión del usuario: solo en memoria
+var claveAdmin = "";   // clave de administración: solo en memoria, se pierde al cerrar la pestaña
+var datosAdm = null;
+
+function aviso(t, tipo) { var m = $("msg"); m.textContent = t || ""; m.className = "msg" + (t ? " " + (tipo || "mal") : ""); }
+var ERRORES = { credenciales: "Correo o clave incorrectos.", bloqueado: "Demasiados intentos. Espera 15 minutos.", sesion: "La sesión venció. Entra de nuevo.",
+  sin_permiso: "Ese proyecto no está habilitado para ti.", sin_maqueta: "Este proyecto aún no tiene maqueta cargada.", admin_apagado: "El panel de administración aún no está activado.",
+  clave_corta: "La clave debe tener al menos 8 caracteres.", correo: "El correo no es válido.", id: "El código solo admite letras, números, guion y guion bajo (3 a 40).",
+  nombre: "Falta el nombre.", maqueta_grande: "La maqueta pesa demasiado (máximo 400 KB).", interno: "Error del servicio. Intenta de nuevo." };
+
+function llamar(cuerpo) {
+  if (!ACCESO_URL) { aviso("El acceso aún no está conectado."); return Promise.resolve(null); }
+  return fetch(ACCESO_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(cuerpo) })
+    .then(function (r) { return r.json(); })
+    .then(function (j) { if (!j.ok) { aviso(ERRORES[j.error] || "No se pudo completar."); return null; } aviso(""); return j; })
+    .catch(function () { aviso("Sin conexión con el servicio."); return null; });
+}
+function hacer(n, tag, txt, cls) { var e = document.createElement(tag); if (txt) e.textContent = txt; if (cls) e.className = cls; n && n.appendChild(e); return e; }
+
+/* pestañas */
+function pestana(adm) {
+  $("tUsu").setAttribute("aria-selected", String(!adm)); $("tAdm").setAttribute("aria-selected", String(adm));
+  $("vUsu").classList.toggle("oculto", adm); $("vAdm").classList.toggle("oculto", !adm); aviso("");
+}
+$("tUsu").onclick = function () { pestana(false); }; $("tAdm").onclick = function () { pestana(true); };
+
+/* ---- usuario ---- */
+$("fUsu").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var b = e.target.querySelector("button"); b.disabled = true;
+  llamar({ a: "entrar", correo: $("uCorreo").value, clave: $("uClave").value }).then(function (j) {
+    b.disabled = false; $("uClave").value = ""; if (!j) return;
+    ficha = j.ficha; $("fUsu").classList.add("oculto");
+    var box = $("proyectos"); box.classList.remove("oculto"); box.textContent = "";
+    hacer(box, "h2", "Hola, " + j.nombre);
+    if (!j.proyectos.length) hacer(box, "p", "Aún no tienes proyectos habilitados.", "sub");
+    j.proyectos.forEach(function (p) {
+      var f = hacer(box, "div", "", "proy"); hacer(f, "span", p.id + " · " + p.nombre);
+      var v = hacer(f, "button", "Ver maqueta", "btn chico"); v.onclick = function () { verUsuario(p.id); };
+    });
+    var s = hacer(box, "button", "Salir", "btn sec chico"); s.style.marginTop = "14px"; s.onclick = salir;
+    if (j.proyectos.length === 1) verUsuario(j.proyectos[0].id);
+  });
+});
+function verUsuario(id) { llamar({ a: "ver", ficha: ficha, proyecto: id }).then(function (j) { if (j) mostrar(j.html); }); }
+function mostrar(html) { var f = $("maq"); f.classList.remove("oculto"); f.srcdoc = html; }   // sandbox sin allow-same-origin: la maqueta no toca esta página
+function salir() { ficha = ""; $("proyectos").classList.add("oculto"); $("maq").classList.add("oculto"); $("maq").srcdoc = ""; $("fUsu").classList.remove("oculto"); }
+
+/* ---- administración ---- */
+$("fAdm").addEventListener("submit", function (e) {
+  e.preventDefault(); claveAdmin = $("aClave").value; $("aClave").value = "";
+  cargarAdm().then(function (ok) { if (!ok) claveAdmin = ""; else $("fAdm").classList.add("oculto"); });
+});
+function cargarAdm() {
+  return llamar({ a: "adm_listar", clave_admin: claveAdmin }).then(function (j) {
+    if (!j) return false; datosAdm = j; $("panel").classList.remove("oculto"); pintarAdm(); return true; });
+}
+function pintarAdm() {
+  var lp = $("lProy"); lp.textContent = "";
+  datosAdm.proyectos.forEach(function (p) {
+    var f = hacer(lp, "div", "", "proy"); hacer(f, "span", p.id + " · " + p.nombre + (p.con_maqueta ? "" : "  (sin maqueta)"));
+    var v = hacer(f, "button", "Ver maqueta", "btn chico"); v.disabled = !p.con_maqueta;
+    v.onclick = function () { llamar({ a: "adm_ver", clave_admin: claveAdmin, id: p.id }).then(function (j) { if (j) { $("proyectos").classList.add("oculto"); mostrarAdm(j.html); } }); };
+  });
+  var tb = $("lUsu"); tb.textContent = "";
+  datosAdm.usuarios.forEach(function (u) {
+    var tr = hacer(tb, "tr");
+    hacer(hacer(tr, "td"), "span", u.correo); hacer(tr, "td", u.nombre || "—"); hacer(tr, "td", (u.proyectos || []).join(", ") || "—");
+    var te = hacer(tr, "td");
+    hacer(te, "span", u.activo ? "Activo" : "Desactivado", "pill " + (u.activo ? "ok" : "mal"));
+    if (!u.tiene_clave) { te.appendChild(document.createTextNode(" ")); hacer(te, "span", "Sin clave", "pill"); }
+    var ta = hacer(tr, "td");
+    var r = hacer(ta, "button", "Resetear clave", "btn sec chico"); r.onclick = function () { $("nCorreo").value = u.correo; $("nNombre").value = u.nombre || ""; marcar(u.proyectos); $("nClave").focus(); aviso("Escribe la clave nueva y aprieta «Guardar usuario».", "ok"); };
+    ta.appendChild(document.createTextNode(" "));
+    var q = hacer(ta, "button", u.activo ? "Desactivar" : "Activar", "btn sec chico");
+    q.onclick = function () {
+      var p = u.activo ? { a: "adm_quitar", clave_admin: claveAdmin, correo: u.correo } : { a: "adm_usuario", clave_admin: claveAdmin, correo: u.correo, activo: true };
+      llamar(p).then(function (j) { if (j) cargarAdm(); }); };
+  });
+  var np = $("nProy"); np.textContent = "";
+  datosAdm.proyectos.forEach(function (p) {
+    var l = hacer(np, "label", "", "chk"); l.style.cssText = "text-transform:none;letter-spacing:0;font-family:inherit;font-size:14px;color:inherit;display:inline-flex;margin:0 12px 0 0";
+    var c = document.createElement("input"); c.type = "checkbox"; c.value = p.id; l.appendChild(c); l.appendChild(document.createTextNode(" " + p.id));
+  });
+}
+function marcar(lista) { $("nProy").querySelectorAll("input").forEach(function (c) { c.checked = (lista || []).indexOf(c.value) >= 0; }); }
+function mostrarAdm(html) { mostrar(html); $("maq").scrollIntoView({ behavior: "smooth" }); }
+$("bGuardar").onclick = function () {
+  var proy = []; $("nProy").querySelectorAll("input:checked").forEach(function (c) { proy.push(c.value); });
+  var cuerpo = { a: "adm_usuario", clave_admin: claveAdmin, correo: $("nCorreo").value, nombre: $("nNombre").value, proyectos: proy, activo: true };
+  if ($("nClave").value) cuerpo.clave = $("nClave").value;
+  llamar(cuerpo).then(function (j) { if (!j) return; $("nClave").value = ""; $("nCorreo").value = ""; $("nNombre").value = ""; marcar([]); aviso("Usuario guardado.", "ok"); cargarAdm(); });
+};
+$("bProy").onclick = function () {
+  var go = function (html) {
+    var c = { a: "adm_proyecto", clave_admin: claveAdmin, id: $("pId").value, nombre: $("pNombre").value }; if (html) c.html = html;
+    llamar(c).then(function (j) { if (!j) return; aviso("Proyecto guardado.", "ok"); $("pId").value = ""; $("pNombre").value = ""; $("pArch").value = ""; cargarAdm(); });
+  };
+  var f = $("pArch").files[0];
+  if (f) { var r = new FileReader(); r.onload = function () { go(String(r.result)); }; r.readAsText(f); } else go("");
+};
+</script>
+</body>
+</html>
