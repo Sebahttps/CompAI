@@ -1,75 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-07T10:32",
- "fecha": "07-12-2026 10:32",
+ "generado": "2026-12-07T20:43",
+ "fecha": "07-12-2026 20:43",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 351,
+ "candidatas": 456,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE REPUESTOS PARA BUSES MUNICIPALES VOLVO B380R / CARROCERÍA IRIZAR I6 (REPOSABRAZOS Y VÁLVULAS WC)",
-   "linea": "L3",
-   "linea_nombre": "Cloud, Data & Operations",
-   "score": 100,
-   "codigo": "2385-676-COT26",
-   "monto": "$2.100.000",
-   "organismo": "I MUNICIPALIDAD DE CALAMA · Región de Antofagasta",
-   "fecha": "07-12-2026 17:00",
-   "cierre_iso": "2026-12-07 17:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Materiales Computacionales",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1733-200-COT26",
-   "monto": "$500.000",
-   "organismo": "INSTITUTO FORESTAL · Región Metropolitana de Santiago",
-   "fecha": "07-12-2026 18:00",
-   "cierre_iso": "2026-12-07 18:00",
-   "quedan": "quedan 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Adquisición de scanner para servicio de maternidad del Hospital Dr Mario Sánchez Vergara",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1703-502-COT26",
-   "monto": "$250.000",
-   "organismo": "HOSPITAL DR MARIO SANCHEZ VERGARA LA CALERA · Región de Valparaíso",
-   "fecha": "07-12-2026 20:00",
-   "cierre_iso": "2026-12-07 20:00",
-   "quedan": "quedan 3 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "INSUMOS GABINETE DE IDENTIFICACIÓN",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "3109-232-COT26",
-   "monto": "$485.000",
-   "organismo": "DIRECCION GENERAL DEL PERSONAL DE LA ARMADA · Región de Valparaíso",
-   "fecha": "08-12-2026 03:29",
-   "cierre_iso": "2026-12-08 03:29",
-   "quedan": "quedan 10 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "SISTEMA DE ALMACENAMIENTO DE DOCUMENTOS TRIBUTARIOS ELECTRONICOS",
-   "linea": "L3",
-   "linea_nombre": "Cloud, Data & Operations",
-   "score": 100,
-   "codigo": "2658-1600-COT26",
-   "monto": "$2.000.000",
-   "organismo": "I MUNICIPALIDAD DE ANCUD · Región de los Lagos",
-   "fecha": "08-12-2026 08:00",
-   "cierre_iso": "2026-12-08 08:00",
-   "quedan": "quedan 15 h"
-  },
   {
    "marca": "GO",
    "nombre": "CONTRATACIÓN PLATAFORMA PEDAGÓGICA DIGITAL PARA ESCUELAS MUNICIPALES - SOLICITUD N°14379.-",
@@ -81,7 +16,72 @@
    "organismo": "I MUNICIPALIDAD DE VILCUN · Región de la Araucanía",
    "fecha": "08-12-2026 09:00",
    "cierre_iso": "2026-12-08 09:00",
-   "quedan": "quedan 16 h"
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Contratación servicio mantencion 3 UPS MEMO 272",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1111432-518-COT26",
+   "monto": "$654.738",
+   "organismo": "CONSULTORIO GENERAL URBANO SAN FELIPE · Región de Valparaíso",
+   "fecha": "08-12-2026 09:00",
+   "cierre_iso": "2026-12-08 09:00",
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Materiales de Oficina - GAF Administración y Finanzas",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1457282-181-COT26",
+   "monto": "$260.432",
+   "organismo": "CORPORACION CENTRO CULTURAL GABRIELA MISTRAL · Región Metropolitana de Santiago",
+   "fecha": "08-12-2026 09:00",
+   "cierre_iso": "2026-12-08 09:00",
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "SOFTWARE PARA SOPORTE E INFORMATICA",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "3594-1208-COT26",
+   "monto": "$344.325",
+   "organismo": "I MUNICIPALIDAD DE PORTEZUELO · Región del Ñuble",
+   "fecha": "08-12-2026 09:30",
+   "cierre_iso": "2026-12-08 09:30",
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "PG01 CONTRATACIÓN DE SERVICIO DE SUSCRIPCIÓN DE INTELIGENCIA ARTIFICIAL CLAUDE TEAM",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1126922-1204-COT26",
+   "monto": "$1.200.000",
+   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE · Región de los Lagos",
+   "fecha": "08-12-2026 10:00",
+   "cierre_iso": "2026-12-08 10:00",
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Servicio de arriendo de grupo electrógeno de 350 KVA para contingencia de alumbrado público en la comunidad de Toconce.",
+   "linea": "L3",
+   "linea_nombre": "Cloud, Data & Operations",
+   "score": 100,
+   "codigo": "2385-687-COT26",
+   "monto": "$3.600.000",
+   "organismo": "I MUNICIPALIDAD DE CALAMA · Región de Antofagasta",
+   "fecha": "08-12-2026 10:00",
+   "cierre_iso": "2026-12-08 10:00",
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +94,7 @@
    "organismo": "HOSPITAL GUILLERMO GRANT BENAVENTE DE CO · Región del Biobío",
    "fecha": "08-12-2026 10:00",
    "cierre_iso": "2026-12-08 10:00",
-   "quedan": "quedan 17 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "Juzgado de Garantia de Talca · Región del Maule",
    "fecha": "08-12-2026 14:59",
    "cierre_iso": "2026-12-08 14:59",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 6 h"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-07",
+ "fecha": "2026-12-08",
  "fuente": "API de Mercado Público · licitaciones activas, todas las modalidades",
- "barridas": 4845,
+ "barridas": 4365,
  "filas": [
   {
    "marca": "GO",
@@ -55,14 +55,6 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
-   "id": "SERVICIO DE SISTEMA DE INFORMACIÓN CONTABLE INTEGRADO PARA …",
-   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
-   "cierre": "propuesta lista"
-  },
-  {
-   "marca": "GO",
-   "rubro": "SERVICIOS INFORMÁTICOS",
-   "tipo": "servicio",
    "id": "LICENCIA SOFTWARE DE ANÁLISIS ESTRUCTURAL 3D Y DISEÑOS …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
@@ -80,6 +72,14 @@
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
    "id": "SERVICIO DE REPOSICIÓN, ADQUISICIÓN, INSTALACIÓN Y …",
+   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
+   "cierre": "propuesta lista"
+  },
+  {
+   "marca": "GO",
+   "rubro": "SERVICIOS INFORMÁTICOS",
+   "tipo": "servicio",
+   "id": "SERVICIO DE SOFTWARE DE GESTIÓN PRESUPUESTARIA, COMPRAS …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   }
