@@ -1,5 +1,5 @@
 /* w-note · service worker: deja abrir la app sin señal. Nunca guarda la API (las notas viven en localStorage). */
-const CACHE = "wnote-v9";
+const CACHE = "wnote-v10";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "marca/wnote-favicon.svg", "marca/wnote-app-192.png",
   "marca/apple-touch-icon.png", "../css/fuentes/spacegrotesk-var-latin.woff2"];
 

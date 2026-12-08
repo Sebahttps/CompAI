@@ -73,6 +73,13 @@ compai.cl es GitHub Pages: sirve archivos, no recibe datos. Por eso la nube vive
 6. En w-note (PC): pega URL y token en la barra **Nube iPhone** → **Probar**.
 7. **📱 Vincular celular** → escanea el QR con la cámara del iPhone → Safari → Compartir → **Agregar a inicio**.
 
+### Grabar audio desde el iPhone (desde la 1.8.0)
+
+El botón **●** del panel graba con el micrófono del iPhone. Al tocar **■**, el audio sube a Drive en
+**compAI / w-notes / Audios_iPhone**. El PC revisa esa carpeta cada 5 minutos: baja el audio a
+`Documentos\w-note\Actas_Reuniones`, arma el acta, la transcribe y deja el original en `Audios_iPhone/Procesados`.
+Tope de 90 minutos por grabación. iOS corta la grabación si se bloquea la pantalla o se cambia de app.
+
 ### Respaldo de prints y actas en Drive (desde la 1.6.0)
 
 El PC sube solo, cada 2 minutos, lo nuevo o cambiado de `Documentos\w-note\Prints`,

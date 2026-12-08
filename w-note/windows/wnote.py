@@ -118,7 +118,7 @@ except ImportError:
     HAS_QR = False
 
 APP_NAME = "w-notes"
-APP_VERSION = "1.7.0"
+APP_VERSION = "1.8.0"
 APP_DIR = Path(__file__).resolve().parent
 WEB_DIR = APP_DIR.parent  # carpeta w-note/ con index.html (panel del celular)
 
@@ -587,6 +587,8 @@ class CloudSyncClient:
         self.last_status = "Nube sin configurar"
         self._busy = threading.Lock()
         self._backup_busy = threading.Lock()
+        self._audio_busy = threading.Lock()
+        self.iphone_ready: list = []   # (acta .md, wav) listos para transcribir
 
     def configured(self) -> bool:
         cfg = self.storage.config
@@ -695,6 +697,47 @@ class CloudSyncClient:
                     print(f"[w-note] Respaldo en Drive: {subidos} archivo(s) subido(s)")
             finally:
                 self._backup_busy.release()
+
+        threading.Thread(target=worker, daemon=True).start()
+
+    # ---- grabaciones del iPhone (1.8.0): Drive → PC → WAV → acta + transcripción ---------------
+    def fetch_iphone_audios_async(self):
+        """Baja las grabaciones de compAI/w-notes/Audios_iPhone, las deja como acta y las marca procesadas.
+        La transcripción la lanza el hilo principal leyendo `iphone_ready`."""
+        if not self.configured() or not self._audio_busy.acquire(blocking=False):
+            return
+
+        def worker():
+            import base64
+            try:
+                lista = self._request(self._url(action="audios"), timeout=60).get("audios") or []
+                for a in lista:
+                    try:
+                        nombre = Path(str(a.get("nombre", ""))).name
+                        stem, ext = Path(nombre).stem, Path(nombre).suffix.lower()
+                        if not stem or ext not in (".m4a", ".mp4", ".aac", ".webm", ".wav"):
+                            continue
+                        dest = self.storage.actas_dir / nombre
+                        wav = self.storage.actas_dir / f"{stem}_microfono.wav"
+                        md = self.storage.actas_dir / f"{stem}.md"
+                        if not dest.exists():
+                            out = self._request(self._url(action="audio", id=a["id"]), timeout=300)
+                            dest.write_bytes(base64.b64decode(out["b64"]))
+                        if not wav.exists():
+                            _audio_a_wav16k(dest, wav)
+                        if not md.exists():
+                            md.write_text(_acta_iphone(stem, nombre, wav.name), encoding="utf-8")
+                        self.iphone_ready.append((md, wav))
+                        self._request(self._url(), {"k": self.storage.config["cloud_api_key"].strip(),
+                                                    "action": "audio_listo", "id": a["id"]}, timeout=60)
+                        print(f"[w-note] Grabación del iPhone recibida: {nombre}")
+                    except Exception as exc:
+                        print(f"[w-note] Grabación del iPhone detenida en {a.get('nombre')}: {exc}")
+                        break
+            except Exception as exc:
+                print(f"[w-note] Grabaciones del iPhone: {exc}")
+            finally:
+                self._audio_busy.release()
 
         threading.Thread(target=worker, daemon=True).start()
 
@@ -1240,6 +1283,63 @@ Acta generada por w-notes {APP_VERSION} · compAI · {end.strftime('%Y-%m-%d %H:
 # =============================================================================
 FUENTES = {"microfono": "🎙 Sala", "sistema": "🔊 Llamada"}
 MARCA_INI, MARCA_FIN = "<!-- w-notes:transcripcion -->", "<!-- /w-notes:transcripcion -->"
+
+
+def _audio_a_wav16k(origen: Path, destino: Path):
+    """m4a/webm del iPhone → WAV mono 16 kHz (lo que lee transcriptor.py).
+    Usa PyAV, que llega instalado con la transcripción (faster-whisper depende de él)."""
+    import wave
+    import av
+    with av.open(str(origen)) as entrada, wave.open(str(destino), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(16000)
+        conv = av.AudioResampler(format="s16", layout="mono", rate=16000)
+        for frame in entrada.decode(audio=0):
+            for f in conv.resample(frame):
+                wf.writeframes(bytes(f.planes[0])[: f.samples * 2])
+        for f in conv.resample(None):
+            wf.writeframes(bytes(f.planes[0])[: f.samples * 2])
+
+
+def _acta_iphone(stem: str, audio: str, wav: str) -> str:
+    try:
+        inicio = datetime.strptime(stem[:15], "%Y-%m-%d_%H%M")
+    except ValueError:
+        inicio = datetime.now()
+    iso = inicio.strftime("%Y-%m-%d")
+    fecha_larga = f"{DAYS[inicio.weekday()]} {inicio.day} de {MONTHS[inicio.month - 1]} de {inicio.year}"
+    return f"""# ACTA DE REUNIÓN
+
+**Grabación desde el iPhone** · _(completar organización)_
+
+| Campo | Detalle |
+|---|---|
+| Código | ACTA-{inicio.strftime('%Y%m%d-%H%M')}-IPHONE |
+| Tipo | Grabación desde el iPhone |
+| Fecha | {iso} ({fecha_larga}) |
+| Inicio | {inicio.strftime('%H:%M')} |
+| Participantes | _(completar)_ |
+
+## 1. Objetivo
+_(completar en una línea: para qué fue la reunión)_
+
+## 4. Acuerdos
+| # | Acuerdo | Responsable | Plazo |
+|---|---|---|---|
+| 1 |  |  |  |
+
+## 5. Próximos pasos
+- [ ] 
+
+## 6. Respaldos
+| Archivo | Detalle |
+|---|---|
+| Audio del iPhone | `{audio}` (original) · `{wav}` (para transcribir) |
+
+---
+Acta generada por w-notes {APP_VERSION} · compAI
+"""
 
 
 def whisper_disponible() -> bool:
@@ -3383,7 +3483,8 @@ class WNoteController(QObject):
         self._timers = []
         for ms, fn in ((20_000, self.cloud_sync.sync_async), (300_000, self.cloud_sync.fetch_agenda_async),
                        (900_000, self.weather.fetch_async), (1_800_000, self.location.refresh_async),
-                       (120_000, self.cloud_sync.backup_files_async)):
+                       (120_000, self.cloud_sync.backup_files_async),
+                       (300_000, self.cloud_sync.fetch_iphone_audios_async), (5_000, self._start_iphone_jobs)):
             t = QTimer(self)
             t.timeout.connect(fn)
             t.start(ms)
@@ -3391,6 +3492,7 @@ class WNoteController(QObject):
         self.cloud_sync.sync_async()
         self.cloud_sync.fetch_agenda_async()
         QTimer.singleShot(20_000, self.cloud_sync.backup_files_async)
+        QTimer.singleShot(30_000, self.cloud_sync.fetch_iphone_audios_async)
         self.weather.fetch_async()            # clima con la última ubicación conocida…
         self.location.refresh_async()         # …y luego con la ubicación actual
         QTimer.singleShot(1500, self.main_window.set_lan_label)
@@ -3507,6 +3609,24 @@ class WNoteController(QObject):
             self.main_window._toggle_recording()
         else:
             self.desktop_widget._trigger_record()
+
+    def _start_iphone_jobs(self):
+        """Transcribe, de a una, las grabaciones del iPhone que ya bajó la nube."""
+        cola = self.cloud_sync.iphone_ready
+        if not cola or self.main_window.jobs or self.recorder.is_recording:
+            return
+        md, wav = cola.pop(0)
+        if not self.storage.config.get("transcribe", True) or not whisper_disponible():
+            escribir_transcripcion(md, [], final=True, errores=["transcripción desactivada o no instalada"])
+            return
+        job = TranscriptionJob(self.storage.config.get("whisper_model", "small"))
+        job.finish([(str(wav), "microfono")])
+        job.md_path = md
+        escribir_transcripcion(md, [], final=False)
+        self.main_window.jobs.append(job)
+        self.main_window.refresh_actas_table()
+        self.tray.showMessage("w-notes", f"Transcribiendo la grabación del iPhone: {md.stem}",
+                              QSystemTrayIcon.MessageIcon.Information, 3000)
 
     def open_main_window(self):
         # La app y la barra no conviven: al abrir la app, la barra se oculta (vuelve al cerrarla)

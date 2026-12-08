@@ -34,8 +34,10 @@ var MAX_TEXTO = 5000;
 // Se puede cambiar sin tocar el código con la propiedad del script RESPALDO_CARPETA_ID.
 var RESPALDO_CARPETA_ID = '1PS9ZWjRAda-WnZ7EgLP4JNuoiH_c5xLT';
 var RESPALDO_SUBCARPETA = 'w-notes';
-var RESPALDO_RAICES = ['Prints', 'Actas_Reuniones'];   // lo único que se acepta
-var RESPALDO_EXT = /\.(png|jpg|jpeg|json|md|txt)$/i;    // sin audio: pesa demasiado
+var RESPALDO_RAICES = ['Prints', 'Actas_Reuniones', 'Audios_iPhone'];   // lo único que se acepta
+var RESPALDO_EXT = /\.(png|jpg|jpeg|json|md|txt)$/i;    // sin audio del PC: pesa demasiado
+// Grabaciones del iPhone (1.8.0): solo en Audios_iPhone; el PC las baja, transcribe y las pasa a Procesados.
+var AUDIO_EXT = /\.(m4a|mp4|aac|webm|wav)$/i;
 var RESPALDO_MAX_BYTES = 25 * 1024 * 1024;
 
 /* ── Entrada HTTP ─────────────────────────────────────────────────────── */
@@ -45,6 +47,8 @@ function doGet(e) {
   if (!autorizado_(p.k)) return json_({ ok: false, error: 'token' });
   if (p.action === 'ping') return json_({ ok: true, server_time: Date.now() });
   if (p.action === 'agenda') return json_({ ok: true, events: agenda_() });
+  if (p.action === 'audios') return json_({ ok: true, audios: listarAudios_() });
+  if (p.action === 'audio') return json_(leerAudio_(p.id));
   return json_({ ok: true, notes: leer_(), server_time: Date.now() });
 }
 
@@ -58,6 +62,7 @@ function doPost(e) {
   var k = body.k || ((e && e.parameter) || {}).k;
   if (!autorizado_(k)) return json_({ ok: false, error: 'token' });
   if (body.action === 'archivo') return json_(guardarArchivo_(body));
+  if (body.action === 'audio_listo') return json_(audioListo_(body.id));
 
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);
@@ -222,7 +227,8 @@ function guardarArchivo_(body) {
   for (var i = 0; i < partes.length; i++) {
     if (!valido.test(partes[i]) || partes[i] === '.' || partes[i] === '..') return { ok: false, error: 'ruta' };
   }
-  if (!valido.test(nombre) || !RESPALDO_EXT.test(nombre)) return { ok: false, error: 'tipo' };
+  var ext = partes[0] === 'Audios_iPhone' ? AUDIO_EXT : RESPALDO_EXT;
+  if (!valido.test(nombre) || !ext.test(nombre)) return { ok: false, error: 'tipo' };
   var bytes;
   try { bytes = Utilities.base64Decode(String(body.b64 || '')); } catch (err) { return { ok: false, error: 'b64' }; }
   if (!bytes.length || bytes.length > RESPALDO_MAX_BYTES) return { ok: false, error: 'peso' };
@@ -238,6 +244,39 @@ function guardarArchivo_(body) {
   } finally {
     lock.releaseLock();
   }
+}
+
+/* ── Grabaciones del iPhone → transcripción en el PC ──────────────────── */
+
+function listarAudios_() {
+  var out = [];
+  var it = carpetaRespaldo_(['Audios_iPhone']).getFiles();
+  while (it.hasNext()) {
+    var f = it.next();
+    if (AUDIO_EXT.test(f.getName())) out.push({ id: f.getId(), nombre: f.getName(), bytes: f.getSize(), creado: f.getDateCreated().getTime() });
+  }
+  return out.sort(function (a, b) { return a.creado - b.creado; });
+}
+
+function audioDeLaCarpeta_(id) {
+  var f = DriveApp.getFileById(String(id || ''));
+  var padres = f.getParents();
+  var carpeta = carpetaRespaldo_(['Audios_iPhone']).getId();
+  while (padres.hasNext()) if (padres.next().getId() === carpeta) return f;
+  return null;   // solo se entregan archivos de Audios_iPhone
+}
+
+function leerAudio_(id) {
+  var f = audioDeLaCarpeta_(id);
+  if (!f) return { ok: false, error: 'audio' };
+  return { ok: true, nombre: f.getName(), mime: f.getMimeType(), b64: Utilities.base64Encode(f.getBlob().getBytes()) };
+}
+
+function audioListo_(id) {
+  var f = audioDeLaCarpeta_(id);
+  if (!f) return { ok: false, error: 'audio' };
+  f.moveTo(carpetaRespaldo_(['Audios_iPhone', 'Procesados']));
+  return { ok: true };
 }
 
 /* ── Agenda (Google Calendar) ─────────────────────────────────────────── */

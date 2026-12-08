@@ -48,6 +48,12 @@ header .grow { flex: 1; }
 .icon-btn { width: 34px; height: 34px; border-radius: 50%; background: var(--glass); border: 1px solid var(--line);
   display: grid; place-items: center; font-size: 16px; }
 
+.rec-btn { color: #E5484D; font-size: 15px; }
+.rec-btn.on { background: #9E2A1C; color: #fff; border-color: #9E2A1C; font-size: 12px; animation: latido 1.4s infinite; }
+@keyframes latido { 50% { box-shadow: 0 0 0 6px rgba(229,72,77,.18); } }
+.rec-bar { position: sticky; top: 0; z-index: 5; margin: 0 auto; max-width: 640px; padding: 8px 16px; font: 600 13px/1.3 system-ui;
+  color: #9E2A1C; text-align: center; }
+.rec-bar.hidden { display: none; }
 main { padding: 14px 16px; display: flex; flex-direction: column; gap: 12px; max-width: 640px; margin: 0 auto; }
 
 .agenda { border-radius: 12px; padding: 14px 16px; background: var(--glass); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0,20,60,.10); }
@@ -138,11 +144,13 @@ body{padding-top:calc(var(--logo-h) + 8px)}
   <h1 class="app-marca" style="--app-i:38px"><img src="marca/wnote-favicon.svg" alt=""><span><b class="nm-wn"><span class="nm-w">W</span>-<i>notes</i></b><small>notas rápidas</small></span></h1>
   <span class="grow"></span>
   <span id="status" class="status"><i></i><span>…</span></span>
+  <button class="icon-btn rec-btn" id="btnRec" aria-label="Grabar audio">●</button>
   <button class="icon-btn" id="btnSync" aria-label="Sincronizar">↻</button>
   <button class="icon-btn" id="btnSettings" aria-label="Configuración">⚙</button>
 </header>
 
 <main>
+  <div id="recBar" class="rec-bar hidden"></div>
   <section id="agenda" class="agenda hidden"></section>
   <nav id="chips" class="chips" aria-label="Filtrar por tema"></nav>
   <section id="feed"></section>
@@ -257,15 +265,73 @@ function apiUrl(extra = {}) {
   for (const [a, b] of Object.entries(extra)) u.searchParams.set(a, b);
   return u.toString();
 }
-async function call(extra, body) {
+async function call(extra, body, ms = 20000) {
   const opts = body ? { method: "POST", body: JSON.stringify(body), headers: { "Content-Type": "text/plain;charset=utf-8" } } : {};
-  const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 20000);
+  const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), ms);
   try {
     const res = await fetch(apiUrl(extra), { ...opts, signal: ctrl.signal, redirect: "follow", cache: "no-store" });
     const out = await res.json().catch(() => { throw new Error("respuesta no válida"); });
     if (!out.ok) throw new Error(out.error === "token" ? "token incorrecto" : (out.error || "error"));
     return out;
   } finally { clearTimeout(t); }
+}
+
+/* ── Grabar audio (1.8.0): se sube a Drive (compAI/w-notes/Audios_iPhone) y el PC lo transcribe ── */
+const REC_MAX_MIN = 90;            // tope: ~25 MB a 32 kbps
+let rec = null;
+const pad = n => String(n).padStart(2, "0");
+function recName(ext) {
+  const d = new Date();
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}_${pad(d.getHours())}${pad(d.getMinutes())}_iPhone.${ext}`;
+}
+function recUi() {
+  const b = $("btnRec"), bar = $("recBar");
+  b.classList.toggle("on", !!rec); b.textContent = rec ? "■" : "●";
+  b.setAttribute("aria-label", rec ? "Detener y subir" : "Grabar audio");
+  if (!rec) { bar.classList.add("hidden"); return; }
+  const s = Math.floor((Date.now() - rec.t0) / 1000);
+  bar.textContent = `● Grabando ${pad(Math.floor(s / 60))}:${pad(s % 60)} · no bloquees la pantalla`;
+  bar.classList.remove("hidden");
+}
+async function startRec() {
+  if (!cfg || !cfg.url || !cfg.k || cfg.mode === "local") { toast("Para grabar, conecta la nube (⚙)"); return; }
+  if (!window.MediaRecorder || !navigator.mediaDevices) { toast("Este navegador no permite grabar"); return; }
+  let stream;
+  try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+  catch { toast("Sin permiso de micrófono"); return; }
+  const mime = ["audio/mp4", "audio/webm;codecs=opus", "audio/webm"].find(m => MediaRecorder.isTypeSupported(m)) || "";
+  const mr = new MediaRecorder(stream, { ...(mime ? { mimeType: mime } : {}), audioBitsPerSecond: 32000 });
+  const chunks = [];
+  mr.ondataavailable = e => e.data && e.data.size && chunks.push(e.data);
+  rec = { mr, stream, chunks, t0: Date.now(), tick: setInterval(recUi, 1000) };
+  rec.limit = setTimeout(() => rec && stopRec(), REC_MAX_MIN * 60000);
+  mr.start(10000);
+  try { rec.lock = await navigator.wakeLock?.request("screen"); } catch {}
+  recUi();
+}
+async function stopRec() {
+  const r = rec; rec = null;
+  clearInterval(r.tick); clearTimeout(r.limit);
+  await new Promise(ok => { r.mr.onstop = ok; r.mr.stop(); });
+  r.stream.getTracks().forEach(t => t.stop());
+  try { await r.lock?.release(); } catch {}
+  recUi();
+  const type = r.mr.mimeType || r.chunks[0]?.type || "audio/mp4";
+  const blob = new Blob(r.chunks, { type });
+  const name = recName(type.includes("webm") ? "webm" : "m4a");
+  if (blob.size < 2000) { toast("Grabación vacía"); return; }
+  setStatus("busy", "Subiendo audio…");
+  try {
+    const b64 = await new Promise((ok, ko) => { const fr = new FileReader(); fr.onload = () => ok(String(fr.result).split(",")[1]); fr.onerror = ko; fr.readAsDataURL(blob); });
+    await call({}, { k: cfg.k, action: "archivo", ruta: "Audios_iPhone/" + name, mime: type.split(";")[0], b64 }, 180000);
+    setStatus("ok", "Audio en Drive");
+    toast("Audio subido: el PC lo transcribe al encenderse");
+  } catch (e) {
+    setStatus("err", "Audio no subido");
+    // no se pierde: se ofrece descargarlo para subirlo a mano
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click();
+    toast("No se pudo subir (" + e.message + "): quedó descargado");
+  }
 }
 
 let syncing = false, pending = false;
@@ -294,6 +360,7 @@ async function loadAgenda() {
 
 /* ── Interfaz ──────────────────────────────────────────────────────────── */
 const $ = id => document.getElementById(id);
+$("btnRec").addEventListener("click", () => rec ? stopRec() : startRec());
 function setStatus(kind, text) { const s = $("status"); s.className = "status " + kind; s.lastChild.textContent = text; }
 function toast(msg) { const t = $("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 1600); }
 const hhmm = ms => new Date(ms).toLocaleTimeString("es-CL", { hour: "2-digit", minute: "2-digit", hour12: false });
