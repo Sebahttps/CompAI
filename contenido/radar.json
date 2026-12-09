@@ -1,62 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-08T08:59",
- "fecha": "08-12-2026 08:59",
+ "generado": "2026-12-08T17:49",
+ "fecha": "08-12-2026 17:49",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 499,
+ "candidatas": 486,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "MONITOR/A TALLERES PROMOCION DE SALUD",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "892563-128-COT26",
-   "monto": "$1.200.000",
-   "organismo": "I MUNICIPALIDAD DE PALENA · Región de los Lagos",
-   "fecha": "08-12-2026 17:00",
-   "cierre_iso": "2026-12-08 17:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "SERVICIOS DE EMPASTES DOCUMENTOS MUNICIPALES / 69.788",
-   "linea": "L3",
-   "linea_nombre": "Cloud, Data & Operations",
-   "score": 100,
-   "codigo": "4777-1094-COT26",
-   "monto": "$1.100.000",
-   "organismo": "I MUNICIPALIDAD DE LA UNION · Región de Los Ríos",
-   "fecha": "08-12-2026 17:30",
-   "cierre_iso": "2026-12-08 17:30",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "PROGRAMA O SISTEMA DE REGISTRO PARA FARMACIA CESFAM ENTRE LAGOS",
-   "linea": "L2",
-   "linea_nombre": "Arquitectura TI y Consultoría Especializada",
-   "score": 100,
-   "codigo": "2887-164-COT26",
-   "monto": "$2.900.000",
-   "organismo": "I MUNICIPALIDAD DE PUYEHUE · Región de los Lagos",
-   "fecha": "08-12-2026 18:00",
-   "cierre_iso": "2026-12-08 18:00",
-   "quedan": "quedan 1 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "FONDO DE EMPRENDIMIENTO MODO EMPLEO PMJH 2026 INSUMOS ELECTRÓNICOS",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 30,
-   "codigo": "3838-267-COT26",
-   "monto": "$1.300.000",
-   "organismo": "I MUNICIPALIDAD DE SANTA CRUZ · Región del Libertador General Bernardo O´Higgins",
-   "fecha": "08-12-2026 18:29",
-   "cierre_iso": "2026-12-08 18:29",
-   "quedan": "quedan 1 h"
-  },
   {
    "marca": "GO",
    "nombre": "EQUIPAMIENTO E INSUMOS INFORMATICOS - SC N°85021-85019 INFORMATICA",
@@ -68,7 +16,7 @@
    "organismo": "I MUNICIPALIDAD DE SANTO DOMINGO · Región de Valparaíso",
    "fecha": "09-12-2026 06:49",
    "cierre_iso": "2026-12-09 06:49",
-   "quedan": "quedan 14 h"
+   "quedan": "quedan 2 h"
   },
   {
    "marca": "GO",
@@ -81,7 +29,7 @@
    "organismo": "I MUNICIPALIDAD DE VICTORIA · Región de la Araucanía",
    "fecha": "09-12-2026 07:29",
    "cierre_iso": "2026-12-09 07:29",
-   "quedan": "quedan 14 h"
+   "quedan": "quedan 3 h"
   },
   {
    "marca": "GO",
@@ -94,7 +42,46 @@
    "organismo": "SERVICIO LOCAL DE EDUCACION COSTA ARAUCANIA · Región de la Araucanía",
    "fecha": "09-12-2026 08:00",
    "cierre_iso": "2026-12-09 08:00",
-   "quedan": "quedan 15 h"
+   "quedan": "quedan 4 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Adquisición de materiales e insumos",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1451-26-COT26",
+   "monto": "$700.000",
+   "organismo": "FONDO DE SOLIDARIDAD E INVERSION SOCIAL · Región Metropolitana de Santiago",
+   "fecha": "09-12-2026 08:00",
+   "cierre_iso": "2026-12-09 08:00",
+   "quedan": "quedan 4 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "MONITOR (A) PARA TALLER DE HUERTO COMUNITARIO PROGRAMA QUIERO BARRIO VILLA PRIMAVERA LONTUÉ",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2298-362-COT26",
+   "monto": "$510.000",
+   "organismo": "IMunicipalidad de Molina · Región del Maule",
+   "fecha": "09-12-2026 09:00",
+   "cierre_iso": "2026-12-09 09:00",
+   "quedan": "quedan 5 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "SOL.927/SEGURIDAD/INVERSION SENDA/CRISTIAN CASTAÑEDA",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2432-1075-COT26",
+   "monto": "$521.074",
+   "organismo": "I MUNICIPALIDAD ESTACION CENTRAL · Región Metropolitana de Santiago",
+   "fecha": "09-12-2026 09:00",
+   "cierre_iso": "2026-12-09 09:00",
+   "quedan": "quedan 5 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +94,20 @@
    "organismo": "CORP CULTURAL DE OSORNO · Región de los Lagos",
    "fecha": "09-12-2026 10:00",
    "cierre_iso": "2026-12-09 10:00",
-   "quedan": "quedan 17 h"
+   "quedan": "quedan 6 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "NDM ADQ. IMPRESORA 3D PARA EL COLEGIO SIMÓN BOLÍVAR ANEXO MEDIA PROYECTO TP MINISTERIAL 2026",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 30,
+   "codigo": "1476917-11-COT26",
+   "monto": "$437.980",
+   "organismo": "SLEP IQUIQUE · Región de Tarapacá",
+   "fecha": "09-12-2026 10:00",
+   "cierre_iso": "2026-12-09 10:00",
+   "quedan": "quedan 6 h"
   }
  ]
 }
