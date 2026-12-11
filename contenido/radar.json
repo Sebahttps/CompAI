@@ -1,9 +1,9 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-11T00:54",
- "fecha": "11-12-2026 00:54",
+ "generado": "2026-12-11T08:09",
+ "fecha": "11-12-2026 08:09",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 397,
+ "candidatas": 681,
  "filas": [
   {
    "marca": "GO",
@@ -16,7 +16,7 @@
    "organismo": "SERVICIO DE SALUD METROPOLITANO SUR ORIENTE · Región Metropolitana de Santiago",
    "fecha": "11-12-2026 09:00",
    "cierre_iso": "2026-12-11 09:00",
-   "quedan": "quedan 6 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -29,7 +29,7 @@
    "organismo": "CORP MUNICIPAL DE EDUCACION Y SAL · Región Metropolitana de Santiago",
    "fecha": "11-12-2026 09:00",
    "cierre_iso": "2026-12-11 09:00",
-   "quedan": "quedan 6 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -42,7 +42,33 @@
    "organismo": "I MUNICIPALIDAD DE VILLARRICA · Región de la Araucanía",
    "fecha": "11-12-2026 09:00",
    "cierre_iso": "2026-12-11 09:00",
-   "quedan": "quedan 6 h"
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICION DE PANEL ARAÑA PARA DIFERENTES ACTIVIDADES DEL DEPARTAMENTO DE RELACIONES PUBLICAS",
+   "linea": "L5",
+   "linea_nombre": "Soluciones Web y Desarrollo Customizado",
+   "score": 100,
+   "codigo": "2591-2734-COT26",
+   "monto": "$360.000",
+   "organismo": "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE · Región de Tarapacá",
+   "fecha": "11-12-2026 09:24",
+   "cierre_iso": "2026-12-11 09:24",
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Servicio de: ACTUALIZACIÓN WEB WWW.AGROFORESTERIA.CL, de acuerdo a TDR adjunto",
+   "linea": "L5",
+   "linea_nombre": "Soluciones Web y Desarrollo Customizado",
+   "score": 100,
+   "codigo": "1733-205-COT26",
+   "monto": "$353.982",
+   "organismo": "INSTITUTO FORESTAL · Región del Biobío",
+   "fecha": "11-12-2026 09:30",
+   "cierre_iso": "2026-12-11 09:30",
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -55,33 +81,20 @@
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
    "fecha": "11-12-2026 09:30",
    "cierre_iso": "2026-12-11 09:30",
-   "quedan": "quedan 7 h"
+   "quedan": "quedan 1 h"
   },
   {
-   "marca": "GO",
-   "nombre": "ADQ. DE TINTA DE IMPRESIÓN PARA J.I. LOS DUENDES (732/2026).",
+   "marca": "NO-GO",
+   "nombre": "Compra de insumos computacionales para impresoras del Centro Oncológico del Norte",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "2974-297-COT26",
-   "monto": "$4.104.132",
-   "organismo": "Division de Bienestar Social · Región Metropolitana de Santiago",
+   "score": 30,
+   "codigo": "1077908-126-COT26",
+   "monto": "$6.000.000",
+   "organismo": "CENTRO ONCOLOGICO DEL NORTE · Región de Antofagasta",
    "fecha": "11-12-2026 10:00",
    "cierre_iso": "2026-12-11 10:00",
-   "quedan": "quedan 7 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "NOTEBOOK- MEMO 372-02/26-PROGRAMA MAS SALUD EN COMUNIDAD-NICOLE CANGAS-CESFAM LA ISLITA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "578459-1049-COT26",
-   "monto": "$500.000",
-   "organismo": "CORP MUNICIPAL DE ISLA DE MAIPO PARA L · Región Metropolitana de Santiago",
-   "fecha": "11-12-2026 10:00",
-   "cierre_iso": "2026-12-11 10:00",
-   "quedan": "quedan 7 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "NO-GO",
@@ -94,20 +107,7 @@
    "organismo": "I MUNICIPALIDAD DE PALMILLA · Región del Libertador General Bernardo O´Higgins",
    "fecha": "11-12-2026 10:30",
    "cierre_iso": "2026-12-11 10:30",
-   "quedan": "quedan 8 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "SERVICIO DE REPARACION CORRECTIVA IMPRESORA RICOH MP 2555",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 30,
-   "codigo": "1077908-127-COT26",
-   "monto": "$1.500.000",
-   "organismo": "CENTRO ONCOLOGICO DEL NORTE · Región de Antofagasta",
-   "fecha": "11-12-2026 11:00",
-   "cierre_iso": "2026-12-11 11:00",
-   "quedan": "quedan 8 h"
+   "quedan": "quedan 2 h"
   }
  ]
 }
