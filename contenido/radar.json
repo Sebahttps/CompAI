@@ -3,7 +3,7 @@
  "generado": "2026-12-11T08:09",
  "fecha": "11-12-2026 08:09",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 681,
+ "candidatas": 676,
  "filas": [
   {
    "marca": "GO",
@@ -68,7 +68,7 @@
    "organismo": "INSTITUTO FORESTAL · Región del Biobío",
    "fecha": "11-12-2026 09:30",
    "cierre_iso": "2026-12-11 09:30",
-   "quedan": "quedan 1 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -81,7 +81,7 @@
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
    "fecha": "11-12-2026 09:30",
    "cierre_iso": "2026-12-11 09:30",
-   "quedan": "quedan 1 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "I MUNICIPALIDAD DE PALMILLA · Región del Libertador General Bernardo O´Higgins",
    "fecha": "11-12-2026 10:30",
    "cierre_iso": "2026-12-11 10:30",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
   }
  ]
 }
