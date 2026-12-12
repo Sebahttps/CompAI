@@ -1,9 +1,9 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-12T08:35",
- "fecha": "12-12-2026 08:35",
+ "generado": "2026-12-12T09:31",
+ "fecha": "12-12-2026 09:31",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 651,
+ "candidatas": 662,
  "filas": [
   {
    "marca": "GO",
@@ -16,7 +16,7 @@
    "organismo": "I MUNICIPALIDAD DE ALHUE · Región Metropolitana de Santiago",
    "fecha": "12-12-2026 09:55",
    "cierre_iso": "2026-12-12 09:55",
-   "quedan": "quedan 1 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -29,7 +29,20 @@
    "organismo": "I MUNICIPALIDAD DE PORTEZUELO · Región del Ñuble",
    "fecha": "12-12-2026 10:33",
    "cierre_iso": "2026-12-12 10:33",
-   "quedan": "quedan 1 h"
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN DE ARCHIVADORES",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1445908-64-COT26",
+   "monto": "$45.000",
+   "organismo": "Proyecto San Joaquín · Región Metropolitana de Santiago",
+   "fecha": "12-12-2026 12:00",
+   "cierre_iso": "2026-12-12 12:00",
+   "quedan": "quedan 2 h"
   },
   {
    "marca": "GO",
@@ -42,6 +55,19 @@
    "organismo": "Subsecretaría de Educación Superior · Región Metropolitana de Santiago",
    "fecha": "12-12-2026 12:28",
    "cierre_iso": "2026-12-12 12:28",
+   "quedan": "quedan 2 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN LICENCIAS APLICACIONES CANVA PRO Y CAPCUT PRO (12 MESES.)/PRM",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "732-234-COT26",
+   "monto": "$350.000",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE MINERIA · Región Metropolitana de Santiago",
+   "fecha": "12-12-2026 13:00",
+   "cierre_iso": "2026-12-12 13:00",
    "quedan": "quedan 3 h"
   },
   {
@@ -55,33 +81,7 @@
    "organismo": "MUNICIPALIDAD DE CORRAL · Región de Los Ríos",
    "fecha": "12-12-2026 13:00",
    "cierre_iso": "2026-12-12 13:00",
-   "quedan": "quedan 4 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN LICENCIAS APLICACIONES CANVA PRO Y CAPCUT PRO (12 MESES.)/PRM",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "732-234-COT26",
-   "monto": "$350.000",
-   "organismo": "SUBSECRETARIA DEL MINISTERIO DE MINERIA · Región Metropolitana de Santiago",
-   "fecha": "12-12-2026 13:00",
-   "cierre_iso": "2026-12-12 13:00",
-   "quedan": "quedan 4 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "NOTEBOOK OBSERVADOR CIENTÍFICO - VALPARAÍSO",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1049-2044-COT26",
-   "monto": "$900.000",
-   "organismo": "INSTITUTO DE FOMENTO PESQUERO · Región de Valparaíso ",
-   "fecha": "12-12-2026 16:00",
-   "cierre_iso": "2026-12-12 16:00",
-   "quedan": "quedan 7 h"
+   "quedan": "quedan 3 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +94,7 @@
    "organismo": "I MUNICIPALIDAD DE FUTALEUFU · Región de los Lagos ",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 47 h"
+   "quedan": "quedan 46 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "Ilustre Municipalidad de Cochamó - Salud · Región de los Lagos ",
    "fecha": "14-12-2026 09:00",
    "cierre_iso": "2026-12-14 09:00",
-   "quedan": "quedan 2 d"
+   "quedan": "quedan 47 h"
   }
  ]
 }
