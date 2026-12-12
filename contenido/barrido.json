@@ -1,21 +1,13 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "fuente": "API de Mercado Público · licitaciones activas, todas las modalidades",
- "barridas": 4078,
+ "barridas": 4125,
  "filas": [
   {
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
    "id": "SERVICIO DE SOFTWARE DE GESTIÓN PRESUPUESTARIA, COMPRAS …",
-   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
-   "cierre": "propuesta lista"
-  },
-  {
-   "marca": "GO",
-   "rubro": "SERVICIOS INFORMÁTICOS",
-   "tipo": "servicio",
-   "id": "SERVICIO DE SUSCRIPCIÓN E IMPLEMENTACIÓN DEL SOFTWARE DE …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   },
@@ -55,6 +47,14 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
+   "id": "SERVICIO DE REPOSICIÓN, ADQUISICIÓN, INSTALACIÓN Y …",
+   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
+   "cierre": "propuesta lista"
+  },
+  {
+   "marca": "GO",
+   "rubro": "SERVICIOS INFORMÁTICOS",
+   "tipo": "servicio",
    "id": "SERVICIO DE INVENTARIO Y DIAGNOSTICO PARA EL BOTIQUIN Y …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
@@ -71,7 +71,7 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
-   "id": "SERVICIO DE CENTRO DE OPERACIONES DE SEGURIDAD SOC EN …",
+   "id": "SERVICIO DE SUSCRIPCIÓN E IMPLEMENTACIÓN DEL SOFTWARE DE …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   },
@@ -79,7 +79,7 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
-   "id": "SERVICIO ESPECIALIZADO DE SOPORTE Y ADMINISTRACIÓN DE BASES …",
+   "id": "SERVICIO DE CENTRO DE OPERACIONES DE SEGURIDAD SOC EN …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   }
