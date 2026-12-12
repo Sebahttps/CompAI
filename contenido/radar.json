@@ -1,87 +1,87 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-12T09:31",
- "fecha": "12-12-2026 09:31",
+ "generado": "2026-12-12T11:30",
+ "fecha": "12-12-2026 11:30",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 662,
+ "candidatas": 575,
  "filas": [
   {
    "marca": "GO",
-   "nombre": "SERVICIO DE EMISIÓN DE LICENCIAS MÉDICAS",
+   "nombre": "CONTRATACIÓN DE CAPACIDAD DE ALMACENAMIENTO CLOUD",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
    "score": 100,
-   "codigo": "2934-132-COT26",
-   "monto": "$4.000.000",
-   "organismo": "I MUNICIPALIDAD DE ALHUE · Región Metropolitana de Santiago",
-   "fecha": "12-12-2026 09:55",
-   "cierre_iso": "2026-12-12 09:55",
+   "codigo": "1591-204-COT26",
+   "monto": "",
+   "organismo": "Servicio Nacional de Turismo · Región Metropolitana de Santiago",
+   "fecha": "12-12-2026 16:49",
+   "cierre_iso": "2026-12-12 16:49",
    "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
-   "nombre": "SOFTWARE PARA SOPORTE E INFORMATICA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "3594-1208-COT26",
-   "monto": "$344.325",
-   "organismo": "I MUNICIPALIDAD DE PORTEZUELO · Región del Ñuble",
-   "fecha": "12-12-2026 10:33",
-   "cierre_iso": "2026-12-12 10:33",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE ARCHIVADORES",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1445908-64-COT26",
-   "monto": "$45.000",
-   "organismo": "Proyecto San Joaquín · Región Metropolitana de Santiago",
-   "fecha": "12-12-2026 12:00",
-   "cierre_iso": "2026-12-12 12:00",
-   "quedan": "quedan 2 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "SERVICIO DE CORRESPONDENCIA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1331921-82-COT26",
-   "monto": "$4.000.000",
-   "organismo": "Subsecretaría de Educación Superior · Región Metropolitana de Santiago",
-   "fecha": "12-12-2026 12:28",
-   "cierre_iso": "2026-12-12 12:28",
-   "quedan": "quedan 2 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN LICENCIAS APLICACIONES CANVA PRO Y CAPCUT PRO (12 MESES.)/PRM",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "732-234-COT26",
-   "monto": "$350.000",
-   "organismo": "SUBSECRETARIA DEL MINISTERIO DE MINERIA · Región Metropolitana de Santiago",
-   "fecha": "12-12-2026 13:00",
-   "cierre_iso": "2026-12-12 13:00",
-   "quedan": "quedan 3 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "SERVICIOS INFORMATICOS",
+   "nombre": "Evaluaciones Psicosociales para proceso de reclutamiento y selección, considerando en lo posible plataforma100% online",
    "linea": "L2",
    "linea_nombre": "Arquitectura TI y Consultoría Especializada",
    "score": 100,
-   "codigo": "3987-95-COT26",
-   "monto": "$700.000",
-   "organismo": "MUNICIPALIDAD DE CORRAL · Región de Los Ríos",
-   "fecha": "12-12-2026 13:00",
-   "cierre_iso": "2026-12-12 13:00",
-   "quedan": "quedan 3 h"
+   "codigo": "1305552-128-COT26",
+   "monto": "$960.000",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TAMARUGAL · Región de Tarapacá  ",
+   "fecha": "12-12-2026 17:00",
+   "cierre_iso": "2026-12-12 17:00",
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN DE SOFTWARE PLC LOGO! FONDOS EMTP 2026",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1126922-1223-COT26",
+   "monto": "$1.306.000",
+   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE · Región de los Lagos ",
+   "fecha": "12-12-2026 18:00",
+   "cierre_iso": "2026-12-12 18:00",
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Adquisición de equipamiento y accesorios computacionales",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1483330-37-COT26",
+   "monto": "$5.174.400",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO · Región Metropolitana de Santiago",
+   "fecha": "13-12-2026 14:00",
+   "cierre_iso": "2026-12-13 14:00",
+   "quedan": "quedan 21 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN DE ARTICULOS DE ESCRITORIO PARA LA CORPORACION DE DESARROLLO SOCIAL DE BUN, COMPRA ANUAL",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1274189-674-COT26",
+   "monto": "$2.767.571",
+   "organismo": "CORPORACION DE DESARROLLO SOCIAL DE BUIN · Región Metropolitana de Santiago",
+   "fecha": "13-12-2026 22:00",
+   "cierre_iso": "2026-12-13 22:00",
+   "quedan": "quedan 29 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "SC135 DESARROLLO E INTEGRACIÓN DE PLATAFORMA DIGITAL GEORREFERENCIADA DE ACCESO PÚBLICO PARA LA RED DE REFUGIOS CLIMÁTICOS - REFUGIOS CLIMÁTICOS",
+   "linea": "L2",
+   "linea_nombre": "Arquitectura TI y Consultoría Especializada",
+   "score": 100,
+   "codigo": "1422039-391-COT26",
+   "monto": "$7.165.092",
+   "organismo": "CORPORACION DE DESARROLLO TERRITORIAL Y TURISMO DE LA REGION METROPOLITANA · Región Metropolitana de Santiago",
+   "fecha": "14-12-2026 08:00",
+   "cierre_iso": "2026-12-14 08:00",
+   "quedan": "quedan 39 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +94,7 @@
    "organismo": "I MUNICIPALIDAD DE FUTALEUFU · Región de los Lagos ",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 46 h"
+   "quedan": "quedan 39 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "Ilustre Municipalidad de Cochamó - Salud · Región de los Lagos ",
    "fecha": "14-12-2026 09:00",
    "cierre_iso": "2026-12-14 09:00",
-   "quedan": "quedan 47 h"
+   "quedan": "quedan 40 h"
   }
  ]
 }
