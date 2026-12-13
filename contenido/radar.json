@@ -1,48 +1,22 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-12T11:30",
- "fecha": "12-12-2026 11:30",
+ "generado": "2026-12-13T00:27",
+ "fecha": "13-12-2026 00:27",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 575,
+ "candidatas": 572,
  "filas": [
   {
    "marca": "GO",
-   "nombre": "CONTRATACIÓN DE CAPACIDAD DE ALMACENAMIENTO CLOUD",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1591-204-COT26",
-   "monto": "",
-   "organismo": "Servicio Nacional de Turismo · Región Metropolitana de Santiago",
-   "fecha": "12-12-2026 16:49",
-   "cierre_iso": "2026-12-12 16:49",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Evaluaciones Psicosociales para proceso de reclutamiento y selección, considerando en lo posible plataforma100% online",
+   "nombre": "SERVICIOS INFORMATICOS",
    "linea": "L2",
    "linea_nombre": "Arquitectura TI y Consultoría Especializada",
    "score": 100,
-   "codigo": "1305552-128-COT26",
-   "monto": "$960.000",
-   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA TAMARUGAL · Región de Tarapacá  ",
-   "fecha": "12-12-2026 17:00",
-   "cierre_iso": "2026-12-12 17:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE SOFTWARE PLC LOGO! FONDOS EMTP 2026",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1126922-1223-COT26",
-   "monto": "$1.306.000",
-   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE · Región de los Lagos ",
-   "fecha": "12-12-2026 18:00",
-   "cierre_iso": "2026-12-12 18:00",
-   "quedan": "quedan 1 h"
+   "codigo": "3987-95-COT26",
+   "monto": "$700.000",
+   "organismo": "MUNICIPALIDAD DE CORRAL · Región de Los Ríos",
+   "fecha": "13-12-2026 13:36",
+   "cierre_iso": "2026-12-13 13:36",
+   "quedan": "quedan 4 h"
   },
   {
    "marca": "GO",
@@ -55,7 +29,7 @@
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO · Región Metropolitana de Santiago",
    "fecha": "13-12-2026 14:00",
    "cierre_iso": "2026-12-13 14:00",
-   "quedan": "quedan 21 h"
+   "quedan": "quedan 5 h"
   },
   {
    "marca": "GO",
@@ -68,7 +42,7 @@
    "organismo": "CORPORACION DE DESARROLLO SOCIAL DE BUIN · Región Metropolitana de Santiago",
    "fecha": "13-12-2026 22:00",
    "cierre_iso": "2026-12-13 22:00",
-   "quedan": "quedan 29 h"
+   "quedan": "quedan 13 h"
   },
   {
    "marca": "GO",
@@ -81,7 +55,33 @@
    "organismo": "CORPORACION DE DESARROLLO TERRITORIAL Y TURISMO DE LA REGION METROPOLITANA · Región Metropolitana de Santiago",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 39 h"
+   "quedan": "quedan 23 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "MATERIAL GABINETE DE IDENTIFICACIÓN",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "3109-238-COT26",
+   "monto": "$200.000",
+   "organismo": "DIRECCION GENERAL DEL PERSONAL DE LA ARMADA · Región de Valparaíso",
+   "fecha": "14-12-2026 08:00",
+   "cierre_iso": "2026-12-14 08:00",
+   "quedan": "quedan 23 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "G32 ARTÍCULOS COMPUTACIONALES",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "5196-850-COT26",
+   "monto": "$4.979.311",
+   "organismo": "IIª Brigada Aérea · Región Metropolitana de Santiago",
+   "fecha": "14-12-2026 08:00",
+   "cierre_iso": "2026-12-14 08:00",
+   "quedan": "quedan 23 h"
   },
   {
    "marca": "NO-GO",
@@ -91,10 +91,10 @@
    "score": 30,
    "codigo": "3895-53-COT26",
    "monto": "$500.000",
-   "organismo": "I MUNICIPALIDAD DE FUTALEUFU · Región de los Lagos ",
+   "organismo": "I MUNICIPALIDAD DE FUTALEUFU · Región de los Lagos",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 39 h"
+   "quedan": "quedan 23 h"
   },
   {
    "marca": "NO-GO",
@@ -104,10 +104,10 @@
    "score": 30,
    "codigo": "4834-142-COT26",
    "monto": "$900.000",
-   "organismo": "Ilustre Municipalidad de Cochamó - Salud · Región de los Lagos ",
+   "organismo": "Ilustre Municipalidad de Cochamó - Salud · Región de los Lagos",
    "fecha": "14-12-2026 09:00",
    "cierre_iso": "2026-12-14 09:00",
-   "quedan": "quedan 40 h"
+   "quedan": "quedan 24 h"
   }
  ]
 }
