@@ -1,9 +1,9 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-13T00:27",
- "fecha": "13-12-2026 00:27",
+ "generado": "2026-12-13T08:56",
+ "fecha": "13-12-2026 08:56",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 572,
+ "candidatas": 571,
  "filas": [
   {
    "marca": "GO",
@@ -29,7 +29,7 @@
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO · Región Metropolitana de Santiago",
    "fecha": "13-12-2026 14:00",
    "cierre_iso": "2026-12-13 14:00",
-   "quedan": "quedan 5 h"
+   "quedan": "quedan 4 h"
   },
   {
    "marca": "GO",
@@ -42,7 +42,7 @@
    "organismo": "CORPORACION DE DESARROLLO SOCIAL DE BUIN · Región Metropolitana de Santiago",
    "fecha": "13-12-2026 22:00",
    "cierre_iso": "2026-12-13 22:00",
-   "quedan": "quedan 13 h"
+   "quedan": "quedan 12 h"
   },
   {
    "marca": "GO",
@@ -55,7 +55,7 @@
    "organismo": "CORPORACION DE DESARROLLO TERRITORIAL Y TURISMO DE LA REGION METROPOLITANA · Región Metropolitana de Santiago",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 23 h"
+   "quedan": "quedan 22 h"
   },
   {
    "marca": "GO",
@@ -68,7 +68,7 @@
    "organismo": "DIRECCION GENERAL DEL PERSONAL DE LA ARMADA · Región de Valparaíso",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 23 h"
+   "quedan": "quedan 22 h"
   },
   {
    "marca": "GO",
@@ -81,7 +81,7 @@
    "organismo": "IIª Brigada Aérea · Región Metropolitana de Santiago",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 23 h"
+   "quedan": "quedan 22 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +94,7 @@
    "organismo": "I MUNICIPALIDAD DE FUTALEUFU · Región de los Lagos",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 23 h"
+   "quedan": "quedan 22 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "Ilustre Municipalidad de Cochamó - Salud · Región de los Lagos",
    "fecha": "14-12-2026 09:00",
    "cierre_iso": "2026-12-14 09:00",
-   "quedan": "quedan 24 h"
+   "quedan": "quedan 23 h"
   }
  ]
 }
