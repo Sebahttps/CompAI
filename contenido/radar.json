@@ -3,34 +3,8 @@
  "generado": "2026-12-13T08:56",
  "fecha": "13-12-2026 08:56",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 571,
+ "candidatas": 551,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "SERVICIOS INFORMATICOS",
-   "linea": "L2",
-   "linea_nombre": "Arquitectura TI y Consultoría Especializada",
-   "score": 100,
-   "codigo": "3987-95-COT26",
-   "monto": "$700.000",
-   "organismo": "MUNICIPALIDAD DE CORRAL · Región de Los Ríos",
-   "fecha": "13-12-2026 13:36",
-   "cierre_iso": "2026-12-13 13:36",
-   "quedan": "quedan 4 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Adquisición de equipamiento y accesorios computacionales",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1483330-37-COT26",
-   "monto": "$5.174.400",
-   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA CHACABUCO · Región Metropolitana de Santiago",
-   "fecha": "13-12-2026 14:00",
-   "cierre_iso": "2026-12-13 14:00",
-   "quedan": "quedan 4 h"
-  },
   {
    "marca": "GO",
    "nombre": "ADQUISICIÓN DE ARTICULOS DE ESCRITORIO PARA LA CORPORACION DE DESARROLLO SOCIAL DE BUN, COMPRA ANUAL",
@@ -42,7 +16,7 @@
    "organismo": "CORPORACION DE DESARROLLO SOCIAL DE BUIN · Región Metropolitana de Santiago",
    "fecha": "13-12-2026 22:00",
    "cierre_iso": "2026-12-13 22:00",
-   "quedan": "quedan 12 h"
+   "quedan": "quedan 5 h"
   },
   {
    "marca": "GO",
@@ -55,7 +29,7 @@
    "organismo": "CORPORACION DE DESARROLLO TERRITORIAL Y TURISMO DE LA REGION METROPOLITANA · Región Metropolitana de Santiago",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "GO",
@@ -68,7 +42,7 @@
    "organismo": "DIRECCION GENERAL DEL PERSONAL DE LA ARMADA · Región de Valparaíso",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "GO",
@@ -81,7 +55,33 @@
    "organismo": "IIª Brigada Aérea · Región Metropolitana de Santiago",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 15 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN DE PLOTTER DE 24 PULGADAS",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1456836-52-COT26",
+   "monto": "$2.500.000",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA HANGA ROA · Región de Valparaíso",
+   "fecha": "14-12-2026 08:00",
+   "cierre_iso": "2026-12-14 08:00",
+   "quedan": "quedan 15 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "CERTIFICADO DE SEGURIDAD SSL",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1057545-276-COT26",
+   "monto": "$1.119.290",
+   "organismo": "SERVICIO DE SALUD LOS RIOS · Región de Los Ríos",
+   "fecha": "14-12-2026 08:00",
+   "cierre_iso": "2026-12-14 08:00",
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +94,7 @@
    "organismo": "I MUNICIPALIDAD DE FUTALEUFU · Región de los Lagos",
    "fecha": "14-12-2026 08:00",
    "cierre_iso": "2026-12-14 08:00",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "Ilustre Municipalidad de Cochamó - Salud · Región de los Lagos",
    "fecha": "14-12-2026 09:00",
    "cierre_iso": "2026-12-14 09:00",
-   "quedan": "quedan 23 h"
+   "quedan": "quedan 16 h"
   }
  ]
 }
