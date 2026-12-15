@@ -1,62 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-14T09:35",
- "fecha": "14-12-2026 09:35",
+ "generado": "2026-12-14T17:36",
+ "fecha": "14-12-2026 17:36",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 176,
+ "candidatas": 436,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "RSS ESCÁNER PORTÁTIL",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1499-717-COT26",
-   "monto": "$210.000",
-   "organismo": "INSTITUTO NACIONAL DEL TORAX · Región Metropolitana de Santiago",
-   "fecha": "14-12-2026 17:00",
-   "cierre_iso": "2026-12-14 17:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "MATERIALES DE OFICINA PARA LA RESERVA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 45,
-   "codigo": "3355-348-COT26",
-   "monto": "$122.900",
-   "organismo": "Ejercito de Chile · Región del Biobío",
-   "fecha": "14-12-2026 17:00",
-   "cierre_iso": "2026-12-14 17:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "S71-26/DEPTO. DE PROGRAMAS DE INTERVENCIÓN COMUNITARIA/ADQ. MATERIALES DE OFICINA PARA EL PROGRAMA LAZOS.",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 45,
-   "codigo": "1658-1896-COT26",
-   "monto": "$250.000",
-   "organismo": "I MUNICIPALIDAD DE TEMUCO · Región de la Araucanía",
-   "fecha": "14-12-2026 17:00",
-   "cierre_iso": "2026-12-14 17:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Adquisición de Artículos de Escritorio - SS.GG",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "759-446-COT26",
-   "monto": "$1.552.177",
-   "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA · Región Metropolitana de Santiago",
-   "fecha": "15-12-2026 08:00",
-   "cierre_iso": "2026-12-15 08:00",
-   "quedan": "quedan 15 h"
-  },
   {
    "marca": "GO",
    "nombre": "MEMORANDUM Nº 00098/2026 Impresora de credenciales (tarjetas pvc)",
@@ -68,7 +16,7 @@
    "organismo": "CORPORACION MUNICIPAL DE DESARROLLO SOCIAL DE MACUL · Región Metropolitana de Santiago",
    "fecha": "15-12-2026 09:00",
    "cierre_iso": "2026-12-15 09:00",
-   "quedan": "quedan 16 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -81,7 +29,7 @@
    "organismo": "CORPORACION MUNICIPAL DE DEPORTES Y DESARROLLO SOCIAL DE LA COMUNA DE QUINTERO · Región de Valparaíso",
    "fecha": "15-12-2026 09:00",
    "cierre_iso": "2026-12-15 09:00",
-   "quedan": "quedan 16 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -94,7 +42,7 @@
    "organismo": "I MUNICIPALIDAD ESTACION CENTRAL · Región Metropolitana de Santiago",
    "fecha": "15-12-2026 09:00",
    "cierre_iso": "2026-12-15 09:00",
-   "quedan": "quedan 16 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -107,7 +55,59 @@
    "organismo": "CORPORACION MUNICIPAL DE DESARROLLO SOCIAL DE MACUL · Región Metropolitana de Santiago",
    "fecha": "15-12-2026 09:00",
    "cierre_iso": "2026-12-15 09:00",
-   "quedan": "quedan 16 h"
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "SOL.927/SEGURIDAD/INVERSION SENDA/CRISTIAN CASTAÑEDA",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2432-1088-COT26",
+   "monto": "$521.074",
+   "organismo": "I MUNICIPALIDAD ESTACION CENTRAL · Región Metropolitana de Santiago",
+   "fecha": "15-12-2026 09:00",
+   "cierre_iso": "2026-12-15 09:00",
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQ. DE ARTICULOS DE ESCRITORIO.",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "838794-198-COT26",
+   "monto": "$900.000",
+   "organismo": "CENTRAL DE ATENCION PRIMARIA DE SALUD DE LA ARMADA · Región de Valparaíso",
+   "fecha": "15-12-2026 09:00",
+   "cierre_iso": "2026-12-15 09:00",
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "ADQUISICION DE MATERIALES DE OFICINA PROGRAMA VÍNCULOS 2024B",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 30,
+   "codigo": "1738-475-COT26",
+   "monto": "$150.000",
+   "organismo": "I MUNICIPALIDAD DE VILLA ALEGRE · Región del Maule",
+   "fecha": "15-12-2026 12:15",
+   "cierre_iso": "2026-12-15 12:15",
+   "quedan": "quedan 3 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "ADQUISICIÓN DE DIFERENTES PRODUCTOS DE DIFUSIÓN PARA UNIDAD DE DESARROLLO RURAL Y FOMENTO PRODUCTIVO",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 30,
+   "codigo": "1161266-895-COT26",
+   "monto": "$500.000",
+   "organismo": "I MUNICIPALIDAD DE TUCAPEL · Región del Biobío",
+   "fecha": "15-12-2026 13:45",
+   "cierre_iso": "2026-12-15 13:45",
+   "quedan": "quedan 4 h"
   }
  ]
 }
