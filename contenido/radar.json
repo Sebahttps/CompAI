@@ -1,62 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-16T09:24",
- "fecha": "16-12-2026 09:24",
+ "generado": "2026-12-16T19:10",
+ "fecha": "16-12-2026 19:10",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 254,
+ "candidatas": 584,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE LICENCIA PERPETUA OFFICE HOGAR Y EMPRESA 2024 FONDOS EMTP 2026",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1126922-1240-COT26",
-   "monto": "$2.079.805",
-   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE · Región de los Lagos",
-   "fecha": "16-12-2026 18:00",
-   "cierre_iso": "2026-12-16 18:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "Tablet para Direccion de Transito.",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 25,
-   "codigo": "3588-656-COT26",
-   "monto": "$800.000",
-   "organismo": "I MUNICIPALIDAD DE YUNGAY · Región del Ñuble",
-   "fecha": "16-12-2026 18:00",
-   "cierre_iso": "2026-12-16 18:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "EQUIPAMIENTO - MEMO 413-104/26-PROGRAMA CECOSF- NICOLE CIFUENTES- CECOSF LA ISLITA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "578459-1084-COT26",
-   "monto": "$174.000",
-   "organismo": "CORP MUNICIPAL DE ISLA DE MAIPO PARA L · Región Metropolitana de Santiago",
-   "fecha": "16-12-2026 19:00",
-   "cierre_iso": "2026-12-16 19:00",
-   "quedan": "quedan 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "GA CINTAS PARA ROTULADORA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "5196-892-COT26",
-   "monto": "$600.000",
-   "organismo": "IIª Brigada Aérea · Región Metropolitana de Santiago",
-   "fecha": "17-12-2026 08:00",
-   "cierre_iso": "2026-12-17 08:00",
-   "quedan": "quedan 14 h"
-  },
   {
    "marca": "GO",
    "nombre": "Adquisición de Tintas Impresoras  Oficinas Municipales, Reposición de Bodega",
@@ -68,7 +16,7 @@
    "organismo": "I MUNICIPALIDAD DE PETORCA · Región de Valparaíso",
    "fecha": "17-12-2026 09:00",
    "cierre_iso": "2026-12-17 09:00",
-   "quedan": "quedan 15 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -81,7 +29,7 @@
    "organismo": "I MUNICIPALIDAD ESTACION CENTRAL · Región Metropolitana de Santiago",
    "fecha": "17-12-2026 09:00",
    "cierre_iso": "2026-12-17 09:00",
-   "quedan": "quedan 15 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +42,7 @@
    "organismo": "SERVICIO DE SALUD VALDIVIA HOSPITAL DE P · Región de Los Ríos",
    "fecha": "17-12-2026 09:00",
    "cierre_iso": "2026-12-17 09:00",
-   "quedan": "quedan 15 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -107,7 +55,59 @@
    "organismo": "DELEGACION PRESIDENCIAL PROVINCIAL DE OSORNO · Región de los Lagos",
    "fecha": "17-12-2026 10:00",
    "cierre_iso": "2026-12-17 10:00",
-   "quedan": "quedan 16 h"
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "AI - Kit equipo diagnostico automotriz y licencias de software para Liceo Republica de Brasil TP 2905999",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1432083-1781-COT26",
+   "monto": "$6.000.000",
+   "organismo": "Servicio local de educación pública de Valdivia · Región de Los Ríos",
+   "fecha": "17-12-2026 10:00",
+   "cierre_iso": "2026-12-17 10:00",
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "contratación, por un período de doce (12) meses, de las siguientes plataformas digitales, destinadas al fortalecimiento de la gestión administrativa y documental de la Alcaldía y Secretaría Municipal",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2288-871-COT26",
+   "monto": "$1.500.000",
+   "organismo": "I MUNICIPALIDAD DE CANELA · Región de Coquimbo",
+   "fecha": "17-12-2026 10:00",
+   "cierre_iso": "2026-12-17 10:00",
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "SERVICIO DE ORIENTACION INTERCULTURA",
+   "linea": "L2",
+   "linea_nombre": "Arquitectura TI y Consultoría Especializada",
+   "score": 100,
+   "codigo": "2710-966-COT26",
+   "monto": "$50.000",
+   "organismo": "MUNICIPALIDAD DE OVALLE · Región de Coquimbo",
+   "fecha": "17-12-2026 10:00",
+   "cierre_iso": "2026-12-17 10:00",
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "TOTEM Touch CESFAM PLACILLA, SEXTA REGIÓN",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 10,
+   "codigo": "3932-336-COT26",
+   "monto": "$2.000.000",
+   "organismo": "I MUNICIPALIDAD DE PLACILLA · Región del Libertador General Bernardo O´Higgins",
+   "fecha": "17-12-2026 12:49",
+   "cierre_iso": "2026-12-17 12:49",
+   "quedan": "quedan 3 h"
   }
  ]
 }
