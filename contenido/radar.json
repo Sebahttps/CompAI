@@ -1,23 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-18T21:23",
- "fecha": "18-12-2026 21:23",
+ "generado": "2026-12-19T09:31",
+ "fecha": "19-12-2026 09:31",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 501,
+ "candidatas": 467,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "RENOVACIÓN DE LICENCIA DE SOFTWARE CYPE - SECPLA - OS 155804 - G.A.C",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "2380-2736-COT26",
-   "monto": "$1.200.000",
-   "organismo": "I MUNICIPALIDAD DE COPIAPO · Región de Atacama",
-   "fecha": "19-12-2026 10:00",
-   "cierre_iso": "2026-12-19 10:00",
-   "quedan": "queda menos de 1 h"
-  },
   {
    "marca": "GO",
    "nombre": "Compra de notebooks e impresora",
@@ -29,7 +16,7 @@
    "organismo": "I MUNICIPALIDAD DE LA LIGUA · Región de Valparaíso",
    "fecha": "19-12-2026 10:40",
    "cierre_iso": "2026-12-19 10:40",
-   "quedan": "quedan 1 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "NO-GO",
@@ -42,7 +29,7 @@
    "organismo": "SERPLAC LOS RIOS · Región de Los Ríos",
    "fecha": "19-12-2026 11:21",
    "cierre_iso": "2026-12-19 11:21",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -55,7 +42,7 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "19-12-2026 12:00",
    "cierre_iso": "2026-12-19 12:00",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -68,7 +55,7 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "19-12-2026 12:00",
    "cierre_iso": "2026-12-19 12:00",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -81,7 +68,7 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "19-12-2026 12:00",
    "cierre_iso": "2026-12-19 12:00",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -94,20 +81,33 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "19-12-2026 12:00",
    "cierre_iso": "2026-12-19 12:00",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICION DE INSUMOS TECNOLOGICOS",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1211992-311-COT26",
+   "monto": "$1.244.000",
+   "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
+   "fecha": "19-12-2026 12:00",
+   "cierre_iso": "2026-12-19 12:00",
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "NO-GO",
-   "nombre": "ADQUISICION DE DISCO DURO EXTERNO SEREMI ÑUBLE",
+   "nombre": "IMPLEMENTO DE AUDIO Y SONIDO PARA LA ESC. EUGENIO RUIZ TAGLE",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
    "score": 25,
-   "codigo": "1043030-145-COT26",
-   "monto": "$800.000",
-   "organismo": "Secretaria Ministerial de Educación Región Ñuble · Región del Ñuble",
-   "fecha": "21-12-2026 10:00",
-   "cierre_iso": "2026-12-21 10:00",
-   "quedan": "quedan 2 d"
+   "codigo": "2566-247-COT26",
+   "monto": "$350.000",
+   "organismo": "I MUNICIPALIDAD DE CHEPICA · Región del Libertador General Bernardo O´Higgins",
+   "fecha": "19-12-2026 16:00",
+   "cierre_iso": "2026-12-19 16:00",
+   "quedan": "quedan 5 h"
   }
  ]
 }
