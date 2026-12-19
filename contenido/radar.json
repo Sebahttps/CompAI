@@ -1,62 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-18T09:11",
- "fecha": "18-12-2026 09:11",
+ "generado": "2026-12-18T21:23",
+ "fecha": "18-12-2026 21:23",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 185,
+ "candidatas": 501,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "AI - Kit equipo diagnostico automotriz y licencias de software para Liceo Republica de Brasil TP 2905999",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1432083-1781-COT26",
-   "monto": "$6.000.000",
-   "organismo": "Servicio local de educación pública de Valdivia · Región de Los Ríos",
-   "fecha": "19-12-2026 01:32",
-   "cierre_iso": "2026-12-19 01:32",
-   "quedan": "quedan 4 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Impresoras, Tinta y Proyector, para programas municipales.",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "4964-60-COT26",
-   "monto": "$1.479.606",
-   "organismo": "I MUNICIPALIDAD DE CASABLANCA · Región de Valparaíso",
-   "fecha": "19-12-2026 04:44",
-   "cierre_iso": "2026-12-19 04:44",
-   "quedan": "quedan 7 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "TABLET 8 GB ESPACIOS AMIGABLES",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 25,
-   "codigo": "3630-259-COT26",
-   "monto": "$230.697",
-   "organismo": "I MUNICIPALIDAD DE MAFIL · Región de Los Ríos",
-   "fecha": "19-12-2026 06:36",
-   "cierre_iso": "2026-12-19 06:36",
-   "quedan": "quedan 9 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Servicio de correo electronico/ Licencias de Software",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1242021-12-COT26",
-   "monto": "$2.000.000",
-   "organismo": "FUNDACION CULTURAL DE SIERRA GORDA · Región de Antofagasta",
-   "fecha": "19-12-2026 09:00",
-   "cierre_iso": "2026-12-19 09:00",
-   "quedan": "quedan 12 h"
-  },
   {
    "marca": "GO",
    "nombre": "RENOVACIÓN DE LICENCIA DE SOFTWARE CYPE - SECPLA - OS 155804 - G.A.C",
@@ -68,7 +16,33 @@
    "organismo": "I MUNICIPALIDAD DE COPIAPO · Región de Atacama",
    "fecha": "19-12-2026 10:00",
    "cierre_iso": "2026-12-19 10:00",
-   "quedan": "quedan 13 h"
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Compra de notebooks e impresora",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2783-409-COT26",
+   "monto": "$1.272.786",
+   "organismo": "I MUNICIPALIDAD DE LA LIGUA · Región de Valparaíso",
+   "fecha": "19-12-2026 10:40",
+   "cierre_iso": "2026-12-19 10:40",
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "SERVICIO DE MANTENCIÓN PREVENTIVA Y CORRECTIVA DE IMPRESORAS HP LASERJET",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 25,
+   "codigo": "508994-66-COT26",
+   "monto": "$176.000",
+   "organismo": "SERPLAC LOS RIOS · Región de Los Ríos",
+   "fecha": "19-12-2026 11:21",
+   "cierre_iso": "2026-12-19 11:21",
+   "quedan": "quedan 2 h"
   },
   {
    "marca": "GO",
@@ -81,7 +55,7 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "19-12-2026 12:00",
    "cierre_iso": "2026-12-19 12:00",
-   "quedan": "quedan 15 h"
+   "quedan": "quedan 2 h"
   },
   {
    "marca": "GO",
@@ -94,20 +68,46 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "19-12-2026 12:00",
    "cierre_iso": "2026-12-19 12:00",
-   "quedan": "quedan 15 h"
+   "quedan": "quedan 2 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICION DE MATERIALES DE ENCUADERNACION",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1211992-303-COT26",
+   "monto": "$1.280.000",
+   "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
+   "fecha": "19-12-2026 12:00",
+   "cierre_iso": "2026-12-19 12:00",
+   "quedan": "quedan 2 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICION DE  ART COMPUTACIONALES",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1211992-313-COT26",
+   "monto": "$605.500",
+   "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
+   "fecha": "19-12-2026 12:00",
+   "cierre_iso": "2026-12-19 12:00",
+   "quedan": "quedan 2 h"
   },
   {
    "marca": "NO-GO",
-   "nombre": "PISO DE GOMA",
+   "nombre": "ADQUISICION DE DISCO DURO EXTERNO SEREMI ÑUBLE",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
-   "score": 40,
-   "codigo": "3791-1270-COT26",
-   "monto": "$1.802.850",
-   "organismo": "I MUNICIPALIDAD DE CISNES · Región Aysén del General Carlos Ibáñez del Campo",
-   "fecha": "20-12-2026 13:50",
-   "cierre_iso": "2026-12-20 13:50",
-   "quedan": "quedan 40 h"
+   "score": 25,
+   "codigo": "1043030-145-COT26",
+   "monto": "$800.000",
+   "organismo": "Secretaria Ministerial de Educación Región Ñuble · Región del Ñuble",
+   "fecha": "21-12-2026 10:00",
+   "cierre_iso": "2026-12-21 10:00",
+   "quedan": "quedan 2 d"
   }
  ]
 }
