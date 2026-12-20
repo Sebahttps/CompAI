@@ -1,75 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-19T13:30",
- "fecha": "19-12-2026 13:30",
+ "generado": "2026-12-19T19:00",
+ "fecha": "19-12-2026 19:00",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 405,
+ "candidatas": 374,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "CONTRATACIÓN SERVICIO DE RENOVACIÓN DE CASILLAS DE CORREOS ELECTRÓNICOS MUNICIPALES Y OTROS SERVICIOS INDICADOS EN ESPECIFICACIONES TÉCNICAS",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "835727-307-COT26",
-   "monto": "$4.000.000",
-   "organismo": "I. Municipalidad de General Lagos · Región de Arica y Parinacota",
-   "fecha": "19-12-2026 17:00",
-   "cierre_iso": "2026-12-19 17:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "FUSC 212 DIFUSIÓN IMPRESA FESTIVAL DE LAS ARTES",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1230750-290-COT26",
-   "monto": "$1.700.000",
-   "organismo": "Corporación Municipal De Cultura y Deportes de Recoleta · Región Metropolitana de Santiago",
-   "fecha": "19-12-2026 17:19",
-   "cierre_iso": "2026-12-19 17:19",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "RAA PM 285 Toner.",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "5196-928-COT26",
-   "monto": "$1.000.000",
-   "organismo": "IIª Brigada Aérea · Región de Valparaíso",
-   "fecha": "19-12-2026 19:00",
-   "cierre_iso": "2026-12-19 19:00",
-   "quedan": "quedan 2 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE MATERIALES DE ESCRITORIO",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1213002-482-COT26",
-   "monto": "$77.257",
-   "organismo": "CORP MUNICIPAL DE EDUCACION Y SAL · Región Metropolitana de Santiago",
-   "fecha": "20-12-2026 06:20",
-   "cierre_iso": "2026-12-20 06:20",
-   "quedan": "quedan 13 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "MATERIALES DE FERRETERIA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 25,
-   "codigo": "4103-247-COT26",
-   "monto": "$1.000.000",
-   "organismo": "I MUNICIPALIDAD DE GORBEA · Región de la Araucanía",
-   "fecha": "20-12-2026 08:00",
-   "cierre_iso": "2026-12-20 08:00",
-   "quedan": "quedan 15 h"
-  },
   {
    "marca": "GO",
    "nombre": "RENOVACIÓN DE LICENCIA DE SOFTWARE CYPE - SECPLA - OS 155804 - G.A.C",
@@ -81,7 +16,7 @@
    "organismo": "I MUNICIPALIDAD DE COPIAPO · Región de Atacama",
    "fecha": "20-12-2026 10:36",
    "cierre_iso": "2026-12-20 10:36",
-   "quedan": "quedan 17 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -94,7 +29,59 @@
    "organismo": "I MUNICIPALIDAD DE SANTO DOMINGO · Región de Valparaíso",
    "fecha": "20-12-2026 13:28",
    "cierre_iso": "2026-12-20 13:28",
-   "quedan": "quedan 20 h"
+   "quedan": "quedan 4 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Monitores",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "5196-917-COT26",
+   "monto": "$1.500.000",
+   "organismo": "IIª Brigada Aérea · Región Metropolitana de Santiago",
+   "fecha": "21-12-2026 08:00",
+   "cierre_iso": "2026-12-21 08:00",
+   "quedan": "quedan 22 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "P01 SERVICIO DE MANTENCIÓN INTEGRAL DE IMPRESORA EPSON WORKFORCE PRO WF-6590",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1126922-1275-COT26",
+   "monto": "$802.300",
+   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE · Región de los Lagos",
+   "fecha": "21-12-2026 08:00",
+   "cierre_iso": "2026-12-21 08:00",
+   "quedan": "quedan 22 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "EA/254/EDU/CCC/ADQ. DE ARTICULOS DE OFICINA PARA CADETES DE LA ESCUELA DE AVIACIÓN",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "761391-1056-COT26",
+   "monto": "$1.000.000",
+   "organismo": "Comando de Personal · Región Metropolitana de Santiago",
+   "fecha": "21-12-2026 08:00",
+   "cierre_iso": "2026-12-21 08:00",
+   "quedan": "quedan 22 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "MATERIALES DE OFICINA - SEREMI VALPARAISO",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "759-465-COT26",
+   "monto": "$124.690",
+   "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA · Región de Valparaíso",
+   "fecha": "21-12-2026 08:00",
+   "cierre_iso": "2026-12-21 08:00",
+   "quedan": "quedan 22 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +94,20 @@
    "organismo": "DEPARTAMENTO PROVINCIAL DE LINARES · Región del Maule",
    "fecha": "21-12-2026 09:00",
    "cierre_iso": "2026-12-21 09:00",
-   "quedan": "quedan 40 h"
+   "quedan": "quedan 23 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "ADQUISICION DE DISCO DURO EXTERNO SEREMI ÑUBLE",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 25,
+   "codigo": "1043030-145-COT26",
+   "monto": "$800.000",
+   "organismo": "Secretaria Ministerial de Educación Región Ñuble · Región del Ñuble",
+   "fecha": "21-12-2026 10:00",
+   "cierre_iso": "2026-12-21 10:00",
+   "quedan": "quedan 24 h"
   }
  ]
 }
