@@ -1,36 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-20T09:28",
- "fecha": "20-12-2026 09:28",
+ "generado": "2026-12-20T13:30",
+ "fecha": "20-12-2026 13:30",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 375,
+ "candidatas": 359,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "RENOVACIÓN DE LICENCIA DE SOFTWARE CYPE - SECPLA - OS 155804 - G.A.C",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "2380-2736-COT26",
-   "monto": "$1.200.000",
-   "organismo": "I MUNICIPALIDAD DE COPIAPO · Región de Atacama",
-   "fecha": "20-12-2026 10:36",
-   "cierre_iso": "2026-12-20 10:36",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "LICENCIA UNTIS Y SERVICIO DE ASISTENCIA TECNICA PARA ESCUELA EL CONVENTO 2027",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "3244-454-COT26",
-   "monto": "$320.000",
-   "organismo": "I MUNICIPALIDAD DE SANTO DOMINGO · Región de Valparaíso",
-   "fecha": "20-12-2026 13:28",
-   "cierre_iso": "2026-12-20 13:28",
-   "quedan": "quedan 3 h"
-  },
   {
    "marca": "GO",
    "nombre": "Monitores",
@@ -42,7 +16,7 @@
    "organismo": "IIª Brigada Aérea · Región Metropolitana de Santiago",
    "fecha": "21-12-2026 08:00",
    "cierre_iso": "2026-12-21 08:00",
-   "quedan": "quedan 21 h"
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "GO",
@@ -55,7 +29,7 @@
    "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE · Región de los Lagos",
    "fecha": "21-12-2026 08:00",
    "cierre_iso": "2026-12-21 08:00",
-   "quedan": "quedan 21 h"
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "GO",
@@ -68,7 +42,7 @@
    "organismo": "Comando de Personal · Región Metropolitana de Santiago",
    "fecha": "21-12-2026 08:00",
    "cierre_iso": "2026-12-21 08:00",
-   "quedan": "quedan 21 h"
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "GO",
@@ -81,7 +55,20 @@
    "organismo": "SUBSECRETARIA DEL MINISTERIO DE JUSTICIA · Región de Valparaíso",
    "fecha": "21-12-2026 08:00",
    "cierre_iso": "2026-12-21 08:00",
-   "quedan": "quedan 21 h"
+   "quedan": "quedan 15 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Servicio De Control De Asistencia",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "3558-204-COT26",
+   "monto": "$670.000",
+   "organismo": "I MUNICIPALIDAD DE PENCAHUE · Región del Maule",
+   "fecha": "21-12-2026 08:00",
+   "cierre_iso": "2026-12-21 08:00",
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +81,7 @@
    "organismo": "DEPARTAMENTO PROVINCIAL DE LINARES · Región del Maule",
    "fecha": "21-12-2026 09:00",
    "cierre_iso": "2026-12-21 09:00",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 16 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +94,20 @@
    "organismo": "Secretaria Ministerial de Educación Región Ñuble · Región del Ñuble",
    "fecha": "21-12-2026 10:00",
    "cierre_iso": "2026-12-21 10:00",
-   "quedan": "quedan 23 h"
+   "quedan": "quedan 17 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Adquisición SAP S/4HANA ERP año 2027 para Coordinación Académica del CFT",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1026727-441-COT26",
+   "monto": "$6.000.000",
+   "organismo": "CENTRO DE FORMACION TECNICA DE LA REGION DE TARAPACA · Región de Tarapacá",
+   "fecha": "21-12-2026 11:00",
+   "cierre_iso": "2026-12-21 11:00",
+   "quedan": "quedan 18 h"
   }
  ]
 }
