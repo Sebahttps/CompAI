@@ -1,16 +1,8 @@
 {
- "fecha": "2026-12-21",
+ "fecha": "2026-12-22",
  "fuente": "API de Mercado Público · licitaciones activas, todas las modalidades",
- "barridas": 3763,
+ "barridas": 3704,
  "filas": [
-  {
-   "marca": "GO",
-   "rubro": "SERVICIOS INFORMÁTICOS",
-   "tipo": "servicio",
-   "id": "SUSCRIPCIONES DE LIFERAY DXP 7.4 ENTERPRISE BAJO MODALIDAD …",
-   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
-   "cierre": "propuesta lista"
-  },
   {
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
@@ -80,6 +72,14 @@
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
    "id": "PROVISION, INSTALACION, CONFIGURACION, INTEGRACION, PUESTA …",
+   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
+   "cierre": "propuesta lista"
+  },
+  {
+   "marca": "GO",
+   "rubro": "SERVICIOS INFORMÁTICOS",
+   "tipo": "servicio",
+   "id": "EXTENSIÓN DEL SISTEMA LLAMADO DE EMERGENCIA PARA HOSPITAL …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   }
