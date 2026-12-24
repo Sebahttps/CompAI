@@ -1,88 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-24T11:28",
- "fecha": "24-12-2026 11:28",
+ "generado": "2026-12-24T13:31",
+ "fecha": "24-12-2026 13:31",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 302,
+ "candidatas": 279,
  "filas": [
-  {
-   "marca": "NO-GO",
-   "nombre": "SERVICIO DE TELEFONÍA CELULAR",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 25,
-   "codigo": "3756-864-COT26",
-   "monto": "$6.000.000",
-   "organismo": "I MUNICIPALIDAD DE PELARCO · Región del Maule",
-   "fecha": "24-12-2026 12:54",
-   "cierre_iso": "2026-12-24 12:54",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Servicio de plataforma aplicación de pruebas en línea",
-   "linea": "L5",
-   "linea_nombre": "Soluciones Web y Desarrollo Customizado",
-   "score": 100,
-   "codigo": "1177296-158-COT26",
-   "monto": "$7.200.000",
-   "organismo": "SERVICIO NACIONAL DE PROTECCIÓN ESPECIALIZADA A LA · Región Metropolitana de Santiago",
-   "fecha": "24-12-2026 13:00",
-   "cierre_iso": "2026-12-24 13:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "ADQUISICION DE COMPUTADOR PARA REGISTRO SOCIAL DE HOGARES. IMPUTACION PRESUPUESTARIA CUENTA PROGRAMA.",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 25,
-   "codigo": "554734-372-COT26",
-   "monto": "$577.777",
-   "organismo": "I MUNICIPALIDAD DE PEUMO · Región del Libertador General Bernardo O´Higgins",
-   "fecha": "24-12-2026 13:45",
-   "cierre_iso": "2026-12-24 13:45",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Insumos informáticos Mejoramiento servidor corporativo",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "545598-1495-COT26",
-   "monto": "$5.600.000",
-   "organismo": "CORP MUNICIPAL DE CASTRO PARA LA EDUCACION SALUD Y ATENCION AL MENOR · Región de los Lagos",
-   "fecha": "24-12-2026 15:00",
-   "cierre_iso": "2026-12-24 15:00",
-   "quedan": "quedan 2 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE INSUMOS IMPRESORAS Y TINTAS",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1213002-492-COT26",
-   "monto": "$1.200.000",
-   "organismo": "CORP MUNICIPAL DE EDUCACION Y SAL · Región Metropolitana de Santiago",
-   "fecha": "24-12-2026 16:00",
-   "cierre_iso": "2026-12-24 16:00",
-   "quedan": "quedan 3 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "SERVICIO DE MANTENCION AÑO 2027, GABINETE PSICOTECNICO - ATS I INTEGRADO, MARCA PETRINOVIC",
-   "linea": "L5",
-   "linea_nombre": "Soluciones Web y Desarrollo Customizado",
-   "score": 100,
-   "codigo": "2941-426-COT26",
-   "monto": "$3.000.000",
-   "organismo": "I MUNICIPALIDAD DE SAN PABLO · Región de los Lagos",
-   "fecha": "24-12-2026 16:54",
-   "cierre_iso": "2026-12-24 16:54",
-   "quedan": "quedan 4 h"
-  },
   {
    "marca": "GO",
    "nombre": "Tinta y tóner",
@@ -94,7 +16,7 @@
    "organismo": "SERVICIO DE EVALUACION AMBIENTAL · Región Metropolitana de Santiago",
    "fecha": "24-12-2026 17:05",
    "cierre_iso": "2026-12-24 17:05",
-   "quedan": "quedan 4 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -107,7 +29,85 @@
    "organismo": "ESTADO MAYOR CONJUNTO · Región Metropolitana de Santiago",
    "fecha": "24-12-2026 17:15",
    "cierre_iso": "2026-12-24 17:15",
-   "quedan": "quedan 4 h"
+   "quedan": "queda menos de 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "(RCP) Servicio de firma electrónica avanzada por 3 años con enrolamiento en Valparaíso",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1422825-1431-COT26",
+   "monto": "$60.000",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
+   "fecha": "26-12-2026 09:00",
+   "cierre_iso": "2026-12-26 09:00",
+   "quedan": "quedan 39 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "ARRIENDO DE IMPRESORAS",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 10,
+   "codigo": "3352-89-COT26",
+   "monto": "$2.000.000",
+   "organismo": "EJERCITO DE CHILE ESCUELA CABALLERIA QUI · Región de Tarapacá",
+   "fecha": "28-12-2026 09:00",
+   "cierre_iso": "2026-12-28 09:00",
+   "quedan": "quedan 3 d"
+  },
+  {
+   "marca": "GO",
+   "nombre": "FOLIO N°364_COMPRA DISCOS, IMPRESORA Y MEDIDOR LASER DOM",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "3035-504-COT26",
+   "monto": "$490.000",
+   "organismo": "I MUNICIPALIDAD DE LA CRUZ · Región de Valparaíso",
+   "fecha": "28-12-2026 10:00",
+   "cierre_iso": "2026-12-28 10:00",
+   "quedan": "quedan 3 d"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICION DE TABLET",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1211992-329-COT26",
+   "monto": "$625.000",
+   "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
+   "fecha": "28-12-2026 10:00",
+   "cierre_iso": "2026-12-28 10:00",
+   "quedan": "quedan 3 d"
+  },
+  {
+   "marca": "GO",
+   "nombre": "SALUD-SERVICIO DE LICENCIA MEDICA ELECTRONICA PARA EL AÑO 2027 (ENERO A DICIEMBRE)",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1267885-389-COT26",
+   "monto": "$800.000",
+   "organismo": "CORP MUNICIPAL DE PANGUIPULLI · Región de Los Ríos",
+   "fecha": "28-12-2026 11:00",
+   "cierre_iso": "2026-12-28 11:00",
+   "quedan": "quedan 3 d"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "Adquisición Impresora Multifuncional Epson EcoTank UPF_2026",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 10,
+   "codigo": "2019-45-COT26",
+   "monto": "$350.000",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE ÚLTIMA ESPERANZA · Región de Magallanes y de la Antártica",
+   "fecha": "28-12-2026 17:30",
+   "cierre_iso": "2026-12-28 17:30",
+   "quedan": "quedan 4 d"
   }
  ]
 }
