@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-24",
+ "fecha": "2026-12-25",
  "fuente": "API de Mercado Público · licitaciones activas, todas las modalidades",
- "barridas": 3824,
+ "barridas": 3783,
  "filas": [
   {
    "marca": "GO",
@@ -47,6 +47,14 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
+   "id": "SUSCRIPCIÓN DE BASES DE DATOS ACADÉMICAS",
+   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
+   "cierre": "propuesta lista"
+  },
+  {
+   "marca": "GO",
+   "rubro": "SERVICIOS INFORMÁTICOS",
+   "tipo": "servicio",
    "id": "SERVICIO DE MONITOREO Y GESTIÓN DE LA RED LAN Y WIFI DEL …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
@@ -72,14 +80,6 @@
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
    "id": "DISEÑO, DESARROLLO, IMPLEMENTACIÓN, ALOJAMIENTO, MANTENCIÓN …",
-   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
-   "cierre": "propuesta lista"
-  },
-  {
-   "marca": "GO",
-   "rubro": "SERVICIOS INFORMÁTICOS",
-   "tipo": "servicio",
-   "id": "IMPLEMENTACIÓN DE RED SD-WAN, SERVICIO DNS, ENLACE PUNTO A …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   }
