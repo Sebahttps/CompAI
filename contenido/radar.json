@@ -1,9 +1,9 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-25T19:01",
- "fecha": "25-12-2026 19:01",
+ "generado": "2026-12-26T09:33",
+ "fecha": "26-12-2026 09:33",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 255,
+ "candidatas": 251,
  "filas": [
   {
    "marca": "GO",
@@ -16,7 +16,7 @@
    "organismo": "Escuela de Gendarmeria · Región Metropolitana de Santiago",
    "fecha": "26-12-2026 18:00",
    "cierre_iso": "2026-12-26 18:00",
-   "quedan": "quedan 8 h"
+   "quedan": "quedan 7 h"
   },
   {
    "marca": "NO-GO",
@@ -29,7 +29,20 @@
    "organismo": "EJERCITO DE CHILE ESCUELA CABALLERIA QUI · Región de Tarapacá",
    "fecha": "28-12-2026 09:00",
    "cierre_iso": "2026-12-28 09:00",
-   "quedan": "quedan 47 h"
+   "quedan": "quedan 46 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "(RCP) Servicio de firma electrónica avanzada por 3 años con enrolamiento en Valparaíso",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1422825-1431-COT26",
+   "monto": "$60.000",
+   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
+   "fecha": "28-12-2026 09:08",
+   "cierre_iso": "2026-12-28 09:08",
+   "quedan": "quedan 46 h"
   },
   {
    "marca": "GO",
@@ -42,7 +55,7 @@
    "organismo": "I MUNICIPALIDAD DE LA CRUZ · Región de Valparaíso",
    "fecha": "28-12-2026 10:00",
    "cierre_iso": "2026-12-28 10:00",
-   "quedan": "quedan 2 d"
+   "quedan": "quedan 47 h"
   },
   {
    "marca": "GO",
@@ -55,7 +68,7 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "28-12-2026 10:00",
    "cierre_iso": "2026-12-28 10:00",
-   "quedan": "quedan 2 d"
+   "quedan": "quedan 47 h"
   },
   {
    "marca": "GO",
@@ -68,7 +81,7 @@
    "organismo": "ILUSTRE TERCER TRIBUNAL AMBIENTAL · Región de Los Ríos",
    "fecha": "28-12-2026 10:00",
    "cierre_iso": "2026-12-28 10:00",
-   "quedan": "quedan 2 d"
+   "quedan": "quedan 47 h"
   },
   {
    "marca": "GO",
@@ -81,19 +94,6 @@
    "organismo": "CORP MUNICIPAL DE PANGUIPULLI · Región de Los Ríos",
    "fecha": "28-12-2026 11:00",
    "cierre_iso": "2026-12-28 11:00",
-   "quedan": "quedan 2 d"
-  },
-  {
-   "marca": "GO",
-   "nombre": "INSUMOS INFORMATICOS CENTRO DE SALUD CESFAM LA ISLITA MEMO N°297 PABLO PAVEZ BARRA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "578459-1131-COT26",
-   "monto": "$400.000",
-   "organismo": "CORP MUNICIPAL DE ISLA DE MAIPO PARA L · Región Metropolitana de Santiago",
-   "fecha": "28-12-2026 12:00",
-   "cierre_iso": "2026-12-28 12:00",
    "quedan": "quedan 2 d"
   },
   {
