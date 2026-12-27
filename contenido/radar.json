@@ -1,10 +1,36 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-26T19:01",
- "fecha": "26-12-2026 19:01",
+ "generado": "2026-12-27T09:32",
+ "fecha": "27-12-2026 09:32",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 229,
+ "candidatas": 232,
  "filas": [
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN LICENCIAS ADOBE PARA SLEP PETORCA",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1375756-119-COT26",
+   "monto": "$6.669.000",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA PETORCA · Región de Valparaíso",
+   "fecha": "28-12-2026 09:00",
+   "cierre_iso": "2026-12-28 09:00",
+   "quedan": "quedan 22 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Adquisición de 2 licencias académicas software HSC Chemistry 10 University Basic (suscripción 12 meses) – UNAP",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2013-2589-COT26",
+   "monto": "$1.200.000",
+   "organismo": "UNIVERSIDAD ARTURO PRAT · Región de Tarapacá",
+   "fecha": "28-12-2026 09:00",
+   "cierre_iso": "2026-12-28 09:00",
+   "quedan": "quedan 22 h"
+  },
   {
    "marca": "NO-GO",
    "nombre": "ARRIENDO DE IMPRESORAS",
@@ -16,7 +42,7 @@
    "organismo": "EJERCITO DE CHILE ESCUELA CABALLERIA QUI · Región de Tarapacá",
    "fecha": "28-12-2026 09:00",
    "cierre_iso": "2026-12-28 09:00",
-   "quedan": "quedan 23 h"
+   "quedan": "quedan 22 h"
   },
   {
    "marca": "GO",
@@ -29,7 +55,20 @@
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
    "fecha": "28-12-2026 09:08",
    "cierre_iso": "2026-12-28 09:08",
-   "quedan": "quedan 23 h"
+   "quedan": "quedan 22 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN DE 6 LICENCIAS AUTOCAD PARA SLEP PETORCA",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1375756-120-COT26",
+   "monto": "$7.200.000",
+   "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA PETORCA · Región de Valparaíso",
+   "fecha": "28-12-2026 09:10",
+   "cierre_iso": "2026-12-28 09:10",
+   "quedan": "quedan 22 h"
   },
   {
    "marca": "GO",
@@ -42,7 +81,7 @@
    "organismo": "I MUNICIPALIDAD DE LA CRUZ · Región de Valparaíso",
    "fecha": "28-12-2026 10:00",
    "cierre_iso": "2026-12-28 10:00",
-   "quedan": "quedan 24 h"
+   "quedan": "quedan 23 h"
   },
   {
    "marca": "GO",
@@ -55,46 +94,7 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "28-12-2026 10:00",
    "cierre_iso": "2026-12-28 10:00",
-   "quedan": "quedan 24 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Servicio de mantención y reparación de cámaras de seguridad 3TA.",
-   "linea": "L3",
-   "linea_nombre": "Cloud, Data & Operations",
-   "score": 100,
-   "codigo": "780724-113-COT26",
-   "monto": "$500.000",
-   "organismo": "ILUSTRE TERCER TRIBUNAL AMBIENTAL · Región de Los Ríos",
-   "fecha": "28-12-2026 10:00",
-   "cierre_iso": "2026-12-28 10:00",
-   "quedan": "quedan 24 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "SALUD-SERVICIO DE LICENCIA MEDICA ELECTRONICA PARA EL AÑO 2027 (ENERO A DICIEMBRE)",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1267885-389-COT26",
-   "monto": "$800.000",
-   "organismo": "CORP MUNICIPAL DE PANGUIPULLI · Región de Los Ríos",
-   "fecha": "28-12-2026 11:00",
-   "cierre_iso": "2026-12-28 11:00",
-   "quedan": "quedan 25 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "INSUMOS INFORMATICOS CENTRO DE SALUD CESFAM LA ISLITA MEMO N°297 PABLO PAVEZ BARRA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "578459-1131-COT26",
-   "monto": "$400.000",
-   "organismo": "CORP MUNICIPAL DE ISLA DE MAIPO PARA L · Región Metropolitana de Santiago",
-   "fecha": "28-12-2026 12:00",
-   "cierre_iso": "2026-12-28 12:00",
-   "quedan": "quedan 26 h"
+   "quedan": "quedan 23 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE ÚLTIMA ESPERANZA · Región de Magallanes y de la Antártica",
    "fecha": "28-12-2026 17:30",
    "cierre_iso": "2026-12-28 17:30",
-   "quedan": "quedan 32 h"
+   "quedan": "quedan 31 h"
   }
  ]
 }
