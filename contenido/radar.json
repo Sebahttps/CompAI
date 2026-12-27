@@ -1,9 +1,9 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-27T09:32",
- "fecha": "27-12-2026 09:32",
+ "generado": "2026-12-27T13:31",
+ "fecha": "27-12-2026 13:31",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 232,
+ "candidatas": 231,
  "filas": [
   {
    "marca": "GO",
@@ -16,7 +16,7 @@
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA PETORCA · Región de Valparaíso",
    "fecha": "28-12-2026 09:00",
    "cierre_iso": "2026-12-28 09:00",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "GO",
@@ -29,7 +29,7 @@
    "organismo": "UNIVERSIDAD ARTURO PRAT · Región de Tarapacá",
    "fecha": "28-12-2026 09:00",
    "cierre_iso": "2026-12-28 09:00",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "NO-GO",
@@ -42,7 +42,7 @@
    "organismo": "EJERCITO DE CHILE ESCUELA CABALLERIA QUI · Región de Tarapacá",
    "fecha": "28-12-2026 09:00",
    "cierre_iso": "2026-12-28 09:00",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 15 h"
   },
   {
    "marca": "GO",
@@ -55,7 +55,7 @@
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
    "fecha": "28-12-2026 09:08",
    "cierre_iso": "2026-12-28 09:08",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 16 h"
   },
   {
    "marca": "GO",
@@ -68,7 +68,7 @@
    "organismo": "SERVICIO LOCAL DE EDUCACIÓN PÚBLICA PETORCA · Región de Valparaíso",
    "fecha": "28-12-2026 09:10",
    "cierre_iso": "2026-12-28 09:10",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 16 h"
   },
   {
    "marca": "GO",
@@ -81,7 +81,7 @@
    "organismo": "I MUNICIPALIDAD DE LA CRUZ · Región de Valparaíso",
    "fecha": "28-12-2026 10:00",
    "cierre_iso": "2026-12-28 10:00",
-   "quedan": "quedan 23 h"
+   "quedan": "quedan 16 h"
   },
   {
    "marca": "GO",
@@ -94,7 +94,7 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "28-12-2026 10:00",
    "cierre_iso": "2026-12-28 10:00",
-   "quedan": "quedan 23 h"
+   "quedan": "quedan 16 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +107,7 @@
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE ÚLTIMA ESPERANZA · Región de Magallanes y de la Antártica",
    "fecha": "28-12-2026 17:30",
    "cierre_iso": "2026-12-28 17:30",
-   "quedan": "quedan 31 h"
+   "quedan": "quedan 24 h"
   }
  ]
 }
