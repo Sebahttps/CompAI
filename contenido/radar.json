@@ -1,35 +1,22 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-28T15:06",
- "fecha": "28-12-2026 15:06",
+ "generado": "2026-12-28T19:02",
+ "fecha": "28-12-2026 19:02",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 141,
+ "candidatas": 221,
  "filas": [
   {
-   "marca": "NO-GO",
-   "nombre": "Adquisición Impresora Multifuncional Epson EcoTank UPF_2026",
+   "marca": "GO",
+   "nombre": "Timbre Fechador y Foliador",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
-   "score": 10,
-   "codigo": "2019-45-COT26",
-   "monto": "$350.000",
-   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE ÚLTIMA ESPERANZA · Región de Magallanes y de la Antártica",
-   "fecha": "28-12-2026 17:30",
-   "cierre_iso": "2026-12-28 17:30",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Servicio de actualización de plataforma de respaldos Arcserve UDP 8.1 a Arcserve UDP 11.0, de acuerdo a TDR adjunto.",
-   "linea": "L3",
-   "linea_nombre": "Cloud, Data & Operations",
    "score": 100,
-   "codigo": "1733-243-COT26",
-   "monto": "$2.800.000",
-   "organismo": "INSTITUTO FORESTAL · Región Metropolitana de Santiago",
-   "fecha": "29-12-2026 09:00",
-   "cierre_iso": "2026-12-29 09:00",
-   "quedan": "quedan 15 h"
+   "codigo": "898-1408-COT26",
+   "monto": "$25.000",
+   "organismo": "HOSPITAL CLAUDIO VICUNA · Región de Valparaíso",
+   "fecha": "29-12-2026 09:47",
+   "cierre_iso": "2026-12-29 09:47",
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -42,7 +29,7 @@
    "organismo": "I MUNICIPALIDAD DE SAN PABLO · Región de los Lagos",
    "fecha": "29-12-2026 10:00",
    "cierre_iso": "2026-12-29 10:00",
-   "quedan": "quedan 16 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "NO-GO",
@@ -55,7 +42,7 @@
    "organismo": "CORPORACION DE DESARROLLO DE TALCA · Región del Maule",
    "fecha": "29-12-2026 10:00",
    "cierre_iso": "2026-12-29 10:00",
-   "quedan": "quedan 16 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -68,7 +55,7 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "29-12-2026 10:30",
    "cierre_iso": "2026-12-29 10:30",
-   "quedan": "quedan 17 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -81,7 +68,33 @@
    "organismo": "CORPORACIÓN YUNUS · Región Metropolitana de Santiago",
    "fecha": "29-12-2026 10:30",
    "cierre_iso": "2026-12-29 10:30",
-   "quedan": "quedan 17 h"
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Materiales para crucero enero RECLAS 2027",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1049-2089-COT26",
+   "monto": "$650.000",
+   "organismo": "INSTITUTO DE FOMENTO PESQUERO · Región de Valparaíso",
+   "fecha": "29-12-2026 10:39",
+   "cierre_iso": "2026-12-29 10:39",
+   "quedan": "quedan 1 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "SUPLEMENTO A4 JVP ADQ MATERIALES PARA REPARACIÓN DE TECHO",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 25,
+   "codigo": "3246-471-COT26",
+   "monto": "$7.000.000",
+   "organismo": "ALA BASE N°1 · Región de Antofagasta",
+   "fecha": "29-12-2026 10:40",
+   "cierre_iso": "2026-12-29 10:40",
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -94,20 +107,7 @@
    "organismo": "INSTITUTO DE FOMENTO PESQUERO · Región de Valparaíso",
    "fecha": "29-12-2026 11:15",
    "cierre_iso": "2026-12-29 11:15",
-   "quedan": "quedan 18 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "(LGM) SERVICIOS DE SOFTWARE - GESTOR TURNOS URGENCIA PNH N°18860",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1422825-1435-COT26",
-   "monto": "$4.400.000",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
-   "fecha": "29-12-2026 12:00",
-   "cierre_iso": "2026-12-29 12:00",
-   "quedan": "quedan 18 h"
+   "quedan": "quedan 1 h"
   }
  ]
 }
