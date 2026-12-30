@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-29",
+ "fecha": "2026-12-30",
  "fuente": "API de Mercado Público · licitaciones activas, todas las modalidades",
- "barridas": 3279,
+ "barridas": 3295,
  "filas": [
   {
    "marca": "GO",
@@ -79,7 +79,7 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
-   "id": "DISCOS DUROS DE ALMACENAMIENTO INTERNO (HDD), LA …",
+   "id": "PP 123/2026 CONTRATACIÓN SERVICIOS DE SOPORTE Y MANTENCIÓN …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   }
