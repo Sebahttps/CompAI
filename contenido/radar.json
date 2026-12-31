@@ -1,49 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-31T10:08",
- "fecha": "31-12-2026 10:08",
+ "generado": "2026-12-31T13:31",
+ "fecha": "31-12-2026 13:31",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 155,
+ "candidatas": 107,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE LICENCIAS PARA PLATAFORMA SAAS GESTIÓN Y CONTROL DE LOS PROCESOS JUDICIALES IND",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "858-254-COT26",
-   "monto": "$7.280.200",
-   "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE · Región Metropolitana de Santiago",
-   "fecha": "31-12-2026 11:24",
-   "cierre_iso": "2026-12-31 11:24",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "(LGM) SERVICIOS DE SOFTWARE - GESTOR TURNOS URGENCIA PNH N°18860",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1422825-1435-COT26",
-   "monto": "$4.400.000",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
-   "fecha": "31-12-2026 12:00",
-   "cierre_iso": "2026-12-31 12:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "ADQUISICIÓN DE LICENCIA PERPETUA OFFICE HOGAR Y EMPRESA 2024 FONDOS EMTP 2026",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "1126922-1301-COT26",
-   "monto": "$1.098.040",
-   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE · Región de los Lagos",
-   "fecha": "31-12-2026 12:35",
-   "cierre_iso": "2026-12-31 12:35",
-   "quedan": "quedan 1 h"
-  },
   {
    "marca": "GO",
    "nombre": "Adquisición de licencias de software de edición de audio y video / Unidad Informatica",
@@ -55,7 +16,7 @@
    "organismo": "I MUNICIPALIDAD DE VILCUN · Región de la Araucanía",
    "fecha": "31-12-2026 17:22",
    "cierre_iso": "2026-12-31 17:22",
-   "quedan": "quedan 6 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -68,7 +29,7 @@
    "organismo": "I MUNICIPALIDAD DE LA UNION · Región de Los Ríos",
    "fecha": "31-12-2026 20:55",
    "cierre_iso": "2026-12-31 20:55",
-   "quedan": "quedan 9 h"
+   "quedan": "quedan 3 h"
   },
   {
    "marca": "NO-GO",
@@ -81,7 +42,7 @@
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHAÑARAL · Región de Atacama",
    "fecha": "31-12-2026 22:20",
    "cierre_iso": "2026-12-31 22:20",
-   "quedan": "quedan 11 h"
+   "quedan": "quedan 5 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +55,7 @@
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHAÑARAL · Región de Atacama",
    "fecha": "31-12-2026 22:30",
    "cierre_iso": "2026-12-31 22:30",
-   "quedan": "quedan 11 h"
+   "quedan": "quedan 5 h"
   },
   {
    "marca": "GO",
@@ -107,7 +68,46 @@
    "organismo": "HOSPITAL CLAUDIO VICUNA · Región de Valparaíso",
    "fecha": "01-01-2027 11:48",
    "cierre_iso": "2027-01-01 11:48",
-   "quedan": "quedan 24 h"
+   "quedan": "quedan 18 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "FOLIO N°364_COMPRA DISCOS, IMPRESORA Y MEDIDOR LASER DOM",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "3035-504-COT26",
+   "monto": "$490.000",
+   "organismo": "I MUNICIPALIDAD DE LA CRUZ · Región de Valparaíso",
+   "fecha": "03-01-2027 07:55",
+   "cierre_iso": "2027-01-03 07:55",
+   "quedan": "quedan 2 d"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Adquisición de computador All in One - SECPLA",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2427-1532-COT26",
+   "monto": "$1.300.000",
+   "organismo": "I MUNICIPALIDAD DE VALPARAISO · Región de Valparaíso",
+   "fecha": "04-01-2027 08:00",
+   "cierre_iso": "2027-01-04 08:00",
+   "quedan": "quedan 3 d"
+  },
+  {
+   "marca": "GO",
+   "nombre": "pistolas lectoras de códigos de barras",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2170-667-COT26",
+   "monto": "$200.000",
+   "organismo": "HOSPITAL DE LA FAMILIA Y LA COMUNIDAD SANTO TOMAS DE LIMACHE · Región de Valparaíso",
+   "fecha": "04-01-2027 08:00",
+   "cierre_iso": "2027-01-04 08:00",
+   "quedan": "quedan 3 d"
   }
  ]
 }
