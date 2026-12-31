@@ -1,74 +1,35 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-30T13:30",
- "fecha": "30-12-2026 13:30",
+ "generado": "2026-12-30T22:18",
+ "fecha": "30-12-2026 22:18",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 144,
+ "candidatas": 174,
  "filas": [
   {
    "marca": "GO",
-   "nombre": "SERVICIO DE INTERPRETACION DE LENGUAJE DE SEÑAS PARA EL AÑO 2027 DESDE ENERO HASTA DICIEMBRE 2027",
-   "linea": "L2",
-   "linea_nombre": "Arquitectura TI y Consultoría Especializada",
-   "score": 100,
-   "codigo": "4777-1134-COT26",
-   "monto": "$5.500.000",
-   "organismo": "I MUNICIPALIDAD DE LA UNION · Región de Los Ríos",
-   "fecha": "30-12-2026 17:00",
-   "cierre_iso": "2026-12-30 17:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "(RCP) Timbres de bolsillo y timbre redondo automático",
+   "nombre": "Timbre Fechador y Foliador",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
    "score": 100,
-   "codigo": "1422825-1454-COT26",
-   "monto": "$140.000",
-   "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
-   "fecha": "30-12-2026 17:15",
-   "cierre_iso": "2026-12-30 17:15",
+   "codigo": "898-1419-COT26",
+   "monto": "$25.000",
+   "organismo": "HOSPITAL CLAUDIO VICUNA · Región de Valparaíso",
+   "fecha": "31-12-2026 10:00",
+   "cierre_iso": "2026-12-31 10:00",
    "quedan": "queda menos de 1 h"
   },
   {
    "marca": "NO-GO",
-   "nombre": "SERVICIO DE COBERTURA RADIAL VHF, MANTENCIÓN DE SITIOS DE REPETICIÓN Y SOPORTE TÉCNICO PARA LA RED DE URGENCIA DEL SERVICIO DE SALUD TARAPACÁ",
+   "nombre": "ARRIENDO EQUIPO PSICOTECNICO",
    "linea": "L4",
    "linea_nombre": "Hardware y Licenciamiento",
    "score": 25,
-   "codigo": "1057448-460-COT26",
-   "monto": "$4.247.000",
-   "organismo": "SERVICIO DE SALUD TARAPACÁ · Región de Tarapacá",
-   "fecha": "30-12-2026 18:30",
-   "cierre_iso": "2026-12-30 18:30",
-   "quedan": "quedan 1 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "ADQUISICIÓN SERVICIO DE CORRESPONDENCIA Y PAQUETERÍA INSTITUCIONAL 2027.",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 25,
-   "codigo": "5472-50-COT26",
-   "monto": "$1",
-   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DE LOS RÍOS · Región de Los Ríos",
-   "fecha": "30-12-2026 18:30",
-   "cierre_iso": "2026-12-30 18:30",
-   "quedan": "quedan 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "SERVICIO SOFTWARE DE LICENCIA MEDICA",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "3140-594-COT26",
-   "monto": "$90.000",
-   "organismo": "I MUNICIPALIDAD DE LAGO RANCO · Región de Los Ríos",
-   "fecha": "31-12-2026 09:00",
-   "cierre_iso": "2026-12-31 09:00",
-   "quedan": "quedan 16 h"
+   "codigo": "2289-575-COT26",
+   "monto": "$600.000",
+   "organismo": "I MUNICIPALIDAD DE FRUTILLAR · Región de los Lagos",
+   "fecha": "31-12-2026 10:00",
+   "cierre_iso": "2026-12-31 10:00",
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -81,7 +42,7 @@
    "organismo": "I MUNICIPALIDAD DE CALBUCO · Región de los Lagos",
    "fecha": "31-12-2026 10:15",
    "cierre_iso": "2026-12-31 10:15",
-   "quedan": "quedan 17 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -94,7 +55,7 @@
    "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE · Región Metropolitana de Santiago",
    "fecha": "31-12-2026 11:24",
    "cierre_iso": "2026-12-31 11:24",
-   "quedan": "quedan 18 h"
+   "quedan": "quedan 2 h"
   },
   {
    "marca": "GO",
@@ -107,7 +68,46 @@
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
    "fecha": "31-12-2026 12:00",
    "cierre_iso": "2026-12-31 12:00",
-   "quedan": "quedan 19 h"
+   "quedan": "quedan 2 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "ADQUISICIÓN DE LICENCIA PERPETUA OFFICE HOGAR Y EMPRESA 2024 FONDOS EMTP 2026",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "1126922-1301-COT26",
+   "monto": "$1.098.040",
+   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE · Región de los Lagos",
+   "fecha": "31-12-2026 12:35",
+   "cierre_iso": "2026-12-31 12:35",
+   "quedan": "quedan 3 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Adquisición de licencias de software de edición de audio y video / Unidad Informatica",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "3477-708-COT26",
+   "monto": "$4.000.000",
+   "organismo": "I MUNICIPALIDAD DE VILCUN · Región de la Araucanía",
+   "fecha": "31-12-2026 17:22",
+   "cierre_iso": "2026-12-31 17:22",
+   "quedan": "quedan 8 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "Servicio de arriendo de impresoras DPP Chañaral",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 10,
+   "codigo": "2035-139-COT26",
+   "monto": "$464.100",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHAÑARAL · Región de Atacama",
+   "fecha": "31-12-2026 22:20",
+   "cierre_iso": "2026-12-31 22:20",
+   "quedan": "quedan 13 h"
   }
  ]
 }
