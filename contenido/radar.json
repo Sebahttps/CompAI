@@ -1,49 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-30T22:18",
- "fecha": "30-12-2026 22:18",
+ "generado": "2026-12-31T10:08",
+ "fecha": "31-12-2026 10:08",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 174,
+ "candidatas": 155,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "Timbre Fechador y Foliador",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "898-1419-COT26",
-   "monto": "$25.000",
-   "organismo": "HOSPITAL CLAUDIO VICUNA · Región de Valparaíso",
-   "fecha": "31-12-2026 10:00",
-   "cierre_iso": "2026-12-31 10:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "ARRIENDO EQUIPO PSICOTECNICO",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 25,
-   "codigo": "2289-575-COT26",
-   "monto": "$600.000",
-   "organismo": "I MUNICIPALIDAD DE FRUTILLAR · Región de los Lagos",
-   "fecha": "31-12-2026 10:00",
-   "cierre_iso": "2026-12-31 10:00",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Servicio de Ingeniero Informatico",
-   "linea": "L3",
-   "linea_nombre": "Cloud, Data & Operations",
-   "score": 100,
-   "codigo": "3479-1610-COT26",
-   "monto": "$1.250.000",
-   "organismo": "I MUNICIPALIDAD DE CALBUCO · Región de los Lagos",
-   "fecha": "31-12-2026 10:15",
-   "cierre_iso": "2026-12-31 10:15",
-   "quedan": "queda menos de 1 h"
-  },
   {
    "marca": "GO",
    "nombre": "ADQUISICIÓN DE LICENCIAS PARA PLATAFORMA SAAS GESTIÓN Y CONTROL DE LOS PROCESOS JUDICIALES IND",
@@ -55,7 +16,7 @@
    "organismo": "INSTITUTO NACIONAL DE DEPORTES DE CHILE · Región Metropolitana de Santiago",
    "fecha": "31-12-2026 11:24",
    "cierre_iso": "2026-12-31 11:24",
-   "quedan": "quedan 2 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -68,7 +29,7 @@
    "organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL CARLOS VAN BUR · Región de Valparaíso",
    "fecha": "31-12-2026 12:00",
    "cierre_iso": "2026-12-31 12:00",
-   "quedan": "quedan 2 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -81,7 +42,7 @@
    "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE · Región de los Lagos",
    "fecha": "31-12-2026 12:35",
    "cierre_iso": "2026-12-31 12:35",
-   "quedan": "quedan 3 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -94,7 +55,20 @@
    "organismo": "I MUNICIPALIDAD DE VILCUN · Región de la Araucanía",
    "fecha": "31-12-2026 17:22",
    "cierre_iso": "2026-12-31 17:22",
-   "quedan": "quedan 8 h"
+   "quedan": "quedan 6 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "SERVICIO DE INTERPRETACION DE LENGUAJE DE SEÑAS PARA EL AÑO 2027 DESDE ENERO HASTA DICIEMBRE 2027",
+   "linea": "L2",
+   "linea_nombre": "Arquitectura TI y Consultoría Especializada",
+   "score": 100,
+   "codigo": "4777-1134-COT26",
+   "monto": "$5.500.000",
+   "organismo": "I MUNICIPALIDAD DE LA UNION · Región de Los Ríos",
+   "fecha": "31-12-2026 20:55",
+   "cierre_iso": "2026-12-31 20:55",
+   "quedan": "quedan 9 h"
   },
   {
    "marca": "NO-GO",
@@ -107,7 +81,33 @@
    "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHAÑARAL · Región de Atacama",
    "fecha": "31-12-2026 22:20",
    "cierre_iso": "2026-12-31 22:20",
-   "quedan": "quedan 13 h"
+   "quedan": "quedan 11 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "SERVICIO DE ARRIENDO DE COMPUTADORES DPP CHAÑARAL",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 10,
+   "codigo": "2035-140-COT26",
+   "monto": "$284.648",
+   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHAÑARAL · Región de Atacama",
+   "fecha": "31-12-2026 22:30",
+   "cierre_iso": "2026-12-31 22:30",
+   "quedan": "quedan 11 h"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Timbre Fechador y Foliador",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "898-1419-COT26",
+   "monto": "$25.000",
+   "organismo": "HOSPITAL CLAUDIO VICUNA · Región de Valparaíso",
+   "fecha": "01-01-2027 11:48",
+   "cierre_iso": "2027-01-01 11:48",
+   "quedan": "quedan 24 h"
   }
  ]
 }
