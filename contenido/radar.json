@@ -1,61 +1,22 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-31T13:31",
- "fecha": "31-12-2026 13:31",
+ "generado": "2026-12-31T19:00",
+ "fecha": "31-12-2026 19:00",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 107,
+ "candidatas": 97,
  "filas": [
   {
    "marca": "GO",
-   "nombre": "Adquisición de licencias de software de edición de audio y video / Unidad Informatica",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
+   "nombre": "Servicio de Ingeniero Informatico",
+   "linea": "L3",
+   "linea_nombre": "Cloud, Data & Operations",
    "score": 100,
-   "codigo": "3477-708-COT26",
-   "monto": "$4.000.000",
-   "organismo": "I MUNICIPALIDAD DE VILCUN · Región de la Araucanía",
-   "fecha": "31-12-2026 17:22",
-   "cierre_iso": "2026-12-31 17:22",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "SERVICIO DE INTERPRETACION DE LENGUAJE DE SEÑAS PARA EL AÑO 2027 DESDE ENERO HASTA DICIEMBRE 2027",
-   "linea": "L2",
-   "linea_nombre": "Arquitectura TI y Consultoría Especializada",
-   "score": 100,
-   "codigo": "4777-1134-COT26",
-   "monto": "$5.500.000",
-   "organismo": "I MUNICIPALIDAD DE LA UNION · Región de Los Ríos",
-   "fecha": "31-12-2026 20:55",
-   "cierre_iso": "2026-12-31 20:55",
-   "quedan": "quedan 3 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "Servicio de arriendo de impresoras DPP Chañaral",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 10,
-   "codigo": "2035-139-COT26",
-   "monto": "$464.100",
-   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHAÑARAL · Región de Atacama",
-   "fecha": "31-12-2026 22:20",
-   "cierre_iso": "2026-12-31 22:20",
-   "quedan": "quedan 5 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "SERVICIO DE ARRIENDO DE COMPUTADORES DPP CHAÑARAL",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 10,
-   "codigo": "2035-140-COT26",
-   "monto": "$284.648",
-   "organismo": "DELEGACIÓN PRESIDENCIAL PROVINCIAL DE CHAÑARAL · Región de Atacama",
-   "fecha": "31-12-2026 22:30",
-   "cierre_iso": "2026-12-31 22:30",
-   "quedan": "quedan 5 h"
+   "codigo": "3479-1610-COT26",
+   "monto": "$1.250.000",
+   "organismo": "I MUNICIPALIDAD DE CALBUCO · Región de los Lagos",
+   "fecha": "01-01-2027 10:24",
+   "cierre_iso": "2027-01-01 10:24",
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "GO",
@@ -68,7 +29,33 @@
    "organismo": "HOSPITAL CLAUDIO VICUNA · Región de Valparaíso",
    "fecha": "01-01-2027 11:48",
    "cierre_iso": "2027-01-01 11:48",
-   "quedan": "quedan 18 h"
+   "quedan": "quedan 2 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "Servicio de arriendo de fotocopiadoras",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 25,
+   "codigo": "1612-107-COT26",
+   "monto": "$7.250.000",
+   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DE ATACAMA · Región de Atacama",
+   "fecha": "01-01-2027 13:49",
+   "cierre_iso": "2027-01-01 13:49",
+   "quedan": "quedan 4 h"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "SERVICIO DE ARRIENDO DE  14  MAQUINAS  IMPRESORAS  LASER",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 25,
+   "codigo": "4062-1091-COT26",
+   "monto": "$7.280.200",
+   "organismo": "I MUNICIPALIDAD DE MARIQUINA · Región de Los Ríos",
+   "fecha": "01-01-2027 15:40",
+   "cierre_iso": "2027-01-01 15:40",
+   "quedan": "quedan 6 h"
   },
   {
    "marca": "GO",
@@ -81,7 +68,7 @@
    "organismo": "I MUNICIPALIDAD DE LA CRUZ · Región de Valparaíso",
    "fecha": "03-01-2027 07:55",
    "cierre_iso": "2027-01-03 07:55",
-   "quedan": "quedan 2 d"
+   "quedan": "quedan 46 h"
   },
   {
    "marca": "GO",
@@ -94,7 +81,7 @@
    "organismo": "I MUNICIPALIDAD DE VALPARAISO · Región de Valparaíso",
    "fecha": "04-01-2027 08:00",
    "cierre_iso": "2027-01-04 08:00",
-   "quedan": "quedan 3 d"
+   "quedan": "quedan 2 d"
   },
   {
    "marca": "GO",
@@ -107,6 +94,19 @@
    "organismo": "HOSPITAL DE LA FAMILIA Y LA COMUNIDAD SANTO TOMAS DE LIMACHE · Región de Valparaíso",
    "fecha": "04-01-2027 08:00",
    "cierre_iso": "2027-01-04 08:00",
+   "quedan": "quedan 2 d"
+  },
+  {
+   "marca": "GO",
+   "nombre": "COMPRA DE ANTENA SATELITAL",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2780-190-COT26",
+   "monto": "$1.900.000",
+   "organismo": "I MUNICIPALIDAD DE LA LIGUA · Región de Valparaíso",
+   "fecha": "04-01-2027 10:45",
+   "cierre_iso": "2027-01-04 10:45",
    "quedan": "quedan 3 d"
   }
  ]

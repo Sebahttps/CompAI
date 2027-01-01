@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-31",
+ "fecha": "2027-01-01",
  "fuente": "API de Mercado Público · licitaciones activas, todas las modalidades",
- "barridas": 3413,
+ "barridas": 3536,
  "filas": [
   {
    "marca": "GO",
@@ -63,6 +63,14 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
+   "id": "HERRAMIENTA AUTOMATIZADA DE ANÁLISIS DE VULNERABILIDADES DE …",
+   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
+   "cierre": "propuesta lista"
+  },
+  {
+   "marca": "GO",
+   "rubro": "SERVICIOS INFORMÁTICOS",
+   "tipo": "servicio",
    "id": "DESARROLLO DE SOFTWARE PARA ACTUALIZACIÓN Y NUEVAS …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
@@ -71,15 +79,7 @@
    "marca": "GO",
    "rubro": "SERVICIOS INFORMÁTICOS",
    "tipo": "servicio",
-   "id": "PP 123/2026 CONTRATACIÓN SERVICIOS DE SOPORTE Y MANTENCIÓN …",
-   "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
-   "cierre": "propuesta lista"
-  },
-  {
-   "marca": "GO",
-   "rubro": "SERVICIOS INFORMÁTICOS",
-   "tipo": "servicio",
-   "id": "DISCOS DUROS DE ALMACENAMIENTO INTERNO (HDD), LA …",
+   "id": "SERVICIOS DE CONTACT CENTER PARA AGENDAMIENTO TELEFONICO DE …",
    "titulo": "Calza con el rubro y la especificación es clara: propuesta de servicio lista para armar",
    "cierre": "propuesta lista"
   }
