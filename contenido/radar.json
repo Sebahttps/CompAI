@@ -1,9 +1,9 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2026-12-31T19:00",
- "fecha": "31-12-2026 19:00",
+ "generado": "2027-01-01T09:18",
+ "fecha": "01-01-2027 09:18",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 97,
+ "candidatas": 96,
  "filas": [
   {
    "marca": "GO",
@@ -16,7 +16,7 @@
    "organismo": "I MUNICIPALIDAD DE CALBUCO · Región de los Lagos",
    "fecha": "01-01-2027 10:24",
    "cierre_iso": "2027-01-01 10:24",
-   "quedan": "quedan 1 h"
+   "quedan": "queda menos de 1 h"
   },
   {
    "marca": "GO",
@@ -29,7 +29,7 @@
    "organismo": "HOSPITAL CLAUDIO VICUNA · Región de Valparaíso",
    "fecha": "01-01-2027 11:48",
    "cierre_iso": "2027-01-01 11:48",
-   "quedan": "quedan 2 h"
+   "quedan": "quedan 1 h"
   },
   {
    "marca": "NO-GO",
@@ -42,7 +42,7 @@
    "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DE ATACAMA · Región de Atacama",
    "fecha": "01-01-2027 13:49",
    "cierre_iso": "2027-01-01 13:49",
-   "quedan": "quedan 4 h"
+   "quedan": "quedan 3 h"
   },
   {
    "marca": "NO-GO",
@@ -55,7 +55,7 @@
    "organismo": "I MUNICIPALIDAD DE MARIQUINA · Región de Los Ríos",
    "fecha": "01-01-2027 15:40",
    "cierre_iso": "2027-01-01 15:40",
-   "quedan": "quedan 6 h"
+   "quedan": "quedan 5 h"
   },
   {
    "marca": "GO",
@@ -68,7 +68,7 @@
    "organismo": "I MUNICIPALIDAD DE LA CRUZ · Región de Valparaíso",
    "fecha": "03-01-2027 07:55",
    "cierre_iso": "2027-01-03 07:55",
-   "quedan": "quedan 46 h"
+   "quedan": "quedan 45 h"
   },
   {
    "marca": "GO",
