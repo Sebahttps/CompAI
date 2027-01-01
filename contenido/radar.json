@@ -1,62 +1,10 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2027-01-01T09:18",
- "fecha": "01-01-2027 09:18",
+ "generado": "2027-01-01T13:31",
+ "fecha": "01-01-2027 13:31",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 96,
+ "candidatas": 89,
  "filas": [
-  {
-   "marca": "GO",
-   "nombre": "Servicio de Ingeniero Informatico",
-   "linea": "L3",
-   "linea_nombre": "Cloud, Data & Operations",
-   "score": 100,
-   "codigo": "3479-1610-COT26",
-   "monto": "$1.250.000",
-   "organismo": "I MUNICIPALIDAD DE CALBUCO · Región de los Lagos",
-   "fecha": "01-01-2027 10:24",
-   "cierre_iso": "2027-01-01 10:24",
-   "quedan": "queda menos de 1 h"
-  },
-  {
-   "marca": "GO",
-   "nombre": "Timbre Fechador y Foliador",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 100,
-   "codigo": "898-1419-COT26",
-   "monto": "$25.000",
-   "organismo": "HOSPITAL CLAUDIO VICUNA · Región de Valparaíso",
-   "fecha": "01-01-2027 11:48",
-   "cierre_iso": "2027-01-01 11:48",
-   "quedan": "quedan 1 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "Servicio de arriendo de fotocopiadoras",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 25,
-   "codigo": "1612-107-COT26",
-   "monto": "$7.250.000",
-   "organismo": "DELEGACIÓN PRESIDENCIAL REGIONAL DE ATACAMA · Región de Atacama",
-   "fecha": "01-01-2027 13:49",
-   "cierre_iso": "2027-01-01 13:49",
-   "quedan": "quedan 3 h"
-  },
-  {
-   "marca": "NO-GO",
-   "nombre": "SERVICIO DE ARRIENDO DE  14  MAQUINAS  IMPRESORAS  LASER",
-   "linea": "L4",
-   "linea_nombre": "Hardware y Licenciamiento",
-   "score": 25,
-   "codigo": "4062-1091-COT26",
-   "monto": "$7.280.200",
-   "organismo": "I MUNICIPALIDAD DE MARIQUINA · Región de Los Ríos",
-   "fecha": "01-01-2027 15:40",
-   "cierre_iso": "2027-01-01 15:40",
-   "quedan": "quedan 5 h"
-  },
   {
    "marca": "GO",
    "nombre": "FOLIO N°364_COMPRA DISCOS, IMPRESORA Y MEDIDOR LASER DOM",
@@ -68,7 +16,7 @@
    "organismo": "I MUNICIPALIDAD DE LA CRUZ · Región de Valparaíso",
    "fecha": "03-01-2027 07:55",
    "cierre_iso": "2027-01-03 07:55",
-   "quedan": "quedan 45 h"
+   "quedan": "quedan 38 h"
   },
   {
    "marca": "GO",
@@ -107,6 +55,58 @@
    "organismo": "I MUNICIPALIDAD DE LA LIGUA · Región de Valparaíso",
    "fecha": "04-01-2027 10:45",
    "cierre_iso": "2027-01-04 10:45",
+   "quedan": "quedan 2 d"
+  },
+  {
+   "marca": "GO",
+   "nombre": "Mesa de ayuda para Google Workspace",
+   "linea": "L3",
+   "linea_nombre": "Cloud, Data & Operations",
+   "score": 100,
+   "codigo": "4099-214-COT26",
+   "monto": "$1.000.000",
+   "organismo": "I MUNICIPALIDAD DE MARIA PINTO · Región Metropolitana de Santiago",
+   "fecha": "04-01-2027 11:00",
+   "cierre_iso": "2027-01-04 11:00",
+   "quedan": "quedan 2 d"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "EQUIPO COMPUTACIONAL UNIDAD DE PERSONAL",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 30,
+   "codigo": "5855-240-COT26",
+   "monto": "$1.605.310",
+   "organismo": "I.Municipalidad de Camarones · Región de Arica y Parinacota",
+   "fecha": "04-01-2027 11:00",
+   "cierre_iso": "2027-01-04 11:00",
+   "quedan": "quedan 2 d"
+  },
+  {
+   "marca": "NO-GO",
+   "nombre": "ADQ EQUIPOS DE IMPRESION, SECRETARIA MUNICIPAL",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 30,
+   "codigo": "5855-241-COT26",
+   "monto": "$333.200",
+   "organismo": "I.Municipalidad de Camarones · Región de Arica y Parinacota",
+   "fecha": "04-01-2027 13:30",
+   "cierre_iso": "2027-01-04 13:30",
+   "quedan": "quedan 2 d"
+  },
+  {
+   "marca": "GO",
+   "nombre": "RELOJ CONTROL",
+   "linea": "L4",
+   "linea_nombre": "Hardware y Licenciamiento",
+   "score": 100,
+   "codigo": "2170-668-COT26",
+   "monto": "$6.900.000",
+   "organismo": "HOSPITAL DE LA FAMILIA Y LA COMUNIDAD SANTO TOMAS DE LIMACHE · Región de Valparaíso",
+   "fecha": "05-01-2027 08:00",
+   "cierre_iso": "2027-01-05 08:00",
    "quedan": "quedan 3 d"
   }
  ]
