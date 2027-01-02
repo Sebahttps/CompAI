@@ -95,7 +95,7 @@ for (const plan of [0, 1, 2]) for (const vw of [390, 1440]) {
   const cerca = (a, b) => Math.abs(a - b) < 0.1;
   ok(cerca(m.pcW, 113.4) && cerca(m.pcH, 14.4) && cerca(m.imW, 113.4) && cerca(m.imH, 34.65) && m.imTop === '-10.08px', `${t}: medida del pie ${m.pcW}x${m.pcH} img ${m.imW}x${m.imH} top ${m.imTop}`);
   ok(m.pieMargen === '40px', `${t}: margen del pie ${m.pieMargen}`);
-  ok(m.pieTexto === '' && /pie-(compai-claro|alma-compai-oscuro)\.png$/.test(m.pieImg), `${t}: el pie lleva texto o la pieza equivocada («${m.pieTexto}» ${m.pieImg})`);
+  ok(m.pieTexto === '' && /pie-(compai-claro|compai-oscuro)\.png$/.test(m.pieImg), `${t}: el pie lleva texto o la pieza equivocada («${m.pieTexto}» ${m.pieImg})`);
   ok(m.fuenteOk, `${t}: la fuente de la dirección «${m.dir}» no cargó`);
   ok(m.secciones.every((x) => x >= 72), `${t}: sección con menos de 72 px (${m.secciones})`);
   ok(m.cortado.length === 0, `${t}: texto cortado por el borde: ${m.cortado}`);

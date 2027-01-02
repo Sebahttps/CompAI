@@ -60,7 +60,7 @@
     // pie oficial §4.b: mismo recorte que soul/soul.css. Lámina oscura -> imagen clara; clara -> imagen oscura.
     function pie(osc) {
       var oscura = osc ? !baseOscura : baseOscura;
-      return '<div class="pie"><div class="pie-compai"><img src="../img/' + (oscura ? 'pie-compai-claro' : 'pie-alma-compai-oscuro') + '.png" width="310" height="95" alt="alma compAI"></div></div>';
+      return '<div class="pie"><div class="pie-compai"><img src="../img/' + (oscura ? 'pie-compai-claro' : 'pie-compai-oscuro') + '.png" width="310" height="95" alt="compA\\"></div></div>';
     }
     function cab(n, titulo, h1, baj) {
       return '<header class="cab"><div><p class="k"><b>' + pad(n) + '</b> · ' + esc(titulo) + '</p><h1 class="' + tam(h1) + '">' + titHTML(h1) + '</h1>' +
@@ -222,7 +222,7 @@
       PZ.forEach(function (p) {
         lista = lista.then(function () {
           var k = S.kit(ST, D, M, CFG); k.formato = p[0];
-          k.pie = '../img/' + (M.sobre(k.tintas.bg) === '#FFFFFF' ? 'pie-compai-claro' : 'pie-alma-compai-oscuro') + '.png';
+          k.pie = '../img/' + (M.sobre(k.tintas.bg) === '#FFFFFF' ? 'pie-compai-claro' : 'pie-compai-oscuro') + '.png';
           return A.poster(k).then(function (c) {
             var caja = raiz.querySelector('.pz[data-f="' + p[0] + '"]'); if (!caja) return;
             var im = new Image(); im.alt = p[1] + ' de ' + nombre; im.width = p[2]; im.height = p[3]; im.src = c.toDataURL('image/jpeg', 0.86);

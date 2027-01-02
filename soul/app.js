@@ -609,7 +609,7 @@
   function pintarKit() {
     var A = window.SOUL_ARTE, caja = $('.kit-prev'); if (!A || !caja) return;
     var yo = ++turnoKit, k = S.kit(ST, D, M, CFG);
-    k.formato = 'post'; k.pie = 'img/' + (M.sobre(k.tintas.bg) === '#FFFFFF' ? 'pie-compai-claro' : 'pie-alma-compai-oscuro') + '.png';
+    k.formato = 'post'; k.pie = 'img/' + (M.sobre(k.tintas.bg) === '#FFFFFF' ? 'pie-compai-claro' : 'pie-compai-oscuro') + '.png';
     A.poster(k).then(function (c) {
       if (yo !== turnoKit || !document.body.contains(caja)) return;
       var im = new Image(); im.alt = ''; im.width = 1080; im.height = 1350; im.src = c.toDataURL('image/jpeg', 0.86);
@@ -619,7 +619,7 @@
   function descargarKit(fmt, btn) {
     var A = window.SOUL_ARTE, msg = $('#kit-msg'), k = S.kit(ST, D, M, CFG);
     k.formato = fmt;
-    k.pie = 'img/' + (M.sobre(k.tintas.bg) === '#FFFFFF' ? 'pie-compai-claro' : 'pie-alma-compai-oscuro') + '.png';
+    k.pie = 'img/' + (M.sobre(k.tintas.bg) === '#FFFFFF' ? 'pie-compai-claro' : 'pie-compai-oscuro') + '.png';
     function nombre(ext) { return S.slug(ST) + '-' + fmt + '.' + ext; }
     function bajar(blob, archivo) {
       var u = URL.createObjectURL(blob), a = document.createElement('a');

@@ -58,7 +58,7 @@ const kits = await p.evaluate(async () => {
   const ST = S.mezclar({ name: 'Carlos Muñoz', apodo: 'Charly', oficio: 14, palette: 3, tel: '962469977', unico: 'le explico a cada cliente qué le cambié y por qué', tone: 1 });
   const out = {};
   for (const fm of ['post', 'historia', 'afiche']) {
-    const k = S.kit(ST, D, M); k.formato = fm; k.pie = '../img/' + (M.sobre(k.tintas.bg) === '#FFFFFF' ? 'pie-compai-claro' : 'pie-alma-compai-oscuro') + '.png';
+    const k = S.kit(ST, D, M); k.formato = fm; k.pie = '../img/' + (M.sobre(k.tintas.bg) === '#FFFFFF' ? 'pie-compai-claro' : 'pie-compai-oscuro') + '.png';
     const c = await A.poster(k); out[fm] = { w: c.width, h: c.height, url: c.toDataURL('image/png') };
   }
   try {

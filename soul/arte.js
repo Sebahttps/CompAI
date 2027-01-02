@@ -366,7 +366,7 @@
     ctx.textAlign = 'left';
   }
   function redondo(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
-  /* El pie «alma compAI» (§4.b): la misma máscara del sitio, a escala del lienzo, a la derecha y con su línea. */
+  /* El pie compA\\ (§4.b): la misma máscara del sitio, a escala del lienzo, a la derecha y con su línea. */
   function pie(ctx, o, W2, H2) {
     if (!o.pieImg) return;
     var k = W2 / 1080 * 2.4, mw = 113.4 * k, mh = 14.4 * k, m = W2 * 0.075, y = H2 - m * 0.75 - mh;

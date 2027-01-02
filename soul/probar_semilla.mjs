@@ -119,9 +119,9 @@ const cap = (nom) => `${SALIDA}/${nom}`;
   ok(m.pz.length === 3 && m.pz.every((z) => z.lista && z.im && z.im[0] > 1000), `Waldo: imágenes ${JSON.stringify(m.pz)}`);
   // pie §4.b en cada lámina
   const cerca = (a, z) => Math.abs(a - z) < 0.1;
-  for (const q of m.pies) ok(cerca(q.w, 113.4) && cerca(q.h, 14.4) && cerca(q.iw, 113.4) && cerca(q.ih, 34.65) && q.top === '-10.08px' && q.mt === '40px' && q.imgOk && q.nat === 310 && q.derecha && q.dentro && /\.\.\/img\/pie-(compai-claro|alma-compai-oscuro)\.png$/.test(q.src), `Waldo: pie §4.b en «${q.id}» → ${JSON.stringify(q)}`);
+  for (const q of m.pies) ok(cerca(q.w, 113.4) && cerca(q.h, 14.4) && cerca(q.iw, 113.4) && cerca(q.ih, 34.65) && q.top === '-10.08px' && q.mt === '40px' && q.imgOk && q.nat === 310 && q.derecha && q.dentro && /\.\.\/img\/pie-(compai-claro|compai-oscuro)\.png$/.test(q.src), `Waldo: pie §4.b en «${q.id}» → ${JSON.stringify(q)}`);
   // sobre fondo claro (Waldo es claro) la imagen es la oscura; la lámina de cierre, invertida, lleva la clara
-  ok(m.pies.filter((q) => q.id !== 'cierre').every((q) => /alma-compai-oscuro/.test(q.src)) && /pie-compai-claro/.test(m.pies.at(-1).src), 'Waldo: el pie no cambia de imagen según el fondo');
+  ok(m.pies.filter((q) => q.id !== 'cierre').every((q) => /compai-oscuro/.test(q.src)) && /pie-compai-claro/.test(m.pies.at(-1).src), 'Waldo: el pie no cambia de imagen según el fondo');
   const co = await contraste(p); ok(co.vistos > 60 && co.malos.length === 0, `Waldo: contraste AA → ${co.malos.join(' | ')} (${co.vistos} textos)`);
   ok(errores.length === 0, `Waldo: consola con ruido → ${errores.join(' | ')}`);
   ok(externos.length === 0, `Waldo: pidió cosas fuera de la máquina → ${externos.join(' | ')}`);

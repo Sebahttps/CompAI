@@ -391,8 +391,8 @@
       '<span class="sello-cierre" aria-hidden="true">' + M.sello(so, 'tinta', su.inkI, 'sc' + ip, ' focusable="false"') + '</span></div>' +
       '<div class="acc"><a class="btn" href="#vp-cotiza" data-vp>' + esc(cta) + '</a><a class="btn btn-sec" href="' + esc(wsp) + '" target="_blank" rel="noopener">WhatsApp</a></div>' +
       '<ul class="datos">' + datos.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + (tb ? '<li><a class="cifra" href="' + esc(wsp) + '" target="_blank" rel="noopener">' + esc(tb) + '</a></li>' : '') + '</ul>' +
-      // pie oficial (CLAUDE.md 4.b): solo la imagen «alma compAI». Sobre fondo oscuro, letras crema; sobre claro, tinta. El cierre es el inverso de la página.
-      '<div class="pie' + (dark ? '' : ' sobre-oscuro') + '"><div class="pie-compai"><img src="' + base + 'img/' + (dark ? 'pie-alma-compai-oscuro' : 'pie-compai-claro') + '.png" width="310" height="95" alt="alma compAI"></div></div></footer>';
+      // pie oficial (CLAUDE.md 4.b): solo el logotipo compA\\. Sobre fondo oscuro, letras crema; sobre claro, tinta. El cierre es el inverso de la página.
+      '<div class="pie' + (dark ? '' : ' sobre-oscuro') + '"><div class="pie-compai"><img src="' + base + 'img/' + (dark ? 'pie-compai-oscuro' : 'pie-compai-claro') + '.png" width="310" height="95" alt="compA\\"></div></div></footer>';
     return s + '</div>';
 
     /* La página de un servicio (sun y vibe): misma marca y menú; título, su foto si la hay, qué incluye, precio «desde»,

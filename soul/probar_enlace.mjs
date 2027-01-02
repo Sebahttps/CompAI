@@ -143,7 +143,7 @@ for (const c of casos) for (const [vw, vh] of [[390, 844], [1440, 900]]) {
   ok(!m.fake && (c.plan !== 2 || !m.panel), `${t}: maqueta de formulario o panel privado a la vista`);
   ok(!/borrador|referencia|hecho con|ejemplo/i.test(m.texto), `${t}: el sitio habla de sí mismo`);
   const cerca = (a, z) => Math.abs(a - z) < 0.1;
-  ok(cerca(m.pc[0], 113.4) && cerca(m.pc[1], 14.4) && cerca(m.pc[2], 113.4) && cerca(m.pc[3], 34.65) && m.pc[4] === '-10.08px' && m.pc[5] === '40px' && m.imgOk && /pie-(compai-claro|alma-compai-oscuro)\.png$/.test(m.pieImg), `${t}: pie 4.b → ${JSON.stringify(m.pc)} ${m.pieImg}`);
+  ok(cerca(m.pc[0], 113.4) && cerca(m.pc[1], 14.4) && cerca(m.pc[2], 113.4) && cerca(m.pc[3], 34.65) && m.pc[4] === '-10.08px' && m.pc[5] === '40px' && m.imgOk && /pie-(compai-claro|compai-oscuro)\.png$/.test(m.pieImg), `${t}: pie 4.b → ${JSON.stringify(m.pc)} ${m.pieImg}`);
   ok(m.hero >= 0.7 * m.vh - 80, `${t}: portada baja (${Math.round(m.hero)} de ${m.vh})`);
   ok(cargasPreguntas === 0, `${t}: el enlace cargó el cuestionario`);
   // el formulario: validar, enviar, y el POST lleva el slug
