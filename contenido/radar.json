@@ -1,9 +1,9 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2027-01-01T19:01",
- "fecha": "01-01-2027 19:01",
+ "generado": "2027-01-02T09:16",
+ "fecha": "02-01-2027 09:16",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 84,
+ "candidatas": 85,
  "filas": [
   {
    "marca": "GO",
@@ -16,7 +16,7 @@
    "organismo": "I MUNICIPALIDAD DE LA CRUZ · Región de Valparaíso",
    "fecha": "03-01-2027 07:55",
    "cierre_iso": "2027-01-03 07:55",
-   "quedan": "quedan 22 h"
+   "quedan": "quedan 21 h"
   },
   {
    "marca": "GO",
