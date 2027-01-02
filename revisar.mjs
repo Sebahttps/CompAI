@@ -142,7 +142,7 @@ if (!/prefers-reduced-motion/.test(leer('js/claro.js'))) mal('js/claro.js no mir
 
 /* ── soul/ · compai.cl/soul (26-10-2026) ─────────────────────────────── */
 for (const f of ['soul/index.html', 'soul/preguntas.html', 'soul/sitio.js', 'soul/arte.js', 'soul/escenas.js', 'soul/sitio.css', 'soul/s/index.html', 'soul/s/sitio-publico.js', 'soul/app.js', 'soul/datos.js', 'soul/marca.js', 'soul/config.js',
-                 'soul/img/pie-compai-claro.png', 'soul/img/pie-alma-compai-oscuro.png',
+                 'soul/img/pie-compai-claro.png', 'soul/img/pie-compai-oscuro.png',
                  'soul/ejemplo/index.html', 'soul/ejemplo/cotizacion.html', 'soul/ejemplo/agenda.html'])
   if (!existsSync(join(raiz, f))) mal(`falta ${f}.`);
 if (existsSync(join(raiz, 'soul/index.html'))) {
@@ -151,7 +151,7 @@ if (existsSync(join(raiz, 'soul/index.html'))) {
   if (!sm.includes('https://compai.cl/soul/ejemplo/')) mal('el sitemap no incluye /soul/ejemplo/.');
   for (const f of ['soul/index.html', 'soul/preguntas.html', 'soul/ejemplo/index.html', 'soul/ejemplo/cotizacion.html', 'soul/ejemplo/agenda.html']) {
     const t = leer(f);
-    if (!/<div class="pie-compai"><img src="img\/pie-(compai-claro|alma-compai-oscuro)\.png"/.test(t)) mal(`${f}: falta el pie oficial de marca.`);
+    if (!/<div class="pie-compai"><img src="img\/pie-(compai-claro|compai-oscuro)\.png"/.test(t)) mal(`${f}: falta el pie oficial de marca.`);
     for (const img of t.match(/<img\b[^>]*>/g) || []) if (!/\salt=/.test(img)) mal(`${f}: <img> sin alt.`);
   }
   if (!/pie-compai\{width:113\.4px;height:14\.4px;overflow:hidden/.test(leer('soul/soul.css'))) mal('soul.css: el pie no tiene la medida de 4.b.');

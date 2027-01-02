@@ -101,11 +101,11 @@
         .logo-word-it { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 600; color: #1A1D1B; letter-spacing: -0.0214em; } /* Sebastian 17-11: IT = comp */
         .logo-word-ok { font-family: 'Courier New', Courier, monospace; font-weight: 700; color: #C87941; font-size: 1.209em; letter-spacing: 0.0302em; text-shadow: 0 0 5px rgba(200,121,65,.9), 0 0 12px rgba(200,121,65,.9); } /* OK! = AI; 1.209em iguala su altura de mayusculas con la de IT (Sebastian 17-11) */
 
-        /* alma compAI (Sebastian 17-11: marcas hijas llevan el logo pequeno abajo a la derecha) */
-        .alma-compai { position:absolute; right:20px; bottom:calc(16px + env(safe-area-inset-bottom,0px)); z-index:30;
+        /* pie compA\\ (Sebastian 17-11, nombre del 02-01-2027: marcas hijas llevan el logo pequeno abajo a la derecha) */
+        .credito-compai { position:absolute; right:20px; bottom:calc(16px + env(safe-area-inset-bottom,0px)); z-index:30;
           --pie-compai-ancho: 113.4px; width:var(--pie-compai-ancho); height:calc(var(--pie-compai-ancho) * 47.2 / 372);
           overflow:hidden; color:#64748B; opacity:.85; }
-        .alma-compai svg, .alma-compai img { position:absolute; top:calc(var(--pie-compai-ancho) * -41.0 / 372); left:0; width:var(--pie-compai-ancho); height:auto; display:block; }
+        .credito-compai svg, .credito-compai img { position:absolute; top:calc(var(--pie-compai-ancho) * -41.0 / 372); left:0; width:var(--pie-compai-ancho); height:auto; display:block; }
         .ticks-glow { overflow: visible; }
 
         /* Inputs permanentemente marcados */
@@ -353,7 +353,7 @@ body{padding-top:calc(var(--logo-h) + 8px)}
 
     <!-- PANTALLA DE INGRESO (LOGIN) -->
     <div id="login-screen" class="fixed inset-0 flex items-center justify-center z-40 p-4 transition-opacity duration-500">
-        <a class="alma-compai" href="https://compai.cl/" aria-label="alma compAI"><img src="/media/logo-compai-mono.svg" alt="compA\" width="372" height="131"></a>
+        <a class="credito-compai" href="https://compai.cl/" aria-label="compA\\"><img src="/media/logo-compai-mono.svg" alt="compA\" width="372" height="131"></a>
         <div class="glass-panel p-8 sm:p-10 rounded-2xl w-full max-w-md relative z-20 border-t-4 border-t-compai-itBlue">
             <div class="text-center mb-7 flex flex-col items-center">
                 <div class="app-marca" style="--app-i:76px" aria-label="IT ok_, Sistema de Soporte"><img src="/soporte/app/icon.svg" alt=""><span><b><span class="nm-it">IT</span> <span class="nm-ok">ok_</span></b><small style="font-size:12.8px;color:#64748B">Sistema de Soporte</small></span></div>
