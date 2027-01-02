@@ -1,9 +1,9 @@
 {
  "_que_es": "RADAR EN VIVO de la portada. Lo escribe traer_radar.py desde la salida de RAI-CA; no se edita a mano.",
- "generado": "2027-01-02T09:16",
- "fecha": "02-01-2027 09:16",
+ "generado": "2027-01-02T13:31",
+ "fecha": "02-01-2027 13:31",
  "fuente": "RAI-CA · API de Mercado Público, Compra Ágil",
- "candidatas": 85,
+ "candidatas": 82,
  "filas": [
   {
    "marca": "GO",
@@ -16,7 +16,7 @@
    "organismo": "I MUNICIPALIDAD DE LA CRUZ · Región de Valparaíso",
    "fecha": "03-01-2027 07:55",
    "cierre_iso": "2027-01-03 07:55",
-   "quedan": "quedan 21 h"
+   "quedan": "quedan 14 h"
   },
   {
    "marca": "GO",
@@ -29,7 +29,7 @@
    "organismo": "I MUNICIPALIDAD DE VALPARAISO · Región de Valparaíso",
    "fecha": "04-01-2027 08:00",
    "cierre_iso": "2027-01-04 08:00",
-   "quedan": "quedan 46 h"
+   "quedan": "quedan 38 h"
   },
   {
    "marca": "GO",
@@ -42,7 +42,7 @@
    "organismo": "HOSPITAL DE LA FAMILIA Y LA COMUNIDAD SANTO TOMAS DE LIMACHE · Región de Valparaíso",
    "fecha": "04-01-2027 08:00",
    "cierre_iso": "2027-01-04 08:00",
-   "quedan": "quedan 46 h"
+   "quedan": "quedan 38 h"
   },
   {
    "marca": "GO",
@@ -55,7 +55,7 @@
    "organismo": "I MUNICIPALIDAD DE LA LIGUA · Región de Valparaíso",
    "fecha": "04-01-2027 10:45",
    "cierre_iso": "2027-01-04 10:45",
-   "quedan": "quedan 2 d"
+   "quedan": "quedan 41 h"
   },
   {
    "marca": "GO",
@@ -68,7 +68,7 @@
    "organismo": "I MUNICIPALIDAD DE MARIA PINTO · Región Metropolitana de Santiago",
    "fecha": "04-01-2027 11:00",
    "cierre_iso": "2027-01-04 11:00",
-   "quedan": "quedan 2 d"
+   "quedan": "quedan 41 h"
   },
   {
    "marca": "NO-GO",
@@ -81,7 +81,7 @@
    "organismo": "I.Municipalidad de Camarones · Región de Arica y Parinacota",
    "fecha": "04-01-2027 11:00",
    "cierre_iso": "2027-01-04 11:00",
-   "quedan": "quedan 2 d"
+   "quedan": "quedan 41 h"
   },
   {
    "marca": "NO-GO",
@@ -94,7 +94,7 @@
    "organismo": "I.Municipalidad de Camarones · Región de Arica y Parinacota",
    "fecha": "04-01-2027 13:30",
    "cierre_iso": "2027-01-04 13:30",
-   "quedan": "quedan 2 d"
+   "quedan": "quedan 44 h"
   },
   {
    "marca": "GO",
